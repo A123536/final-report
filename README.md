@@ -36,6 +36,10 @@
 
 配置目标与最新复查记录见[整机CubeMX配置清单](design/cubemx_full_system_configuration.md)。
 
+## 电控原理图
+
+[嘉立创工程快照](electronics/easyeda/README.md)含主控载板与关节小板的首轮原理图，并记录了与仓库固件快照的 GPIO 差异。接线和转板顺序见[整机接线手册](design/整机接线手册.md)及[PCB 绘制流程图](design/PCB绘制流程.png)。
+
 ## 仓库结构
 
 ```text
