@@ -40,6 +40,16 @@
 
 V3 测角版是本仓库的后续集成候选，采用 130° 装管姿态。上方 2026-10-13 交付包是用户指定的归档基线。
 
+## 嵌入式工程
+
+[Final_project5 低速台架固件](firmware/Final_project5/README.md)沿 2026-11-06 的配置快照实现外设启动、六任务业务、看门狗健康监测、双电机闭环、关节测角、RS-485 遥测及故障停机。Debug/Release 构建与主机回归已通过，板端时序、标定和实物保护响应待验证。
+
+[整机 CubeMX 配置清单](design/cubemx_full_system_configuration.md)保留前期配置目标和复查记录；本轮引脚以固件的 [pinmap.json](firmware/Final_project5/pinmap.json)、IOC 及实际载板核对结果为准。
+
+## 电控原理图
+
+[嘉立创工程快照](electronics/easyeda/README.md)保存主控载板与关节小板的首轮原理图，并记录当时与固件快照的 GPIO 差异。接线和转板顺序见[整机接线手册](design/整机接线手册.md)及 [PCB 绘制流程图](design/PCB绘制流程.png)。
+
 ## 仓库结构
 
 ```text
