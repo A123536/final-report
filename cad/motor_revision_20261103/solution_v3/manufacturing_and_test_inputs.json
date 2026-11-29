@@ -1,0 +1,77 @@
+{
+  "selected": {
+    "arm_axis_mm": 165,
+    "wheel_mm": [
+      60,
+      28
+    ],
+    "motor_gear_teeth": 45,
+    "wheel_gear_teeth": 45,
+    "gear_module": 1,
+    "gear_width_mm": 7,
+    "gear_center_mm": 45,
+    "external_ratio": 1,
+    "pinion_planned_material": "7075-T6; wear and actual material verification pending",
+    "wheel_gear_planned_material": "45steel",
+    "gear_plane_mm": 22,
+    "hub_length_mm": 32,
+    "bearing_envelope_mm": [
+      19,
+      8,
+      6
+    ],
+    "center_shaft_mm": [
+      8,
+      104
+    ],
+    "enclosure_envelope_mm": [
+      90,
+      62,
+      30
+    ],
+    "spring_count": 2,
+    "pair_spring_rate_Nm_degree": 0.044,
+    "rate_tolerance": 0.05,
+    "indexed_preload_degree": 20.0,
+    "preload_tolerance_degree": 2,
+    "opening_stop_degree": 130,
+    "complete_bundle_mass_max_g_m": 90,
+    "complete_bundle_target_g_m": 80,
+    "cable_drag_peak_limit_N": 6.62175,
+    "rolling_coefficient_max": 0.02,
+    "soft_start_s": 3,
+    "equivalent_rotating_mass_test_max_kg": 2,
+    "max_vehicle_mass_kg": 1.8,
+    "weight_factor_range": [
+      0.4,
+      1.2
+    ],
+    "normal_load_reserve_N": 3,
+    "continuous_motor_torque_fraction_min": 0.8,
+    "pipe_mu_min": 0.15,
+    "wheel_radial_rating_min_N": 120
+  },
+  "spring": {
+    "wire_mm": 3.0,
+    "mean_diameter_free_mm": 29.0,
+    "active_turns": 6.72675026123302,
+    "outer_diameter_loaded_mm": 32.0,
+    "inner_diameter_loaded_mm": 26.0,
+    "body_length_loaded_mm": 23.18025078369906,
+    "stress_correction": 1.0865384615384615,
+    "rate_each_Nm_degree": 0.022,
+    "peak_torque_each_Nm": 3.5111999999999997,
+    "required_proof_torque_each_Nm": 4.213439999999999,
+    "preliminary_corrected_stress_MPa": 1447.336420552364,
+    "guide_outer_diameter_target_mm": 21.8,
+    "strength_status": "not qualified: supplier material, proof, permanent set, fatigue and legs compliance required"
+  },
+  "acceptance": [
+    "full15m cable startup and running drag peak<=6.62N, or retest design",
+    "actual cr from(total contact-normal) test<=0.02; 0.08 does not pass",
+    "two calibrated spring curves meet rate/index bounds, proof and fatigue qualified",
+    "no extra idler/belt, but integrated spring guides and joint supports must be designed",
+    "vehicle<=1.8kg; wheels/joint support rating>=120N; motor thermal and closed-loop test",
+    "fullnative assembly rebuild, interference and assembly-path audit"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\mechanical_revision_20261128\\parts\\V4_Magnet_RetainingCap_PA12.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    9.1,
+    1.65,
+    9.1
+  ],
+  "scale": "5:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        280,
+        190
+      ]
+    },
+    "top": {
+      "positionMm": [
+        280,
+        140
+      ]
+    },
+    "right": {
+      "positionMm": [
+        140,
+        190
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "CAP_OD",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 9.1,
+      "positionMm": [
+        320,
+        163
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          165,
+          48.9,
+          0
+        ],
+        "radiusMm": 4.55
+      }
+    },
+    {
+      "id": "CAP_OPENING",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 4.8,
+      "positionMm": [
+        320,
+        120
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          165,
+          50.3,
+          0
+        ],
+        "radiusMm": 2.4
+      }
+    }
+  ],
+  "notes": [
+    "V4 试制设计审查图；工程复核后定稿。",
+    "PA12。总高 1.65 mm，安装内孔 φ8.10，顶面开口 φ4.80。",
+    "局部轴向范围 Y=48.90..50.55，顶唇厚 0.25 mm。",
+    "与原磁铁杯 OD8 留径向胶层 0.05 mm；胶种、粘接工艺和拉脱试验待确认。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

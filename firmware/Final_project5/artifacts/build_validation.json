@@ -1,0 +1,381 @@
+{
+  "status": "build_and_host_regression_passed",
+  "utc": "2026-11-29T02:30:27.146131+00:00",
+  "compiler": "arm-none-eabi-gcc.EXE (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623",
+  "builds": [
+    {
+      "preset": "Debug",
+      "size_output": "text\t   data\t    bss\t    dec\t    hex\tfilename\n  50900\t     96\t  41448\t  92444\t  1691c\tC:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Debug\\Final_project5.elf"
+    },
+    {
+      "preset": "Release",
+      "size_output": "text\t   data\t    bss\t    dec\t    hex\tfilename\n  28736\t     96\t  41440\t  70272\t  11280\tC:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Release\\Final_project5.elf"
+    }
+  ],
+  "host_protocol_tests": 3,
+  "strict_host_core_regression": "passed",
+  "hardware_tested": false,
+  "flashed": false,
+  "checks": [
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-gcc.EXE",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "arm-none-eabi-gcc.EXE (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.cmake.win32_1.1.200.202605190741\\tools\\bin\\cmake.EXE",
+        "--preset",
+        "Debug"
+      ],
+      "exit_code": 0,
+      "stdout": "-- Configuring done (0.1s)\n-- Generating done (0.1s)\n-- Build files have been written to: C:/Users/Lenovo/Documents/ChatGPT/final_project/firmware/Final_project5/build/Debug\n",
+      "stderr": "Build type: Debug\n"
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.cmake.win32_1.1.200.202605190741\\tools\\bin\\cmake.EXE",
+        "--build",
+        "--preset",
+        "Debug"
+      ],
+      "exit_code": 0,
+      "stdout": "ninja: no work to do.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-objcopy.EXE",
+        "-O",
+        "binary",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Debug\\Final_project5.elf",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\artifacts\\Debug\\Final_project5.bin"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-objcopy.EXE",
+        "-O",
+        "ihex",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Debug\\Final_project5.elf",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\artifacts\\Debug\\Final_project5.hex"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-size.EXE",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Debug\\Final_project5.elf"
+      ],
+      "exit_code": 0,
+      "stdout": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n  50900\t     96\t  41448\t  92444\t  1691c\tC:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Debug\\Final_project5.elf\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.cmake.win32_1.1.200.202605190741\\tools\\bin\\cmake.EXE",
+        "--preset",
+        "Release"
+      ],
+      "exit_code": 0,
+      "stdout": "-- Configuring done (0.1s)\n-- Generating done (0.1s)\n-- Build files have been written to: C:/Users/Lenovo/Documents/ChatGPT/final_project/firmware/Final_project5/build/Release\n",
+      "stderr": "Build type: Release\n"
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.cmake.win32_1.1.200.202605190741\\tools\\bin\\cmake.EXE",
+        "--build",
+        "--preset",
+        "Release"
+      ],
+      "exit_code": 0,
+      "stdout": "ninja: no work to do.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-objcopy.EXE",
+        "-O",
+        "binary",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Release\\Final_project5.elf",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\artifacts\\Release\\Final_project5.bin"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-objcopy.EXE",
+        "-O",
+        "ihex",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Release\\Final_project5.elf",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\artifacts\\Release\\Final_project5.hex"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\CubeIDE\\STM32CubeIDE_2.1.1\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740\\tools\\bin\\arm-none-eabi-size.EXE",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Release\\Final_project5.elf"
+      ],
+      "exit_code": 0,
+      "stdout": "   text\t   data\t    bss\t    dec\t    hex\tfilename\n  28736\t     96\t  41440\t  70272\t  11280\tC:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\Release\\Final_project5.elf\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "tools/verify_sources.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"pin_roles_checked\": 20, \"cube_pins\": 35, \"spi_mode\": 1, \"spi_bits\": 16, \"spi_nominal_Hz\": 781250, \"tasks_implemented\": 6, \"source_snapshot_files_preserved\": 164, \"source_snapshot_available\": true, \"hardware_tested\": false}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "tests/test_host_protocol.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+    },
+    {
+      "command": [
+        "C:\\mingw\\bin\\gcc.exe",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-pedantic",
+        "-ICore/Inc",
+        "Core/Src/robot_core.c",
+        "Core/Src/robot_protocol.c",
+        "tests/test_robot_core.c",
+        "-lm",
+        "-o",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\test_robot_core.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\firmware\\Final_project5\\build\\test_robot_core.exe"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS startup/configuration, arming, slew/duty, replay, timeout, sensor faults, current limits, recovery, NaN, tick/encoder wrap and framed protocol corruption/resynchronization\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "tools/prototype_control.py",
+        "status",
+        "--dry-run"
+      ],
+      "exit_code": 0,
+      "stdout": "a55a010701000040dd\n",
+      "stderr": ""
+    }
+  ],
+  "sha256": {
+    ".gitignore": "0ef5011f2629f80415bcde46de0b16e32f68f00fc7b8ba0ed8d2c00c22ba1fc0",
+    "artifacts/Debug/Final_project5.bin": "c34f972b62c23700a10d8406d25f77c4f29e42e25a7cdd34be3016296a89d5b3",
+    "artifacts/Debug/Final_project5.elf": "dac2e62e6980b831b0fb9116baa0f7f6dbcd06cfc0b8ff29dbe68f55f7a38926",
+    "artifacts/Debug/Final_project5.hex": "5d34357d4bb43d7d8a2780831c8b62a6bb3b347103c3091859bf6d26bc70db5a",
+    "artifacts/Release/Final_project5.bin": "f4698c3e9b2d06b89b29bbc1e4ad362666811a5374a3707920455545012fd061",
+    "artifacts/Release/Final_project5.elf": "27e4ed801106dd0e97af09c0e4efd900e18b7a1aff73971c8ac290fa6271e5cd",
+    "artifacts/Release/Final_project5.hex": "836bf3f6ce09361e3bdbec9f1fa449ae04b0622de8ea716f949227fb1f26ad38",
+    "cmake/gcc-arm-none-eabi.cmake": "cbcfa37771b186f46b799978722eb0f577f30fc7d81371750468d030baddb51c",
+    "cmake/starm-clang.cmake": "00f9e6b43deac0d5b39580d4b5738e52f134f89943a376495a2f3df3eea006d1",
+    "cmake/stm32cubemx/CMakeLists.txt": "18dda9d86f35d1c6620473cdaa04f7333078c63223034a222c4200cfa601297f",
+    "CMakeLists.txt": "e44db4f48d48ad7eb621dc47bc39543fe3165fc673c6bcd0e7bc1bdd0616d119",
+    "CMakePresets.json": "5cfd04cb98883899a9e70bb39dc70f74ee610b88ae34625dafac65f18f322a94",
+    "Core/Inc/adc.h": "0ac97025a4065f07b7b65a906bd0c45ea800215434ed43c287c1685507f3f612",
+    "Core/Inc/dma.h": "7cf6f7450a29d26303cbba5a3ca8c6cb24a02635d6a5ba4d05141fdfc75c4c49",
+    "Core/Inc/FreeRTOSConfig.h": "d2bcb007801ce7e5bf60a88459862bf032159704bbdebeb6e9e8aabdfb2ad8d4",
+    "Core/Inc/gpio.h": "e2d62f964a0b7f238384ed6a20a181d09df9647240a268dc547acf5b35099f74",
+    "Core/Inc/iwdg.h": "b012c075d782caee63b0d43a4110f20c88399c547cfd6421bd0d3dba71519856",
+    "Core/Inc/main.h": "3ad4fead1c9a75d98258a49a1a2f7a54928c4334215a2acf866b90e23a47b821",
+    "Core/Inc/robot_app.h": "695ce7559d3618862fb1e300053063385cf6b475cbc7b6d46c996cfc69df3103",
+    "Core/Inc/robot_core.h": "d8dadd79a404986c85fc956c82a6ad2d1d6b9cea8b216e70fe2bcaa1d21f4018",
+    "Core/Inc/robot_protocol.h": "f0addd3db92dba6d7f2953cd2a1a712f56ac60ea12a16bff6e3a354e77445acc",
+    "Core/Inc/spi.h": "d7bbafea487b2f2d85666ef9bfd684cdc100c4c9eb93dd4cbedd26f6206d6d4c",
+    "Core/Inc/stm32f4xx_hal_conf.h": "8cab7ff6707f3f419268c9d5e8924b4c11d48dc38389eb924c9a66d25e107580",
+    "Core/Inc/stm32f4xx_it.h": "45316430f238a7127b5cfc534277d8605ecc0529ff269ced4cbb72d2549d8004",
+    "Core/Inc/tim.h": "1a4ada4b353fc3847230da0a257eb7af890e224979a637bb20862e65cf2cbc0d",
+    "Core/Inc/usart.h": "2ddd1eaf81e3750b46df7222f4c34ae295bcdaaaa1152e4be4933d3a0ca90181",
+    "Core/Src/adc.c": "e182dc1f62b19d0c6179486075c9b5466620a72490e82c0c76cca717fd5219f8",
+    "Core/Src/dma.c": "6ba4f62da114100e2ff3a0a8888b3ce9e206a324c8a7afd3759fb3cb63fd0d2a",
+    "Core/Src/freertos.c": "60f482d0c18e68b119e14eb77c08f73230f2b9eacef6c95cccde8663851fbe24",
+    "Core/Src/gpio.c": "3bc66597e2baa7b863c87097d96f3984dc1771d41acd1f50ec02a5d0f90d8895",
+    "Core/Src/iwdg.c": "4867b8c9da67d1883df8ab8556d1d19e063ea006161a4f6897a88dd3f7566616",
+    "Core/Src/main.c": "6c53db0a6d2bc2812b4edf13d4228afde0cbae8dabd626e1e05386a2d802e939",
+    "Core/Src/robot_app.c": "6886aa4e6fe518d77c10f528d8bbacb9cfcd213d7dffcd68f91373dabe379087",
+    "Core/Src/robot_core.c": "1c7a418840c80575c92b5ee8512993ad1ff6b5e59dca81ebe212ed68f664e70a",
+    "Core/Src/robot_protocol.c": "b9a6dcc1fff1d83adafdd289d25205381e8493ed9cbf571aa5c85be98c0ddb4a",
+    "Core/Src/spi.c": "f4137fc0ffeebc3d949b32f1d569877da848e2577358495f443bfdcc89d64a86",
+    "Core/Src/stm32f4xx_hal_msp.c": "72185148391041d5c2cc7e25afdba43f678b36ffa48a5a8b6703daaed4e70cb2",
+    "Core/Src/stm32f4xx_hal_timebase_tim.c": "7d445eb1ba234edbd83518730dcb6c775b3710eb38436f56d95bdece3c106490",
+    "Core/Src/stm32f4xx_it.c": "a63b8cfa3bdb65757abe5a72013058ad46645a91601fa63b72296e09919fa181",
+    "Core/Src/syscalls.c": "73a05935e9cc8dd08a05a6a2f1714ccf6ed27166996b7be2130a217fb7a73d03",
+    "Core/Src/sysmem.c": "8a32b49aaf7b34c4d539f32e62521038346e9f8d35e4c5a2fb55eae126b08032",
+    "Core/Src/system_stm32f4xx.c": "077c7d9b06d04e9fe3d60ea68f9e228edf98b2f801f80e5349a3ba1465197b00",
+    "Core/Src/tim.c": "ca5a310390ff64f6790e01fb6b476985008d74e5e135274c4fcfcd0b334b2c19",
+    "Core/Src/usart.c": "bfa77eda06052bf4e4155b96f338c5648478d2cc7ceb9e8087d9b091ed8b8158",
+    "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f411xe.h": "a004ea331bba95df611fbe52bf40cefd75e843f244aa8f9c962e3541f0c5f4f1",
+    "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h": "fbce462cc1c35dca569d04b95042862ae00590c26286c3aafc8cd4a76fdff6b1",
+    "Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h": "6ba46a957d0c32196d03304b981db5be8c3969d41953a53a364ca861085277d1",
+    "Drivers/CMSIS/Device/ST/STM32F4xx/LICENSE.txt": "135fb2d86e9ecdf6824cc3bba21c72b8e380c07b055fbebb6b995463eb609baf",
+    "Drivers/CMSIS/Include/cachel1_armv7.h": "6cdb5b324f2fd1bb5b2f47298ba6e6777e735d7cad3bb8d942cd36e2c6e65328",
+    "Drivers/CMSIS/Include/cmsis_armcc.h": "d074534d7106cec83474b3b0a897bd2553e1a8895ecbd54f4f4fb25928066eee",
+    "Drivers/CMSIS/Include/cmsis_armclang.h": "11b39b96ddc1125124762b3423a77b90dd40ea5b4582a3513830245046b24311",
+    "Drivers/CMSIS/Include/cmsis_armclang_ltm.h": "8621969ea669a1b230ff2125a760ef66d575c48cb45e9e457f768909abcbda46",
+    "Drivers/CMSIS/Include/cmsis_compiler.h": "869640702d811c4c63abb52206715c891a93fd03be954df5ad40d378355af3d6",
+    "Drivers/CMSIS/Include/cmsis_gcc.h": "3d4e265d0aa42f888385ccf073666e6ebb5ec9f834760b9da27c474e177f708d",
+    "Drivers/CMSIS/Include/cmsis_iccarm.h": "f28119adbc81fb0e3c957c9aebe8fb423ad93634e76ead3caa2b0818d2e123ae",
+    "Drivers/CMSIS/Include/cmsis_version.h": "8cda7ac3ff6f0eb5e83c4fe613dd195151b24da54167f5c3c007e599a03f1edc",
+    "Drivers/CMSIS/Include/core_armv81mml.h": "255663bc446feb00e341d682f7f78ec6f301a5c1802d856bcdd18d7552393dff",
+    "Drivers/CMSIS/Include/core_armv8mbl.h": "b5a662723f65a9fe1fbde82b83681daec28aadb78c2dc95e531d6fb6bb396dde",
+    "Drivers/CMSIS/Include/core_armv8mml.h": "17021c385f47945f2376fbb30f2f2e3fc28bd0f3d97eb857d212c192c54ab3fc",
+    "Drivers/CMSIS/Include/core_cm0.h": "5cc53e723ee0e97455233f8dee892940209e2fff66071d66d74bab56c528b199",
+    "Drivers/CMSIS/Include/core_cm0plus.h": "a19e24c136145b4c72630d0ab7c83a7aef010f3ba165e34c56a05057a2d9fed5",
+    "Drivers/CMSIS/Include/core_cm1.h": "c243c4afb291068fe7078d2911b2f0001e78a4d5466c26728611b06147d65c2b",
+    "Drivers/CMSIS/Include/core_cm23.h": "b6fb9bb5faedffe8eec563550e21dc9097c9f64956258b2af51e6d4d88ca4411",
+    "Drivers/CMSIS/Include/core_cm3.h": "0fb7749ea828cad4fded65bbeefc3fd0cff1effbb7c784f7086526fd69e26719",
+    "Drivers/CMSIS/Include/core_cm33.h": "d5c5fc559cbbbc1e495af4ac2ea81959bcadb35aa69ecb1c20d183c3ed9cfeae",
+    "Drivers/CMSIS/Include/core_cm35p.h": "e52a069ffdacdbf000ffcc6f1766f0dcdfef1bb60f5e8ca0602bcbcfd2b69fa1",
+    "Drivers/CMSIS/Include/core_cm4.h": "d59a9e3ed4cf43a3c74a2e48f344d41be2b6363ef9394ea2c551052fe553a6af",
+    "Drivers/CMSIS/Include/core_cm55.h": "bf661f2b792ad123795207bafd405d6b250690c65a28232a92485d6fdbb76d98",
+    "Drivers/CMSIS/Include/core_cm7.h": "a361f5ff7b053831cdbbc068eae9609cd6681414c9a95c26df582d686a2378b8",
+    "Drivers/CMSIS/Include/core_cm85.h": "062019526b524285bee161459f65ce7c9bf827c2ceabc4101fd150f6d80b37f5",
+    "Drivers/CMSIS/Include/core_sc000.h": "4ec2d6ff893658c6bb7b1c56e6256087f3a2ed1e662c226e4ba11cfaad28d05d",
+    "Drivers/CMSIS/Include/core_sc300.h": "4ca0e6f1fec869e4942c70028ce2f3c9ae00a65a69c35f467840af3fc3d03ae5",
+    "Drivers/CMSIS/Include/core_starmc1.h": "47978dc5bfb51c5edd09178d99c9b9163d500d48181985da4ead5a3c20d9a85b",
+    "Drivers/CMSIS/Include/mpu_armv7.h": "de1b5eb9ed566527b66dc06f4ecb6a43ab6800f7dac47e87c9cb42984dca41bb",
+    "Drivers/CMSIS/Include/mpu_armv8.h": "467a5ce9d65d9b37fc32e01001ed184500d56576f303713d27b76e68dd67911c",
+    "Drivers/CMSIS/Include/pac_armv81.h": "f3497af055e95873809e4a79420e2b08915582466cef2eb4235d8e03faa7c3ab",
+    "Drivers/CMSIS/Include/pmu_armv8.h": "ef9aa2f1c5b03bea488d4b74d33db14acdc6c87e500273d68d75a6d3902a4f62",
+    "Drivers/CMSIS/Include/tz_context.h": "7fcc21fc190f6fd970390e9caaa6a86d72fd10f9edf4efab36f12aecf1a8baa0",
+    "Drivers/CMSIS/LICENSE.txt": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h": "c006468890df1e5fd6ab9f378af2f5648607164a80a2851a832e1a098e5cfdff",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h": "78f46c52267d3bb7a68349fbf02ecd9f6e2e375e3feb80ac0829a870bddcd514",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc.h": "5a9cd8e4b06ea0bda4a6f0568cf581a214461ef0fa8f15f39fa8599aa0399ff2",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc_ex.h": "10d9c6114a3c455342ad6e897a26adc29c03ec1c08165b4d640dc165ae4cfb24",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h": "9a63853adf125773901e75451eac8431680a4a31f9e0bf53f1f2b6a878215255",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h": "c6f30eaa09b8a72e7f503c757f312745ec10c317d37d568500dccab9587c1a6b",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h": "4dc4d29c8930a5ec06b6f4b13480bed13c238d2674b3afac47e6f71b2ae25b98",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h": "8aa0a347b502d924077675ad9bb446cf40b3a6dab47cf8a6b5a9f9e21dbfcf20",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h": "e786fc8c276267ec0650ab0fc5853b2ca63697131947321a4e7e7175554c3b04",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h": "b0d68b1b3ef9172687986cbaab80e0bad907e08993ef1766eb5599035131a173",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h": "2b6e01cf00f37574d95f15e25496b814d85b88796f58a47f9f2bef260b6c4fde",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h": "b37ac28b36e597feca914f63e8046967c092d6b372e1a70ca9ab9fbf37a3bae5",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h": "5829d91f2e060d30f5798dc71e4fef5d7ffa7d99da21e751ee03d527d664307f",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h": "5963c4ea366cfd6de3a91792a382de6327d86542a6278592cc2b79e594c8ad91",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h": "737303d56608ec998baf5261a3127af25ac0e0b428044ea0a0039ef85c8020ab",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h": "2a8a5905165b97971b44b5f0768e55ed30f28659d0bdf40dfc3e0eb9b1a34e1e",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h": "3f0cac843abd6c0ae3ef9a4edc6353b6f96052f8d297bf8a474f23bdd9a1576b",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h": "5d271e215214b0d83307e4ca3c85a90c3b36d101cd75e26b6f4b3b98a37c59ee",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h": "35780221cccec55b0954cd47725c415304eec98a80626589ef15737e650684a9",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h": "e730add583cea97e8259568f325f3a13147ffe05331120373cacf86acfba6676",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h": "97477ceb9c7477137b2cd629bcdf3e76f020b4d068b4bda918eb209c776f5311",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h": "caba7038fd35f65d7369e2e2262ccad59b59e7f66729a322966e2824fca902b9",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h": "5d79bf1566c0767f1985fcd106412d6cd4bdecad978aa8a5b2995320191c8040",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_adc.h": "3d52c9dfe3ecd03b1f66003d0c8f20b850b5885b1d365f27de34978517342d9b",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h": "dd633fe4127649dd610dd9d9841599ed554a145fdde20ae4ea085cfd5210c9e5",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_cortex.h": "b7c6d00b91d1df94ee68104735ad09e1e19c5dc5d526f1b74025c831353a9815",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dma.h": "94f66c2401fc2753a1832fb1dd96f2cfa7ba665879ba4d6b85de5cf8e444a6a3",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_exti.h": "96329e1fc07ea1d7db3a7970af4d97a5172e29cf9be5e7a45b7a011c960a33b9",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h": "b874a353f6075b18a7b352f8eac77497c32eff162ec0005be4c75346fdff3908",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_iwdg.h": "dcd3378833cb6346e93061ac688925f8b6ed41a2247a1f908df3ac94f86b54f5",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_pwr.h": "187dec9842b95cf7f2a448bbb7a2c1b98ac8c8d0ea69d68cbcd5b05c4eaeb6b9",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rcc.h": "e7f35b31956cc376aacf5406aceefd897ae8bc9fc9bbf164411ed30627d2c0ef",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_spi.h": "bba617faed14d1331bb68f0102a057bfb72fe4c0ff772c025ffc6ae15f4700ce",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_system.h": "fef5ea5a5bfb7f2c4059fb2c1262d884f0f25b379a3a982ddefd81c50ed5cd89",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h": "ecd43402eb66a91d63734ee50f7eed67ebafd2b354a3069df0e6a171b90f41cd",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h": "7c20ff842f7840d8d5b177d1283a5cff886e3de9cf0296e188ee196e3259506d",
+    "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_utils.h": "650207da540d4d262d0a82c23b0d970c8a83bb1f36a4b2fd65388331475154df",
+    "Drivers/STM32F4xx_HAL_Driver/LICENSE.txt": "d5a162f3eaf2b7b6762f00700017cae5695ebbdce7932fead8316448baafd9c1",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c": "1456812822a1bf149e34f0aeb349cf22effd67b1d848129f53b89474ccf8bb9c",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c": "c0b96aeb571e283f4ed3f737a9d91203fda18c8766396761ceaa7e5d8a4c86e7",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c": "c96e1886f304e8e23d4e3d60cce5edc2fdb73452dd3ebb5b463a57ece7ea3c40",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c": "18363923c4447c984ddda1ae1d6b3b7cf3ae4ded19933a561874dda3c69e56bc",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c": "f3da7dc31942b79a88349c7f7dd38f6b586656b47c6fc78c8283925176368763",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c": "000253cec2e4c9e0678add30a7b01f854b27f4271cd3124f43023b993eec54ea",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c": "1150dcd5b4ef4dd5c7c99af54272b7baf1e89054accf6887ef7526d400c24056",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c": "6803e334866857361fbab3a1ad6746f4ad6172fb6e325fcb2bd44cbcae67cff2",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c": "942c5264ade5416b321f5ac78dc8d93656e2fdfb048bee12710aa94a4fc4f06e",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c": "d4fbfc99a7f5298bd59080c6a5847169850ac7af3125986b1a9bcf6f058d1c55",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c": "72d8f3cb23a396cdbf9183c5cea2a0c00cfa0336def3736652480c4491f38788",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c": "7299b93d6639e72fb83c32927e514f2423224102587c0f49c4e78cd78ce28341",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c": "89ea9ba1d4d0d40b21a7094935bfb8ce2a9b90df4d742f5d04a51e1d7bbc8d68",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c": "fc8a26ad3a0f8359817c1b08c68af50b9f7905a69c44e4599225eaa53a66e856",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c": "13811ad463cc7f065e39a98a2c3af00f878f2de6535407fff1b5a97fd569525c",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c": "51c15df04a3bf41d372c6f1988e6298af7990c473ffa0396820168fc6a19d949",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c": "9625f0a66be05f8de04c46bb33a7f94f8c40feb2d758e61510c35beaf86abfab",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c": "5d9f7c06f7a06ac797cde196ed6ccfac67fdc034a3eb2770c2df40008e29490a",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c": "b3f85b80eccc5b00f5df119711c5dc8b93f7d297490a951aa600a971d28d6f6e",
+    "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c": "94dddd799cf2a02835070558faad3bc04c0b3ce96166e15b2bf7e6575148cb51",
+    "Final_project5.ioc": "d7591bb6ea3af9e9010d92bcc6b22073e94261417c79e7908a5b80c167a3644c",
+    "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h": "9f18b2e616411def39b415994b7fbe8e782a185e045c894ad2645c1ab7e83100",
+    "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c": "0dd9ec29eb5862c4520eede87b05e063a4c80223555140c0187e80f97ae9e8aa",
+    "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h": "f116a1a3f842194aabbbeddf3d0f9f345ab7d35d4de7be0f04af289f9b1fdfc8",
+    "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_mpool.h": "eed1c836ed2f0cde7d41a93da7e7e208c539d59162e872351526e1ddbd56b1b3",
+    "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_os2.h": "3ddb74193daf32483caee33e31a3ef0d40703e909e0e41e896839ccf37edcffc",
+    "Middlewares/Third_Party/FreeRTOS/Source/croutine.c": "e31cd1c9c280c919a92edc28885e9bebce589d4cfab71cefab832a73683200fb",
+    "Middlewares/Third_Party/FreeRTOS/Source/event_groups.c": "a72063c3977fad098a87a5430e04e9fc5b892d703e01fbe09ea907f67aacf20e",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/atomic.h": "b74ab6f4aae9a397565adb5f14c9d8e33b9f782a2e35f77535af751413ac68de",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h": "8df4c5eec7eb30262f09b7c47fc2eb0534a27721293b0d260a3398846494f9ac",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h": "382f8a7a0e00240fb69911dff8d8515248beb9dadfe77c22c4e5544f49cc76eb",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h": "3b9cbd64db721c4317544700fff4e42ac68d989f71b7d610b31087bb19175839",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h": "b7a81501c3f4ff9537df5c9a5e0231f37638cdc8324965ae10064128fded840f",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/list.h": "f9b239f168976f7b167e054fa72616826f55ae4d74d76b87c9e70b2df079363f",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/message_buffer.h": "504a77558f13b66fd1eec5adf4d81e274f0b54c12880424833c24f577be0800a",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/mpu_prototypes.h": "3fafd21399ef619a55b2f8112750d750685c8ae1cb458363d21ee37a105ac6e7",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h": "c1fc47acdb79efb0fb8a0fb8a169ae4423fdc3a6d820b2f81d49e8e077c1ed48",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/portable.h": "39795c8dded505f24f53646ecd8192251851c74f366d2a5b0aae3fbfa68c191b",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h": "399814721d9735e91d74ca07be3974edb20639acb46a6792230ff9f61f67b353",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/queue.h": "39d58a203f1b67fdb1099293914a2af9722d223586cfc5ff06e230e047919dea",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h": "b9b2ff28a0c80fa21443690bb28de64c8b9451cccd57e484de0bcf02fc367575",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h": "7d1d30b6c9ae34bebb26b14402f78a59a35ae826f460a1ad28534c9590b32151",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/StackMacros.h": "c27d1653d2f7f34292387cab8a8b074426cc1ef73aeaa27663d56ba634f7f8ab",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h": "0607fcca1927ba782a29a3814481d69db3569e6e53a68ebf2c01f5598a3af2b8",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/task.h": "830990f7b17b8e0ce3bdb0a7475d2cdc7d659eafff16b88a855c84c06a7a2a3e",
+    "Middlewares/Third_Party/FreeRTOS/Source/include/timers.h": "7fa62f648014533ce5bd8da1775ddd814cbf208f9af7c748a40bb8b50a8e8912",
+    "Middlewares/Third_Party/FreeRTOS/Source/LICENSE": "49678287e48228d68af25ed82841491552b0646e31a8080165758fa72b67105a",
+    "Middlewares/Third_Party/FreeRTOS/Source/list.c": "e735517f308fad5dd77d03b6858c16bdbc937bb9d0754735849fc7799ebe2b59",
+    "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c": "89f24a509ec85bf502724334c2607eeb7a432e1f26afbc9b7291254b8f7971dc",
+    "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h": "356ce2ec084883d8fc41d380910f828aee559f140e877629974752ea26a89792",
+    "Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c": "c697b88e48e9906a19cabef187e5797a5a45009144f9e473262752c86a5d2c50",
+    "Middlewares/Third_Party/FreeRTOS/Source/queue.c": "06a153c1ce111213af32dfc8797bd2e5c7819e264dfa338b4049f058dc1edb11",
+    "Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c": "4376714fecad0f72dc4c8b45236591a7e0ffe24dd018382f56e8b0dfc2230b28",
+    "Middlewares/Third_Party/FreeRTOS/Source/tasks.c": "8cb1eabe18f130b2b8980e880847f773fb12a4071c763d26c51624223b32a3a4",
+    "Middlewares/Third_Party/FreeRTOS/Source/timers.c": "0d16405e621a2c4b003b5f0324b9713cd4865364133df6f742f482a6b2dbc773",
+    "Package_license.md": "2fe52ca80ec3d84064631a051a914b418aa65b9126ae5131ea323213a8be5aa2",
+    "pinmap.json": "da0960d253e7bdd0e52c2bfd5da0faef95826c5a12dc8ee5a0ceae84b9013045",
+    "README.md": "e9a4b7233f95b32f8f1aeaec7378d1a18d8e30c962c23408a6350e84e6ef43db",
+    "source_snapshot.json": "1b8c0a26c754050ed704003103262b30a8163b614fd2bec01673e1d0f9d4c3cd",
+    "startup_stm32f411xe.s": "56ddcedb809afac016f60eaa61d025751eed31f3fd8e2252fb7f60cb137349e4",
+    "STM32F411xx_FLASH.ld": "fae6dc0c1ef3ac9ef41439b75f33988ec88302c57262185843fe30e82007ce46",
+    "tests/test_host_protocol.py": "d1f4fbce571e29ddc175c6d6a547da6640dcf2166ba95f18d479f19ad9922286",
+    "tests/test_robot_core.c": "ac323a6f589d31fd480c3f0a2386160a14ba0039356ba95958df8432119244d5",
+    "tools/build_and_verify.py": "ce3e8c3bad47d090869dcc70de9e806e7a74bd27f1b73b6706889b673f49477f",
+    "tools/calibration.template.json": "7dd79f262df0b30a041679091f3973fbe2c42654ccd411d95ce6b5ee019f19a6",
+    "tools/prototype_control.py": "bec0d277b8de77072c0cd97872be39de6b6dbf8480881fffb18b90aabe1abdbc",
+    "tools/verify_sources.py": "4c7c3073da284ff59c0eede46c9520ee290e3d371d9c7508536da8b509d61643"
+  }
+}

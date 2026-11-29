@@ -1,0 +1,4890 @@
+{
+  "status": "review_required",
+  "capability": "solidworks-engineering-drawing",
+  "sourceModel": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Fit_Coupon_8mm_19mm.SLDPRT",
+  "outputs": {
+    "slddrw": {
+      "path": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\drawings\\Fit_Coupon_delivery\\Fit_Coupon.SLDDRW",
+      "exists": true,
+      "size_bytes": 141578
+    },
+    "pdf": {
+      "path": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\drawings\\Fit_Coupon_delivery\\Fit_Coupon.pdf",
+      "exists": true,
+      "size_bytes": 80347
+    },
+    "previews": [
+      {
+        "path": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\drawings\\Fit_Coupon_delivery\\previews\\Fit_Coupon_front.bmp",
+        "exists": true,
+        "size_bytes": 4800054,
+        "width": 1600,
+        "height": 1000,
+        "unique_sample_values": 3,
+        "dark_pixel_ratio": 0.029405381944444444,
+        "likely_blank": false
+      }
+    ]
+  },
+  "manual_review_required": true,
+  "generation": {
+    "status": "pass",
+    "stage": "review",
+    "source_model": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Fit_Coupon_8mm_19mm.SLDPRT",
+    "standard": "GB_T",
+    "projection": "first_angle",
+    "sheetSetup": {
+      "status": "pass",
+      "paper_size": "A3",
+      "selected": "C:\\ProgramData\\SOLIDWORKS\\SOLIDWORKS 2026\\lang\\Chinese-Simplified\\sheetformat\\a3 - gb.slddrt",
+      "candidates": [
+        {
+          "path": "C:\\ProgramData\\SOLIDWORKS\\SOLIDWORKS 2026\\lang\\Chinese-Simplified\\sheetformat\\a3 - gb.slddrt",
+          "exists": true,
+          "is_sheet_format": true,
+          "paper_match": true,
+          "gbt_candidate": true,
+          "localized_candidate": true,
+          "score": 17
+        },
+        {
+          "path": "C:\\ProgramData\\SOLIDWORKS\\SOLIDWORKS 2026\\lang\\english\\sheetformat\\a3 - gb.slddrt",
+          "exists": true,
+          "is_sheet_format": true,
+          "paper_match": true,
+          "gbt_candidate": true,
+          "localized_candidate": false,
+          "score": 15
+        }
+      ],
+      "gbt_content_verified": false,
+      "manual_review_required": true,
+      "error_code": null,
+      "stage": "create",
+      "configured": true,
+      "projection": "first_angle",
+      "sheet_name": "图纸1"
+    },
+    "layout": {
+      "status": "pass",
+      "paper_size": "A3",
+      "projection": "first_angle",
+      "gap_m": 0.055,
+      "sheet": {
+        "width_m": 0.42,
+        "height_m": 0.297
+      },
+      "working_area": {
+        "left": 0.012,
+        "bottom": 0.122,
+        "right": 0.408,
+        "top": 0.285
+      },
+      "title_block_box": {
+        "left": 0.22799999999999998,
+        "bottom": 0.012,
+        "right": 0.408,
+        "top": 0.067
+      },
+      "scale": 1.0,
+      "scale_ratio": [
+        1,
+        1
+      ],
+      "views": [
+        {
+          "name": "*Front",
+          "center": [
+            0.28,
+            0.2
+          ],
+          "box": {
+            "left": 0.1785,
+            "bottom": 0.20899999999999996,
+            "right": 0.3025,
+            "top": 0.25899999999999995
+          },
+          "actual_center": [
+            0.28,
+            0.2
+          ],
+          "explicit_position": true
+        },
+        {
+          "name": "*Top",
+          "center": [
+            0.28,
+            0.13
+          ],
+          "box": {
+            "left": 0.1785,
+            "bottom": 0.14799999999999996,
+            "right": 0.3025,
+            "top": 0.15399999999999997
+          },
+          "actual_center": [
+            0.28,
+            0.13
+          ],
+          "explicit_position": true
+        },
+        {
+          "name": "*Right",
+          "center": [
+            0.14,
+            0.2
+          ],
+          "box": {
+            "left": 0.11749999999999998,
+            "bottom": 0.20899999999999996,
+            "right": 0.12349999999999998,
+            "top": 0.25899999999999995
+          },
+          "actual_center": [
+            0.14,
+            0.2
+          ],
+          "explicit_position": true
+        }
+      ],
+      "manual_review_required": true
+    },
+    "views": {
+      "status": "pass",
+      "stage": "create",
+      "backend": "native_first_angle_via_3rd_angle",
+      "creation_method": "Create3rdAngleViews2",
+      "mapping_method": "base_and_position",
+      "native_view_diagnostics": [
+        {
+          "name": "工程图视图1",
+          "orientation": "*前视",
+          "position": [
+            0.09450000000000001,
+            0.11068999999999998
+          ],
+          "has_base_view": false,
+          "referenced_model": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Fit_Coupon_8mm_19mm.SLDPRT"
+        },
+        {
+          "name": "工程图视图2",
+          "orientation": "",
+          "position": [
+            0.09450000000000001,
+            0.22949
+          ],
+          "has_base_view": true,
+          "referenced_model": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Fit_Coupon_8mm_19mm.SLDPRT"
+        },
+        {
+          "name": "工程图视图3",
+          "orientation": "",
+          "position": [
+            0.2415,
+            0.11068999999999998
+          ],
+          "has_base_view": true,
+          "referenced_model": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Fit_Coupon_8mm_19mm.SLDPRT"
+        }
+      ],
+      "layout_refinement": {
+        "status": "pass",
+        "method": "native_outline",
+        "projection": "first_angle",
+        "gap_m": 0.055,
+        "adjustments": [
+          {
+            "view": "*Right",
+            "axis": "x",
+            "delta_m": -0.011880000000000196,
+            "center": [
+              0.10861999999999979,
+              0.23399999999999996
+            ]
+          },
+          {
+            "view": "*Top",
+            "axis": "y",
+            "delta_m": -0.011880000000000085,
+            "center": [
+              0.2405,
+              0.13911999999999988
+            ]
+          }
+        ],
+        "error_code": null,
+        "manual_review_required": true
+      },
+      "views": [
+        {
+          "name": "*Front",
+          "actual_name": "工程图视图1",
+          "orientation": "*前视",
+          "center": [
+            0.28,
+            0.2
+          ],
+          "actual_center": [
+            0.28,
+            0.2
+          ],
+          "position_verified": true,
+          "scale_ratio": [
+            1,
+            1
+          ],
+          "explicit_position": true
+        },
+        {
+          "name": "*Top",
+          "actual_name": "工程图视图2",
+          "orientation": "",
+          "center": [
+            0.28,
+            0.13
+          ],
+          "actual_center": [
+            0.28,
+            0.13
+          ],
+          "position_verified": true,
+          "scale_ratio": [
+            1,
+            1
+          ],
+          "layout_refined_from_native_outline": true,
+          "explicit_position": true
+        },
+        {
+          "name": "*Right",
+          "actual_name": "工程图视图3",
+          "orientation": "",
+          "center": [
+            0.14,
+            0.2
+          ],
+          "actual_center": [
+            0.14,
+            0.2
+          ],
+          "position_verified": true,
+          "scale_ratio": [
+            1,
+            1
+          ],
+          "layout_refined_from_native_outline": true,
+          "explicit_position": true
+        }
+      ],
+      "view_count": 3,
+      "retryable": false,
+      "error_code": null,
+      "manual_review_required": true
+    },
+    "professionalAnnotations": {
+      "centerMarks": {
+        "status": "not_requested",
+        "requested": false,
+        "requirements": [],
+        "manual_review_required": false,
+        "error_code": null
+      }
+    },
+    "dimensions": {
+      "inserted": true,
+      "arrangement": {
+        "status": "pass",
+        "method": "explicit_positions"
+      }
+    },
+    "bom": {
+      "requested": false,
+      "created": false,
+      "status": "not_requested"
+    },
+    "notes": [
+      {
+        "text": "V5 试制审查图；制造定稿和实物验收待完成。",
+        "created": true,
+        "position_requested_m": [
+          0.045,
+          0.02,
+          0.0
+        ],
+        "positioned": true,
+        "text_evidence": "V5 试制审查图；制造定稿和实物验收待完成。",
+        "position_evidence_m": [
+          0.045,
+          0.02,
+          0.0
+        ],
+        "box": null,
+        "box_source": "deferred_to_structure_inspection",
+        "verified": true,
+        "status": "pass",
+        "error_code": null
+      },
+      {
+        "text": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+        "created": true,
+        "position_requested_m": [
+          0.045,
+          0.03,
+          0.0
+        ],
+        "positioned": true,
+        "text_evidence": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+        "position_evidence_m": [
+          0.044999999999999984,
+          0.030000000000000027,
+          0.0
+        ],
+        "box": null,
+        "box_source": "deferred_to_structure_inspection",
+        "verified": true,
+        "status": "pass",
+        "error_code": null
+      },
+      {
+        "text": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+        "created": true,
+        "position_requested_m": [
+          0.045,
+          0.04,
+          0.0
+        ],
+        "positioned": true,
+        "text_evidence": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+        "position_evidence_m": [
+          0.044999999999999984,
+          0.040000000000000036,
+          0.0
+        ],
+        "box": null,
+        "box_source": "deferred_to_structure_inspection",
+        "verified": true,
+        "status": "pass",
+        "error_code": null
+      },
+      {
+        "text": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+        "created": true,
+        "position_requested_m": [
+          0.045,
+          0.05,
+          0.0
+        ],
+        "positioned": true,
+        "text_evidence": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+        "position_evidence_m": [
+          0.04499999999999996,
+          0.050000000000000044,
+          0.0
+        ],
+        "box": null,
+        "box_source": "deferred_to_structure_inspection",
+        "verified": true,
+        "status": "pass",
+        "error_code": null
+      },
+      {
+        "text": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+        "created": true,
+        "position_requested_m": [
+          0.045,
+          0.06,
+          0.0
+        ],
+        "positioned": true,
+        "text_evidence": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+        "position_evidence_m": [
+          0.044999999999999984,
+          0.06000000000000005,
+          0.0
+        ],
+        "box": null,
+        "box_source": "deferred_to_structure_inspection",
+        "verified": true,
+        "status": "pass",
+        "error_code": null
+      }
+    ],
+    "structure": {
+      "status": "pass",
+      "stage": "review",
+      "sheets": [
+        "图纸1"
+      ],
+      "views": [
+        {
+          "sheet": "图纸1",
+          "name": "工程图视图1",
+          "type": 7,
+          "orientation": "*前视",
+          "semantic_view": "front",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "box": {
+            "left": 0.21206000000000003,
+            "bottom": 0.16906000000000002,
+            "right": 0.34794,
+            "top": 0.23094
+          }
+        },
+        {
+          "sheet": "图纸1",
+          "name": "工程图视图2",
+          "type": 4,
+          "orientation": "",
+          "semantic_view": "top",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "box": {
+            "left": 0.21206000000000003,
+            "bottom": 0.12105999999999992,
+            "right": 0.34794,
+            "top": 0.1389400000000001
+          }
+        },
+        {
+          "sheet": "图纸1",
+          "name": "工程图视图3",
+          "type": 4,
+          "orientation": "",
+          "semantic_view": "right",
+          "scale": [
+            1.0,
+            1.0
+          ],
+          "box": {
+            "left": 0.1310599999999998,
+            "bottom": 0.16906000000000002,
+            "right": 0.14894000000000024,
+            "top": 0.23094
+          }
+        }
+      ],
+      "dimensions": [
+        {
+          "sheet": "图纸1",
+          "view": "工程图视图1",
+          "semantic_view": "front",
+          "name": "CAD_DIM__overall__COUPON_X@工程图视图1",
+          "type": 2,
+          "text": "",
+          "box": {
+            "left": 0.26964860031894455,
+            "bottom": 0.22764860031894452,
+            "right": 0.2903513996810555,
+            "top": 0.24835139968105546
+          },
+          "box_source": "estimated",
+          "box_confidence": "low",
+          "box_evidence": {
+            "box": {
+              "left": 0.26964860031894455,
+              "bottom": 0.22764860031894452,
+              "right": 0.2903513996810555,
+              "top": 0.24835139968105546
+            },
+            "source": "estimated",
+            "confidence": "low",
+            "method": "annotation_position_text_format_arbitrary_rotation_envelope",
+            "native_bounding_box_available": false,
+            "position_m": [
+              0.28,
+              0.238
+            ],
+            "text_evidence": {
+              "parts": [],
+              "estimation_lines": [
+                "0000.000"
+              ],
+              "source": "conservative_value_placeholder",
+              "rendered_value_available": false
+            },
+            "text_format": {
+              "source": "IAnnotation.GetTextFormat(0)",
+              "char_height_m": 0.0035,
+              "width_factor": 1.0,
+              "char_spacing_factor": 1.0,
+              "char_height_available": true,
+              "width_factor_available": true,
+              "char_spacing_factor_available": true
+            },
+            "estimated_unrotated_size_m": {
+              "width": 0.01736,
+              "height": 0.004375
+            },
+            "padding_m": 0.0014000000000000002,
+            "orientation_assumption": "unknown_angle_conservative_square_envelope",
+            "limitations": [
+              "SolidWorks 2026 IAnnotation 不提供尺寸文字原生包围盒",
+              "主尺寸格式化值可能不由 GetText 返回，缺失时使用保守占位宽度",
+              "估算只能用于碰撞风险筛查，最终交付仍需 PDF/BMP 目视复核"
+            ]
+          },
+          "is_hole_callout": false,
+          "hole_callout_variables": [],
+          "id": "COUPON_X",
+          "kind": "overall",
+          "value_mm": 124.0,
+          "value_degrees": null,
+          "basic": false,
+          "prefix": ""
+        },
+        {
+          "sheet": "图纸1",
+          "view": "工程图视图1",
+          "semantic_view": "front",
+          "name": "CAD_DIM__overall__COUPON_Y@工程图视图1",
+          "type": 2,
+          "text": "",
+          "box": {
+            "left": 0.3446486003189445,
+            "bottom": 0.18964860031894454,
+            "right": 0.36535139968105546,
+            "top": 0.21035139968105548
+          },
+          "box_source": "estimated",
+          "box_confidence": "low",
+          "box_evidence": {
+            "box": {
+              "left": 0.3446486003189445,
+              "bottom": 0.18964860031894454,
+              "right": 0.36535139968105546,
+              "top": 0.21035139968105548
+            },
+            "source": "estimated",
+            "confidence": "low",
+            "method": "annotation_position_text_format_arbitrary_rotation_envelope",
+            "native_bounding_box_available": false,
+            "position_m": [
+              0.355,
+              0.2
+            ],
+            "text_evidence": {
+              "parts": [],
+              "estimation_lines": [
+                "0000.000"
+              ],
+              "source": "conservative_value_placeholder",
+              "rendered_value_available": false
+            },
+            "text_format": {
+              "source": "IAnnotation.GetTextFormat(0)",
+              "char_height_m": 0.0035,
+              "width_factor": 1.0,
+              "char_spacing_factor": 1.0,
+              "char_height_available": true,
+              "width_factor_available": true,
+              "char_spacing_factor_available": true
+            },
+            "estimated_unrotated_size_m": {
+              "width": 0.01736,
+              "height": 0.004375
+            },
+            "padding_m": 0.0014000000000000002,
+            "orientation_assumption": "unknown_angle_conservative_square_envelope",
+            "limitations": [
+              "SolidWorks 2026 IAnnotation 不提供尺寸文字原生包围盒",
+              "主尺寸格式化值可能不由 GetText 返回，缺失时使用保守占位宽度",
+              "估算只能用于碰撞风险筛查，最终交付仍需 PDF/BMP 目视复核"
+            ]
+          },
+          "is_hole_callout": false,
+          "hole_callout_variables": [],
+          "id": "COUPON_Y",
+          "kind": "overall",
+          "value_mm": 50.0,
+          "value_degrees": null,
+          "basic": false,
+          "prefix": ""
+        },
+        {
+          "sheet": "图纸1",
+          "view": "工程图视图1",
+          "semantic_view": "front",
+          "name": "CAD_DIM__diameter__SMALLEST_HOLE@工程图视图1",
+          "type": 6,
+          "text": "",
+          "box": {
+            "left": 0.18894787400177782,
+            "bottom": 0.1839478740017778,
+            "right": 0.23105212599822217,
+            "top": 0.22605212599822216
+          },
+          "box_source": "estimated",
+          "box_confidence": "low",
+          "box_evidence": {
+            "box": {
+              "left": 0.18894787400177782,
+              "bottom": 0.1839478740017778,
+              "right": 0.23105212599822217,
+              "top": 0.22605212599822216
+            },
+            "source": "estimated",
+            "confidence": "low",
+            "method": "annotation_position_text_format_arbitrary_rotation_envelope",
+            "native_bounding_box_available": false,
+            "position_m": [
+              0.21,
+              0.205
+            ],
+            "text_evidence": {
+              "parts": [
+                {
+                  "index": 1,
+                  "kind": "prefix",
+                  "text": "<MOD-DIAM>"
+                }
+              ],
+              "estimation_lines": [
+                "<MOD-DIAM>0000.000"
+              ],
+              "source": "explicit_parts_plus_conservative_value_placeholder",
+              "rendered_value_available": false
+            },
+            "text_format": {
+              "source": "IAnnotation.GetTextFormat(0)",
+              "char_height_m": 0.0035,
+              "width_factor": 1.0,
+              "char_spacing_factor": 1.0,
+              "char_height_available": true,
+              "width_factor_available": true,
+              "char_spacing_factor_available": true
+            },
+            "estimated_unrotated_size_m": {
+              "width": 0.03905999999999999,
+              "height": 0.004375
+            },
+            "padding_m": 0.0014000000000000002,
+            "orientation_assumption": "unknown_angle_conservative_square_envelope",
+            "limitations": [
+              "SolidWorks 2026 IAnnotation 不提供尺寸文字原生包围盒",
+              "主尺寸格式化值可能不由 GetText 返回，缺失时使用保守占位宽度",
+              "估算只能用于碰撞风险筛查，最终交付仍需 PDF/BMP 目视复核"
+            ]
+          },
+          "is_hole_callout": false,
+          "hole_callout_variables": [],
+          "id": "SMALLEST_HOLE",
+          "kind": "diameter",
+          "value_mm": 8.000000000000007,
+          "value_degrees": null,
+          "basic": false,
+          "prefix": "<MOD-DIAM>"
+        }
+      ],
+      "notes": [
+        {
+          "sheet": "图纸1",
+          "owner_view": "工程图视图1",
+          "owner_view_type": 7,
+          "note_kind": "note",
+          "text": "V5 试制审查图；制造定稿和实物验收待完成。",
+          "position_m": [
+            0.045,
+            0.02,
+            0.0
+          ],
+          "box": {
+            "left": 0.044949327193081395,
+            "bottom": 0.015008544932138213,
+            "right": 0.10764604027684849,
+            "top": 0.020019620513182845
+          }
+        },
+        {
+          "sheet": "图纸1",
+          "owner_view": "工程图视图1",
+          "owner_view_type": 7,
+          "note_kind": "note",
+          "text": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+          "position_m": [
+            0.044999999999999984,
+            0.030000000000000027,
+            0.0
+          ],
+          "box": {
+            "left": 0.044949327193081395,
+            "bottom": 0.025030696094227367,
+            "right": 0.12570921969689292,
+            "top": 0.030041771675272
+          }
+        },
+        {
+          "sheet": "图纸1",
+          "owner_view": "工程图视图1",
+          "owner_view_type": 7,
+          "note_kind": "note",
+          "text": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+          "position_m": [
+            0.044999999999999984,
+            0.040000000000000036,
+            0.0
+          ],
+          "box": {
+            "left": 0.044949327193081395,
+            "bottom": 0.03505284725631652,
+            "right": 0.1359644441418214,
+            "top": 0.040063922837361154
+          }
+        },
+        {
+          "sheet": "图纸1",
+          "owner_view": "工程图视图1",
+          "owner_view_type": 7,
+          "note_kind": "note",
+          "text": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+          "position_m": [
+            0.04499999999999996,
+            0.050000000000000044,
+            0.0
+          ],
+          "box": {
+            "left": 0.044949327193081395,
+            "bottom": 0.045074998418405676,
+            "right": 0.17045929000203525,
+            "top": 0.05008607399945031
+          }
+        },
+        {
+          "sheet": "图纸1",
+          "owner_view": "工程图视图1",
+          "owner_view_type": 7,
+          "note_kind": "note",
+          "text": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+          "position_m": [
+            0.044999999999999984,
+            0.06000000000000005,
+            0.0
+          ],
+          "box": {
+            "left": 0.044949327193081395,
+            "bottom": 0.05509714958049494,
+            "right": 0.1466858151524284,
+            "top": 0.060108225161539464
+          }
+        }
+      ],
+      "tables": [],
+      "professional_annotations": {
+        "center_marks": [
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.2327450661151731,
+              0.18467504722512362,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                -44.0,
+                -13.0,
+                6.0
+              ],
+              "radiusMm": 4.0
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.22826953202353606,
+              0.2054782371596686,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                -44.0,
+                11.0,
+                6.0
+              ],
+              "radiusMm": 9.5
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.2547043794416127,
+              0.18464598531543766,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                -22.0,
+                -13.0,
+                6.0
+              ],
+              "radiusMm": 4.05
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.2502288453499757,
+              0.20544917524998263,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                -22.0,
+                11.0,
+                6.0
+              ],
+              "radiusMm": 9.55
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.2766636927680524,
+              0.18461692340575173,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                0.0,
+                -13.0,
+                6.0
+              ],
+              "radiusMm": 4.1
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.2721881586764154,
+              0.2054201133402967,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                0.0,
+                11.0,
+                6.0
+              ],
+              "radiusMm": 9.6
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.29862300609449205,
+              0.18458786149606576,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                22.0,
+                -13.0,
+                6.0
+              ],
+              "radiusMm": 4.15
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.294147472002855,
+              0.20539105143061073,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                22.0,
+                11.0,
+                6.0
+              ],
+              "radiusMm": 9.65
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.32058231942093174,
+              0.1845587995863798,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                44.0,
+                -13.0,
+                6.0
+              ],
+              "radiusMm": 4.2
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          },
+          {
+            "kind": "center_mark",
+            "sheet": "图纸1",
+            "view": "工程图视图1",
+            "semantic_view": "front",
+            "text_parts": [],
+            "box": null,
+            "id": null,
+            "position_m": [
+              0.3161067853292947,
+              0.20536198952092477,
+              0.003
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                44.0,
+                11.0,
+                6.0
+              ],
+              "radiusMm": 9.7
+            },
+            "size_m": 0.0025,
+            "show_lines": true,
+            "style": 2
+          }
+        ],
+        "center_lines": [],
+        "hole_callouts": [],
+        "datum_tags": [],
+        "geometric_tolerances": [],
+        "surface_finish_symbols": [],
+        "weld_symbols": []
+      },
+      "template_path": "C:\\ProgramData\\SOLIDWORKS\\SOLIDWORKS 2026\\lang\\Chinese-Simplified\\sheetformat\\a3 - gb.slddrt",
+      "paper_size": "A3",
+      "sheet_size": {
+        "width_m": 0.42,
+        "height_m": 0.297
+      },
+      "title_block": {
+        "candidate": true,
+        "gbt_candidate": true,
+        "content_verified": false,
+        "fields": {},
+        "box": {
+          "left": 0.22799999999999998,
+          "bottom": 0.012,
+          "right": 0.408,
+          "top": 0.067
+        }
+      },
+      "view_count": 3,
+      "dimension_count": 3,
+      "table_count": 0,
+      "view_outline_count": 3,
+      "dimension_box_count": 3,
+      "native_dimension_box_count": 0,
+      "estimated_dimension_box_count": 3,
+      "low_confidence_dimension_box_count": 3,
+      "manual_review_required": true,
+      "retryable": false,
+      "error_code": null,
+      "checks": [
+        {
+          "id": "drawing-views",
+          "status": "pass",
+          "message": "工程图包含视图"
+        },
+        {
+          "id": "drawing-template",
+          "status": "pass",
+          "message": "已读取图框模板"
+        },
+        {
+          "id": "drawing-a3-sheet",
+          "status": "pass",
+          "message": "当前图幅识别为 A3"
+        },
+        {
+          "id": "drawing-gbt-template",
+          "status": "pass",
+          "message": "模板名称是 GB/T 候选，内容仍需目视复核"
+        },
+        {
+          "id": "drawing-dimensions",
+          "status": "pass",
+          "message": "已读取真实尺寸实体"
+        },
+        {
+          "id": "drawing-view-outlines",
+          "status": "pass",
+          "message": "已读取全部视图边界"
+        },
+        {
+          "id": "drawing-dimension-boxes",
+          "status": "warning",
+          "message": "原生边界 0/3，保守估算 3/3；估算不等于原生证据"
+        }
+      ]
+    },
+    "manual_review_required": true,
+    "error_code": null
+  },
+  "review": {
+    "status": "pass",
+    "stage": "review",
+    "standard": "GB_T",
+    "projection": "first_angle",
+    "document_type": "part",
+    "checks": [
+      {
+        "id": "drawing-view-count",
+        "status": "pass",
+        "message": "读取到 3 个工程图视图"
+      },
+      {
+        "id": "drawing-view-boxes",
+        "status": "pass",
+        "message": "视图边界完整"
+      },
+      {
+        "id": "drawing-dimension-boxes",
+        "status": "pass",
+        "message": "尺寸文字边界完整（SolidWorks 原生或最终 PDF 矢量文字）"
+      },
+      {
+        "id": "drawing-dimension-estimate-provenance",
+        "status": "pass",
+        "message": "没有使用估算尺寸边界"
+      },
+      {
+        "id": "drawing-title-block-box",
+        "status": "pass",
+        "message": "标题栏区域可用于碰撞检查"
+      },
+      {
+        "id": "drawing-note-boxes",
+        "status": "pass",
+        "message": "注释边界完整（PDF 回填 0 项）"
+      },
+      {
+        "id": "drawing-layout-collisions",
+        "status": "pass",
+        "message": "未发现结构化布局碰撞风险"
+      },
+      {
+        "id": "drawing-pixel-preview",
+        "status": "pass",
+        "message": "BMP 预览存在且非空，可辅助目视确认"
+      },
+      {
+        "id": "drawing-required-views",
+        "status": "pass",
+        "message": "必需视图 3 项，缺失 0 项",
+        "missing": []
+      },
+      {
+        "id": "drawing-required-dimensions",
+        "status": "pass",
+        "message": "必需尺寸 3 项，缺失 0 项",
+        "missing": []
+      },
+      {
+        "id": "drawing-hole-requirements",
+        "status": "pass",
+        "message": "孔槽要求 0 项，缺失 0 项",
+        "missing": []
+      },
+      {
+        "id": "drawing-professional-annotations",
+        "status": "pass",
+        "message": "专业标注 0 项，缺失 0 项",
+        "missing": []
+      },
+      {
+        "id": "drawing-model-dimensions",
+        "status": "pass",
+        "message": "已读取模型尺寸实体"
+      },
+      {
+        "id": "drawing-notes",
+        "status": "pass",
+        "message": "必需注释 5 项，COM 缺失 0 项，PDF 缺失 0 项",
+        "missing_structure": [],
+        "missing_position": [],
+        "missing_pdf": []
+      },
+      {
+        "id": "drawing-bom",
+        "status": "pass",
+        "message": "BOM要求=False，BOM表=0，可验证=0",
+        "reason": null
+      },
+      {
+        "id": "drawing-title-block",
+        "status": "pass",
+        "message": "标题栏字段已结构化核验",
+        "mismatches": [],
+        "content_verified": null
+      },
+      {
+        "id": "drawing-pdf-text-layout",
+        "status": "pass",
+        "message": "PDF 矢量文字边界已读取。"
+      },
+      {
+        "id": "drawing-pdf-rendered-dimension-boxes",
+        "status": "pass",
+        "message": "最终 PDF 尺寸文字框匹配 3/3",
+        "unmatched_dimension_indexes": []
+      }
+    ],
+    "findings": [],
+    "layout": {
+      "status": "pass",
+      "stage": "review",
+      "checks": [
+        {
+          "id": "drawing-view-count",
+          "status": "pass",
+          "message": "读取到 3 个工程图视图"
+        },
+        {
+          "id": "drawing-view-boxes",
+          "status": "pass",
+          "message": "视图边界完整"
+        },
+        {
+          "id": "drawing-dimension-boxes",
+          "status": "pass",
+          "message": "尺寸文字边界完整（SolidWorks 原生或最终 PDF 矢量文字）"
+        },
+        {
+          "id": "drawing-dimension-estimate-provenance",
+          "status": "pass",
+          "message": "没有使用估算尺寸边界"
+        },
+        {
+          "id": "drawing-title-block-box",
+          "status": "pass",
+          "message": "标题栏区域可用于碰撞检查"
+        },
+        {
+          "id": "drawing-note-boxes",
+          "status": "pass",
+          "message": "注释边界完整（PDF 回填 0 项）"
+        },
+        {
+          "id": "drawing-layout-collisions",
+          "status": "pass",
+          "message": "未发现结构化布局碰撞风险"
+        },
+        {
+          "id": "drawing-pixel-preview",
+          "status": "pass",
+          "message": "BMP 预览存在且非空，可辅助目视确认"
+        }
+      ],
+      "findings": [],
+      "evidence_summary": {
+        "dimension_count": 3,
+        "native_dimension_box_count": 0,
+        "rendered_dimension_box_count": 3,
+        "estimated_dimension_box_count": 0,
+        "confirmed_collision_count": 0,
+        "estimated_collision_risk_count": 0,
+        "pixel_preview_available": true,
+        "estimated_evidence_is_native": false
+      },
+      "manual_review_required": false,
+      "retryable": false,
+      "error_code": null
+    },
+    "view_evidence": {
+      "required_count": 3,
+      "matched_count": 3,
+      "missing": [],
+      "checks": [
+        {
+          "id": "front",
+          "kind": "standard",
+          "passed": true,
+          "matched_view_index": 0
+        },
+        {
+          "id": "top",
+          "kind": "standard",
+          "passed": true,
+          "matched_view_index": 1
+        },
+        {
+          "id": "right",
+          "kind": "standard",
+          "passed": true,
+          "matched_view_index": 2
+        }
+      ],
+      "status": "pass"
+    },
+    "dimension_evidence": {
+      "required_count": 3,
+      "matched_count": 3,
+      "missing": [],
+      "checks": [
+        {
+          "id": "COUPON_X",
+          "passed": true,
+          "matched_dimension": "COUPON_X",
+          "mismatches": [],
+          "expected": {
+            "id": "COUPON_X",
+            "kind": "overall",
+            "view": "front",
+            "valueMm": 124,
+            "positionMm": [
+              280,
+              238
+            ],
+            "axis": "horizontal",
+            "target": {
+              "kind": "line",
+              "startMm": [
+                -62,
+                -25,
+                6
+              ],
+              "endMm": [
+                62,
+                -25,
+                6
+              ]
+            }
+          }
+        },
+        {
+          "id": "COUPON_Y",
+          "passed": true,
+          "matched_dimension": "COUPON_Y",
+          "mismatches": [],
+          "expected": {
+            "id": "COUPON_Y",
+            "kind": "overall",
+            "view": "front",
+            "valueMm": 50,
+            "positionMm": [
+              355,
+              200
+            ],
+            "axis": "vertical",
+            "target": {
+              "kind": "line",
+              "startMm": [
+                62,
+                -25,
+                6
+              ],
+              "endMm": [
+                62,
+                25,
+                6
+              ]
+            }
+          }
+        },
+        {
+          "id": "SMALLEST_HOLE",
+          "passed": true,
+          "matched_dimension": "SMALLEST_HOLE",
+          "mismatches": [],
+          "expected": {
+            "id": "SMALLEST_HOLE",
+            "kind": "diameter",
+            "view": "front",
+            "valueMm": 8,
+            "positionMm": [
+              210,
+              205
+            ],
+            "target": {
+              "kind": "circle",
+              "centerMm": [
+                -44,
+                -13,
+                6
+              ],
+              "radiusMm": 4
+            }
+          }
+        }
+      ],
+      "status": "pass",
+      "match_policy": "exact structured id/view/kind/value/text/tolerance/datum"
+    },
+    "hole_evidence": {
+      "required_count": 0,
+      "missing": [],
+      "checks": [],
+      "status": "pass"
+    },
+    "professional_annotation_evidence": {
+      "required_count": 0,
+      "missing": [],
+      "checks": [],
+      "status": "pass"
+    },
+    "bom_evidence": {
+      "required": false,
+      "status": "pass",
+      "tables": []
+    },
+    "title_block_evidence": {
+      "required": false,
+      "status": "pass",
+      "mismatches": []
+    },
+    "note_evidence": {
+      "required_count": 5,
+      "missing_structure": [],
+      "missing_position": [],
+      "missing_pdf": [],
+      "pdf_matches": [
+        {
+          "text": "V5 试制审查图；制造定稿和实物验收待完成。",
+          "page": 1,
+          "bbox_pt": [
+            127.55905151367188,
+            786.9729614257812,
+            305.3012390136719,
+            799.61328125
+          ],
+          "span_text": "V5 试制审查图；制造定稿和实物验收待完成。",
+          "evidence_source": "pdf_vector_text_bbox"
+        },
+        {
+          "text": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+          "page": 1,
+          "bbox_pt": [
+            127.55905151367188,
+            758.62646484375,
+            356.6299133300781,
+            771.2667846679688
+          ],
+          "span_text": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+          "evidence_source": "pdf_vector_text_bbox"
+        },
+        {
+          "text": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+          "page": 1,
+          "bbox_pt": [
+            127.55905151367188,
+            730.2800903320312,
+            385.55316162109375,
+            742.92041015625
+          ],
+          "span_text": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+          "evidence_source": "pdf_vector_text_bbox"
+        },
+        {
+          "text": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+          "page": 1,
+          "bbox_pt": [
+            127.55905151367188,
+            701.93359375,
+            483.4979553222656,
+            714.5739135742188
+          ],
+          "span_text": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+          "evidence_source": "pdf_vector_text_bbox"
+        },
+        {
+          "text": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+          "page": 1,
+          "bbox_pt": [
+            127.55905151367188,
+            673.5870971679688,
+            416.115966796875,
+            686.2274169921875
+          ],
+          "span_text": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+          "evidence_source": "pdf_vector_text_bbox"
+        }
+      ],
+      "pdf": {
+        "status": "review_required",
+        "stage": "pdf_text_layout",
+        "path": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\drawings\\Fit_Coupon_delivery\\Fit_Coupon.pdf",
+        "source": "solidworks_pdf_vector_text",
+        "native_com_bounding_box_available": false,
+        "pages": [
+          {
+            "page": 1,
+            "widthPt": 1190.550048828125,
+            "heightPt": 841.8900146484375,
+            "textSpans": [
+              {
+                "page": 1,
+                "text": "124",
+                "bboxPt": [
+                  782.8287353515625,
+                  154.84701538085938,
+                  804.57275390625,
+                  167.4873046875
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404265403747559,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "50",
+                "bboxPt": [
+                  993.90185546875,
+                  266.2659912109375,
+                  1006.5421752929688,
+                  283.65576171875
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404070854187012,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  598.3129272460938,
+                  252.810791015625,
+                  612.6455078125,
+                  268.1449279785156
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403083801269531,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "V5 试制审查图；制造定稿和实物验收待完成。",
+                "bboxPt": [
+                  127.55905151367188,
+                  786.9729614257812,
+                  305.3012390136719,
+                  799.61328125
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402750015258789,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+                "bboxPt": [
+                  127.55905151367188,
+                  758.62646484375,
+                  356.6299133300781,
+                  771.2667846679688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.40312385559082,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+                "bboxPt": [
+                  127.55905151367188,
+                  730.2800903320312,
+                  385.55316162109375,
+                  742.92041015625
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404080390930176,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+                "bboxPt": [
+                  127.55905151367188,
+                  701.93359375,
+                  483.4979553222656,
+                  714.5739135742188
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.40311050415039,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+                "bboxPt": [
+                  127.55905151367188,
+                  673.5870971679688,
+                  416.115966796875,
+                  686.2274169921875
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402761459350586,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "底 图 总 号",
+                "bboxPt": [
+                  11.93994140625,
+                  704.9913330078125,
+                  58.68698501586914,
+                  717.6316528320312
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.274236679077148,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "旧底图总号",
+                "bboxPt": [
+                  15.474384307861328,
+                  668.7999267578125,
+                  57.491607666015625,
+                  681.4402465820312
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.20486831665039,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "借(通)用件登记",
+                "bboxPt": [
+                  8.313332557678223,
+                  558.0360107421875,
+                  64.48040771484375,
+                  570.6763305664062
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.287015914916992,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "描    图",
+                "bboxPt": [
+                  19.599411010742188,
+                  595.1688232421875,
+                  53.86909484863281,
+                  607.8091430664062
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.319409370422363,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "描    校",
+                "bboxPt": [
+                  19.507244110107422,
+                  632.131103515625,
+                  53.96123123168945,
+                  644.7714233398438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.354697227478027,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "签    字",
+                "bboxPt": [
+                  10.326972007751465,
+                  742.5234375,
+                  53.35526657104492,
+                  755.1637573242188
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.350839614868164,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "日    期",
+                "bboxPt": [
+                  10.54566478729248,
+                  779.25830078125,
+                  53.13645935058594,
+                  791.8986206054688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.28788948059082,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "零 件 代 号",
+                "bboxPt": [
+                  12.705305099487305,
+                  520.94677734375,
+                  59.76410675048828,
+                  533.5870971679688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.31669807434082,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  71.5234375,
+                  822.3414306640625,
+                  75.87776184082031,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "2",
+                "bboxPt": [
+                  216.09036254882812,
+                  822.3414306640625,
+                  220.44468688964844,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  1066.490478515625,
+                  822.3414306640625,
+                  1070.8310546875,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "7",
+                "bboxPt": [
+                  924.7582397460938,
+                  822.3414306640625,
+                  929.0988159179688,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "6",
+                "bboxPt": [
+                  783.0260009765625,
+                  822.3414306640625,
+                  787.3665771484375,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "5",
+                "bboxPt": [
+                  641.2869873046875,
+                  822.3414306640625,
+                  645.6412963867188,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "4",
+                "bboxPt": [
+                  499.55462646484375,
+                  822.3414306640625,
+                  503.9089660644531,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "3",
+                "bboxPt": [
+                  357.8223876953125,
+                  822.3414306640625,
+                  362.1767272949219,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "A",
+                "bboxPt": [
+                  33.263427734375,
+                  -1.122899055480957,
+                  37.603973388671875,
+                  11.517388343811035
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "B",
+                "bboxPt": [
+                  33.263427734375,
+                  140.60946655273438,
+                  37.603973388671875,
+                  153.249755859375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "C",
+                "bboxPt": [
+                  33.2564811706543,
+                  282.4499816894531,
+                  37.610809326171875,
+                  295.09027099609375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "D",
+                "bboxPt": [
+                  33.263427734375,
+                  424.1823425292969,
+                  37.603973388671875,
+                  436.8226318359375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "F",
+                "bboxPt": [
+                  10.537810325622559,
+                  749.9170532226562,
+                  17.808650970458984,
+                  770.4220581054688
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995710372924805,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "F",
+                "bboxPt": [
+                  1172.74267578125,
+                  749.9170532226562,
+                  1180.0135498046875,
+                  770.4220581054688
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995710372924805,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "E",
+                "bboxPt": [
+                  10.1524658203125,
+                  624.48388671875,
+                  18.19413948059082,
+                  644.9888916015625
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.001561164855957,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "E",
+                "bboxPt": [
+                  1172.3570556640625,
+                  624.48388671875,
+                  1180.398681640625,
+                  644.9888916015625
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.001561164855957,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "D",
+                "bboxPt": [
+                  8.58984375,
+                  482.7518005371094,
+                  19.75650978088379,
+                  503.2568054199219
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.004478454589844,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "D",
+                "bboxPt": [
+                  1170.794677734375,
+                  482.7518005371094,
+                  1181.9613037109375,
+                  503.2568054199219
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.004478454589844,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "C",
+                "bboxPt": [
+                  8.0794677734375,
+                  341.0195007324219,
+                  20.26696014404297,
+                  361.5245056152344
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995381355285645,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "C",
+                "bboxPt": [
+                  1170.2840576171875,
+                  341.0195007324219,
+                  1182.4715576171875,
+                  361.5245056152344
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995381355285645,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "B",
+                "bboxPt": [
+                  9.87109375,
+                  199.28720092773438,
+                  18.475261688232422,
+                  219.7921905517578
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.994917869567871,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "B",
+                "bboxPt": [
+                  1172.07568359375,
+                  199.28720092773438,
+                  1180.6798095703125,
+                  219.7921905517578
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.994917869567871,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "A",
+                "bboxPt": [
+                  8.620849609375,
+                  73.8540267944336,
+                  19.72500991821289,
+                  94.3590316772461
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.00281047821045,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "A",
+                "bboxPt": [
+                  1170.82568359375,
+                  73.8540267944336,
+                  1181.9298095703125,
+                  94.3590316772461
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.00281047821045,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  95.05615234375,
+                  818.6572265625,
+                  103.36865234375,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  95.05615234375,
+                  5.113794326782227,
+                  103.36865234375,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "2",
+                "bboxPt": [
+                  236.7884521484375,
+                  818.6572265625,
+                  245.1009521484375,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "2",
+                "bboxPt": [
+                  236.7884521484375,
+                  5.113794326782227,
+                  245.1009521484375,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "3",
+                "bboxPt": [
+                  378.520751953125,
+                  818.6572265625,
+                  386.833251953125,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "3",
+                "bboxPt": [
+                  378.520751953125,
+                  5.113794326782227,
+                  386.833251953125,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "4",
+                "bboxPt": [
+                  520.2529296875,
+                  818.6572265625,
+                  528.5654296875,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "4",
+                "bboxPt": [
+                  520.2529296875,
+                  5.113794326782227,
+                  528.5654296875,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "5",
+                "bboxPt": [
+                  661.9852294921875,
+                  818.6572265625,
+                  670.2977294921875,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "5",
+                "bboxPt": [
+                  661.9852294921875,
+                  5.113794326782227,
+                  670.2977294921875,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "6",
+                "bboxPt": [
+                  803.717529296875,
+                  818.6572265625,
+                  812.030029296875,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "6",
+                "bboxPt": [
+                  803.717529296875,
+                  5.113794326782227,
+                  812.030029296875,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "7",
+                "bboxPt": [
+                  945.4498291015625,
+                  818.6572265625,
+                  953.7623291015625,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "7",
+                "bboxPt": [
+                  945.4498291015625,
+                  5.113794326782227,
+                  953.7623291015625,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  1087.18212890625,
+                  818.6572265625,
+                  1095.49462890625,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  1087.18212890625,
+                  5.113794326782227,
+                  1095.49462890625,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "材质 <未指定>",
+                "bboxPt": [
+                  923.260986328125,
+                  673.6737060546875,
+                  984.3043823242188,
+                  686.3140258789062
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403367042541504,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "“图样代号”",
+                "bboxPt": [
+                  1067.3399658203125,
+                  768.4403686523438,
+                  1119.39892578125,
+                  781.0806884765625
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402758598327637,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "“图样名称”",
+                "bboxPt": [
+                  1067.3330078125,
+                  726.6541137695312,
+                  1119.4058837890625,
+                  739.29443359375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402921676635742,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "27",
+                "bboxPt": [
+                  965.1701049804688,
+                  743.338623046875,
+                  973.864990234375,
+                  755.9789428710938
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404065132141113,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  933.9576416015625,
+                  796.3577880859375,
+                  938.3119506835938,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  896.1514892578125,
+                  796.3577880859375,
+                  900.5057983398438,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1:1",
+                "bboxPt": [
+                  997.2371826171875,
+                  743.338623046875,
+                  1010.3001098632812,
+                  755.9789428710938
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405052185058594,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "替代",
+                "bboxPt": [
+                  1024.89697265625,
+                  796.3577880859375,
+                  1042.25927734375,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403087615966797,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "主管设计",
+                "bboxPt": [
+                  651.700927734375,
+                  778.98388671875,
+                  686.42529296875,
+                  791.6242065429688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403087615966797,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "版本",
+                "bboxPt": [
+                  955.6952514648438,
+                  796.3577880859375,
+                  973.0574340820312,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403087615966797,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "比例",
+                "bboxPt": [
+                  995.3276977539062,
+                  714.7396240234375,
+                  1012.2092895507812,
+                  727.3799438476562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.230233192443848,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "重量",
+                "bboxPt": [
+                  961.0524291992188,
+                  714.7396240234375,
+                  977.9822998046875,
+                  727.3799438476562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.252067565917969,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "第  张",
+                "bboxPt": [
+                  922.1575317382812,
+                  796.3577880859375,
+                  947.8339233398438,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.312481880187988,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "共  张",
+                "bboxPt": [
+                  884.560302734375,
+                  796.3577880859375,
+                  914.5599975585938,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.326952934265137,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "阶 段 标 记",
+                "bboxPt": [
+                  891.5858764648438,
+                  714.7396240234375,
+                  938.6826171875,
+                  727.3799438476562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.320055961608887,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "批准",
+                "bboxPt": [
+                  775.0034790039062,
+                  798.511962890625,
+                  792.0487670898438,
+                  811.1522827148438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.293755531311035,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "标准化",
+                "bboxPt": [
+                  770.747314453125,
+                  738.1530151367188,
+                  796.3048706054688,
+                  750.7933349609375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.289804458618164,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "工艺",
+                "bboxPt": [
+                  775.055908203125,
+                  758.3804931640625,
+                  791.99609375,
+                  771.0208129882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.25142765045166,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "年 月 日",
+                "bboxPt": [
+                  840.5001220703125,
+                  718.360595703125,
+                  874.1119384765625,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.202750205993652,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "签名",
+                "bboxPt": [
+                  808.9360961914062,
+                  718.360595703125,
+                  825.8607788085938,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.245821952819824,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "更改文件号",
+                "bboxPt": [
+                  755.4273681640625,
+                  718.360595703125,
+                  797.9131469726562,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.274476051330566,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "分区",
+                "bboxPt": [
+                  722.4667358398438,
+                  718.360595703125,
+                  739.3948364257812,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.247068405151367,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "处数",
+                "bboxPt": [
+                  686.1928100585938,
+                  718.360595703125,
+                  703.234619140625,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.292512893676758,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "标记",
+                "bboxPt": [
+                  657.3489990234375,
+                  718.360595703125,
+                  674.4580078125,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.31231689453125,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "设计",
+                "bboxPt": [
+                  661.4299926757812,
+                  738.1530151367188,
+                  678.4976196289062,
+                  750.7933349609375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.297432899475098,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "校核",
+                "bboxPt": [
+                  661.427490234375,
+                  758.5007934570312,
+                  678.5003662109375,
+                  771.14111328125
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.299294471740723,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "审核",
+                "bboxPt": [
+                  775.0541381835938,
+                  778.98388671875,
+                  791.9977416992188,
+                  791.6242065429688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.252674102783203,
+                "dimensionCandidate": false
+              }
+            ]
+          }
+        ],
+        "text_span_count": 83,
+        "numeric_text_span_count": 30,
+        "overlaps": [],
+        "manual_review_required": true,
+        "retryable": false,
+        "error_code": null,
+        "limitations": [
+          "PDF 文字框属于导出产物证据，不是 IAnnotation/IDisplayDimension 原生包围盒。",
+          "只能检查可提取矢量文字之间的重叠，不能证明文字与尺寸线、几何线或标题栏边框无碰撞。"
+        ],
+        "message": "PDF 矢量文字边界已读取。"
+      },
+      "status": "pass",
+      "error_code": null
+    },
+    "pdf_evidence": {
+      "status": "review_required",
+      "stage": "pdf_text_layout",
+      "path": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\drawings\\Fit_Coupon_delivery\\Fit_Coupon.pdf",
+      "source": "solidworks_pdf_vector_text",
+      "native_com_bounding_box_available": false,
+      "pages": [
+        {
+          "page": 1,
+          "widthPt": 1190.550048828125,
+          "heightPt": 841.8900146484375,
+          "textSpans": [
+            {
+              "page": 1,
+              "text": "124",
+              "bboxPt": [
+                782.8287353515625,
+                154.84701538085938,
+                804.57275390625,
+                167.4873046875
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.404265403747559,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "50",
+              "bboxPt": [
+                993.90185546875,
+                266.2659912109375,
+                1006.5421752929688,
+                283.65576171875
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.404070854187012,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "8",
+              "bboxPt": [
+                598.3129272460938,
+                252.810791015625,
+                612.6455078125,
+                268.1449279785156
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403083801269531,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "V5 试制审查图；制造定稿和实物验收待完成。",
+              "bboxPt": [
+                127.55905151367188,
+                786.9729614257812,
+                305.3012390136719,
+                799.61328125
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.402750015258789,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+              "bboxPt": [
+                127.55905151367188,
+                758.62646484375,
+                356.6299133300781,
+                771.2667846679688
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.40312385559082,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+              "bboxPt": [
+                127.55905151367188,
+                730.2800903320312,
+                385.55316162109375,
+                742.92041015625
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.404080390930176,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+              "bboxPt": [
+                127.55905151367188,
+                701.93359375,
+                483.4979553222656,
+                714.5739135742188
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.40311050415039,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+              "bboxPt": [
+                127.55905151367188,
+                673.5870971679688,
+                416.115966796875,
+                686.2274169921875
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.402761459350586,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "底 图 总 号",
+              "bboxPt": [
+                11.93994140625,
+                704.9913330078125,
+                58.68698501586914,
+                717.6316528320312
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.274236679077148,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "旧底图总号",
+              "bboxPt": [
+                15.474384307861328,
+                668.7999267578125,
+                57.491607666015625,
+                681.4402465820312
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.20486831665039,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "借(通)用件登记",
+              "bboxPt": [
+                8.313332557678223,
+                558.0360107421875,
+                64.48040771484375,
+                570.6763305664062
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.287015914916992,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "描    图",
+              "bboxPt": [
+                19.599411010742188,
+                595.1688232421875,
+                53.86909484863281,
+                607.8091430664062
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.319409370422363,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "描    校",
+              "bboxPt": [
+                19.507244110107422,
+                632.131103515625,
+                53.96123123168945,
+                644.7714233398438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.354697227478027,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "签    字",
+              "bboxPt": [
+                10.326972007751465,
+                742.5234375,
+                53.35526657104492,
+                755.1637573242188
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.350839614868164,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "日    期",
+              "bboxPt": [
+                10.54566478729248,
+                779.25830078125,
+                53.13645935058594,
+                791.8986206054688
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.28788948059082,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "零 件 代 号",
+              "bboxPt": [
+                12.705305099487305,
+                520.94677734375,
+                59.76410675048828,
+                533.5870971679688
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.31669807434082,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "1",
+              "bboxPt": [
+                71.5234375,
+                822.3414306640625,
+                75.87776184082031,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "2",
+              "bboxPt": [
+                216.09036254882812,
+                822.3414306640625,
+                220.44468688964844,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "8",
+              "bboxPt": [
+                1066.490478515625,
+                822.3414306640625,
+                1070.8310546875,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403080940246582,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "7",
+              "bboxPt": [
+                924.7582397460938,
+                822.3414306640625,
+                929.0988159179688,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403080940246582,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "6",
+              "bboxPt": [
+                783.0260009765625,
+                822.3414306640625,
+                787.3665771484375,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403080940246582,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "5",
+              "bboxPt": [
+                641.2869873046875,
+                822.3414306640625,
+                645.6412963867188,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "4",
+              "bboxPt": [
+                499.55462646484375,
+                822.3414306640625,
+                503.9089660644531,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "3",
+              "bboxPt": [
+                357.8223876953125,
+                822.3414306640625,
+                362.1767272949219,
+                834.9817504882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "A",
+              "bboxPt": [
+                33.263427734375,
+                -1.122899055480957,
+                37.603973388671875,
+                11.517388343811035
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403080940246582,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "B",
+              "bboxPt": [
+                33.263427734375,
+                140.60946655273438,
+                37.603973388671875,
+                153.249755859375
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403080940246582,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "C",
+              "bboxPt": [
+                33.2564811706543,
+                282.4499816894531,
+                37.610809326171875,
+                295.09027099609375
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "D",
+              "bboxPt": [
+                33.263427734375,
+                424.1823425292969,
+                37.603973388671875,
+                436.8226318359375
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403080940246582,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "F",
+              "bboxPt": [
+                10.537810325622559,
+                749.9170532226562,
+                17.808650970458984,
+                770.4220581054688
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 14.995710372924805,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "F",
+              "bboxPt": [
+                1172.74267578125,
+                749.9170532226562,
+                1180.0135498046875,
+                770.4220581054688
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 14.995710372924805,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "E",
+              "bboxPt": [
+                10.1524658203125,
+                624.48388671875,
+                18.19413948059082,
+                644.9888916015625
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.001561164855957,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "E",
+              "bboxPt": [
+                1172.3570556640625,
+                624.48388671875,
+                1180.398681640625,
+                644.9888916015625
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.001561164855957,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "D",
+              "bboxPt": [
+                8.58984375,
+                482.7518005371094,
+                19.75650978088379,
+                503.2568054199219
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.004478454589844,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "D",
+              "bboxPt": [
+                1170.794677734375,
+                482.7518005371094,
+                1181.9613037109375,
+                503.2568054199219
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.004478454589844,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "C",
+              "bboxPt": [
+                8.0794677734375,
+                341.0195007324219,
+                20.26696014404297,
+                361.5245056152344
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 14.995381355285645,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "C",
+              "bboxPt": [
+                1170.2840576171875,
+                341.0195007324219,
+                1182.4715576171875,
+                361.5245056152344
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 14.995381355285645,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "B",
+              "bboxPt": [
+                9.87109375,
+                199.28720092773438,
+                18.475261688232422,
+                219.7921905517578
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 14.994917869567871,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "B",
+              "bboxPt": [
+                1172.07568359375,
+                199.28720092773438,
+                1180.6798095703125,
+                219.7921905517578
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 14.994917869567871,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "A",
+              "bboxPt": [
+                8.620849609375,
+                73.8540267944336,
+                19.72500991821289,
+                94.3590316772461
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.00281047821045,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "A",
+              "bboxPt": [
+                1170.82568359375,
+                73.8540267944336,
+                1181.9298095703125,
+                94.3590316772461
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.00281047821045,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "1",
+              "bboxPt": [
+                95.05615234375,
+                818.6572265625,
+                103.36865234375,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "1",
+              "bboxPt": [
+                95.05615234375,
+                5.113794326782227,
+                103.36865234375,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "2",
+              "bboxPt": [
+                236.7884521484375,
+                818.6572265625,
+                245.1009521484375,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "2",
+              "bboxPt": [
+                236.7884521484375,
+                5.113794326782227,
+                245.1009521484375,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "3",
+              "bboxPt": [
+                378.520751953125,
+                818.6572265625,
+                386.833251953125,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "3",
+              "bboxPt": [
+                378.520751953125,
+                5.113794326782227,
+                386.833251953125,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "4",
+              "bboxPt": [
+                520.2529296875,
+                818.6572265625,
+                528.5654296875,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "4",
+              "bboxPt": [
+                520.2529296875,
+                5.113794326782227,
+                528.5654296875,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "5",
+              "bboxPt": [
+                661.9852294921875,
+                818.6572265625,
+                670.2977294921875,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "5",
+              "bboxPt": [
+                661.9852294921875,
+                5.113794326782227,
+                670.2977294921875,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "6",
+              "bboxPt": [
+                803.717529296875,
+                818.6572265625,
+                812.030029296875,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "6",
+              "bboxPt": [
+                803.717529296875,
+                5.113794326782227,
+                812.030029296875,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "7",
+              "bboxPt": [
+                945.4498291015625,
+                818.6572265625,
+                953.7623291015625,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "7",
+              "bboxPt": [
+                945.4498291015625,
+                5.113794326782227,
+                953.7623291015625,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "8",
+              "bboxPt": [
+                1087.18212890625,
+                818.6572265625,
+                1095.49462890625,
+                839.1622314453125
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "8",
+              "bboxPt": [
+                1087.18212890625,
+                5.113794326782227,
+                1095.49462890625,
+                25.618793487548828
+              ],
+              "font": "CenturyGothic",
+              "fontSizePt": 15.002259254455566,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "材质 <未指定>",
+              "bboxPt": [
+                923.260986328125,
+                673.6737060546875,
+                984.3043823242188,
+                686.3140258789062
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403367042541504,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "“图样代号”",
+              "bboxPt": [
+                1067.3399658203125,
+                768.4403686523438,
+                1119.39892578125,
+                781.0806884765625
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.402758598327637,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "“图样名称”",
+              "bboxPt": [
+                1067.3330078125,
+                726.6541137695312,
+                1119.4058837890625,
+                739.29443359375
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.402921676635742,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "27",
+              "bboxPt": [
+                965.1701049804688,
+                743.338623046875,
+                973.864990234375,
+                755.9789428710938
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.404065132141113,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "1",
+              "bboxPt": [
+                933.9576416015625,
+                796.3577880859375,
+                938.3119506835938,
+                808.9981079101562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "1",
+              "bboxPt": [
+                896.1514892578125,
+                796.3577880859375,
+                900.5057983398438,
+                808.9981079101562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405043601989746,
+              "dimensionCandidate": true
+            },
+            {
+              "page": 1,
+              "text": "1:1",
+              "bboxPt": [
+                997.2371826171875,
+                743.338623046875,
+                1010.3001098632812,
+                755.9789428710938
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.405052185058594,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "替代",
+              "bboxPt": [
+                1024.89697265625,
+                796.3577880859375,
+                1042.25927734375,
+                808.9981079101562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403087615966797,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "主管设计",
+              "bboxPt": [
+                651.700927734375,
+                778.98388671875,
+                686.42529296875,
+                791.6242065429688
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403087615966797,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "版本",
+              "bboxPt": [
+                955.6952514648438,
+                796.3577880859375,
+                973.0574340820312,
+                808.9981079101562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.403087615966797,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "比例",
+              "bboxPt": [
+                995.3276977539062,
+                714.7396240234375,
+                1012.2092895507812,
+                727.3799438476562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.230233192443848,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "重量",
+              "bboxPt": [
+                961.0524291992188,
+                714.7396240234375,
+                977.9822998046875,
+                727.3799438476562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.252067565917969,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "第  张",
+              "bboxPt": [
+                922.1575317382812,
+                796.3577880859375,
+                947.8339233398438,
+                808.9981079101562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.312481880187988,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "共  张",
+              "bboxPt": [
+                884.560302734375,
+                796.3577880859375,
+                914.5599975585938,
+                808.9981079101562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.326952934265137,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "阶 段 标 记",
+              "bboxPt": [
+                891.5858764648438,
+                714.7396240234375,
+                938.6826171875,
+                727.3799438476562
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.320055961608887,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "批准",
+              "bboxPt": [
+                775.0034790039062,
+                798.511962890625,
+                792.0487670898438,
+                811.1522827148438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.293755531311035,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "标准化",
+              "bboxPt": [
+                770.747314453125,
+                738.1530151367188,
+                796.3048706054688,
+                750.7933349609375
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.289804458618164,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "工艺",
+              "bboxPt": [
+                775.055908203125,
+                758.3804931640625,
+                791.99609375,
+                771.0208129882812
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.25142765045166,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "年 月 日",
+              "bboxPt": [
+                840.5001220703125,
+                718.360595703125,
+                874.1119384765625,
+                731.0009155273438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.202750205993652,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "签名",
+              "bboxPt": [
+                808.9360961914062,
+                718.360595703125,
+                825.8607788085938,
+                731.0009155273438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.245821952819824,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "更改文件号",
+              "bboxPt": [
+                755.4273681640625,
+                718.360595703125,
+                797.9131469726562,
+                731.0009155273438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.274476051330566,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "分区",
+              "bboxPt": [
+                722.4667358398438,
+                718.360595703125,
+                739.3948364257812,
+                731.0009155273438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.247068405151367,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "处数",
+              "bboxPt": [
+                686.1928100585938,
+                718.360595703125,
+                703.234619140625,
+                731.0009155273438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.292512893676758,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "标记",
+              "bboxPt": [
+                657.3489990234375,
+                718.360595703125,
+                674.4580078125,
+                731.0009155273438
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.31231689453125,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "设计",
+              "bboxPt": [
+                661.4299926757812,
+                738.1530151367188,
+                678.4976196289062,
+                750.7933349609375
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.297432899475098,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "校核",
+              "bboxPt": [
+                661.427490234375,
+                758.5007934570312,
+                678.5003662109375,
+                771.14111328125
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.299294471740723,
+              "dimensionCandidate": false
+            },
+            {
+              "page": 1,
+              "text": "审核",
+              "bboxPt": [
+                775.0541381835938,
+                778.98388671875,
+                791.9977416992188,
+                791.6242065429688
+              ],
+              "font": "HYSWLongFangSong",
+              "fontSizePt": 12.252674102783203,
+              "dimensionCandidate": false
+            }
+          ]
+        }
+      ],
+      "text_span_count": 83,
+      "numeric_text_span_count": 30,
+      "overlaps": [],
+      "manual_review_required": true,
+      "retryable": false,
+      "error_code": null,
+      "limitations": [
+        "PDF 文字框属于导出产物证据，不是 IAnnotation/IDisplayDimension 原生包围盒。",
+        "只能检查可提取矢量文字之间的重叠，不能证明文字与尺寸线、几何线或标题栏边框无碰撞。"
+      ],
+      "message": "PDF 矢量文字边界已读取。"
+    },
+    "pdf_dimension_rendering": {
+      "status": "pass",
+      "stage": "pdf_dimension_rendering",
+      "source": "solidworks_pdf_vector_text",
+      "matched": [
+        {
+          "dimension_index": 0,
+          "dimension_name": "CAD_DIM__overall__COUPON_X@工程图视图1",
+          "page": 1,
+          "text": "124",
+          "bbox_pt": [
+            782.8287353515625,
+            154.84701538085938,
+            804.57275390625,
+            167.4873046875
+          ],
+          "box_m": {
+            "left": 0.2761648442846119,
+            "bottom": 0.2379142184529177,
+            "right": 0.2838356581256243,
+            "top": 0.24237343029621286
+          },
+          "distance_to_com_position_pt": 6.076984
+        },
+        {
+          "dimension_index": 1,
+          "dimension_name": "CAD_DIM__overall__COUPON_Y@工程图视图1",
+          "page": 1,
+          "text": "50",
+          "bbox_pt": [
+            993.90185546875,
+            266.2659912109375,
+            1006.5421752929688,
+            283.65576171875
+          ],
+          "box_m": {
+            "left": 0.3506268213652721,
+            "bottom": 0.19693258054539498,
+            "right": 0.35508604954421136,
+            "top": 0.203067303313163
+          },
+          "distance_to_com_position_pt": 6.07624
+        },
+        {
+          "dimension_index": 2,
+          "dimension_name": "CAD_DIM__diameter__SMALLEST_HOLE@工程图视图1",
+          "page": 1,
+          "text": "8",
+          "bbox_pt": [
+            598.3129272460938,
+            252.810791015625,
+            612.6455078125,
+            268.1449279785156
+          ],
+          "box_m": {
+            "left": 0.2110717056294349,
+            "bottom": 0.20240445637322899,
+            "right": 0.21612792636019368,
+            "top": 0.20781399752318588
+          },
+          "distance_to_com_position_pt": 10.208889
+        }
+      ],
+      "unmatched_dimension_indexes": [],
+      "collisions": [],
+      "error_code": null,
+      "manual_review_required": false,
+      "pdf": {
+        "status": "review_required",
+        "stage": "pdf_text_layout",
+        "path": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\drawings\\Fit_Coupon_delivery\\Fit_Coupon.pdf",
+        "source": "solidworks_pdf_vector_text",
+        "native_com_bounding_box_available": false,
+        "pages": [
+          {
+            "page": 1,
+            "widthPt": 1190.550048828125,
+            "heightPt": 841.8900146484375,
+            "textSpans": [
+              {
+                "page": 1,
+                "text": "124",
+                "bboxPt": [
+                  782.8287353515625,
+                  154.84701538085938,
+                  804.57275390625,
+                  167.4873046875
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404265403747559,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "50",
+                "bboxPt": [
+                  993.90185546875,
+                  266.2659912109375,
+                  1006.5421752929688,
+                  283.65576171875
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404070854187012,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  598.3129272460938,
+                  252.810791015625,
+                  612.6455078125,
+                  268.1449279785156
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403083801269531,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "V5 试制审查图；制造定稿和实物验收待完成。",
+                "bboxPt": [
+                  127.55905151367188,
+                  786.9729614257812,
+                  305.3012390136719,
+                  799.61328125
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402750015258789,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+                "bboxPt": [
+                  127.55905151367188,
+                  758.62646484375,
+                  356.6299133300781,
+                  771.2667846679688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.40312385559082,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+                "bboxPt": [
+                  127.55905151367188,
+                  730.2800903320312,
+                  385.55316162109375,
+                  742.92041015625
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404080390930176,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+                "bboxPt": [
+                  127.55905151367188,
+                  701.93359375,
+                  483.4979553222656,
+                  714.5739135742188
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.40311050415039,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。",
+                "bboxPt": [
+                  127.55905151367188,
+                  673.5870971679688,
+                  416.115966796875,
+                  686.2274169921875
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402761459350586,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "底 图 总 号",
+                "bboxPt": [
+                  11.93994140625,
+                  704.9913330078125,
+                  58.68698501586914,
+                  717.6316528320312
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.274236679077148,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "旧底图总号",
+                "bboxPt": [
+                  15.474384307861328,
+                  668.7999267578125,
+                  57.491607666015625,
+                  681.4402465820312
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.20486831665039,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "借(通)用件登记",
+                "bboxPt": [
+                  8.313332557678223,
+                  558.0360107421875,
+                  64.48040771484375,
+                  570.6763305664062
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.287015914916992,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "描    图",
+                "bboxPt": [
+                  19.599411010742188,
+                  595.1688232421875,
+                  53.86909484863281,
+                  607.8091430664062
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.319409370422363,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "描    校",
+                "bboxPt": [
+                  19.507244110107422,
+                  632.131103515625,
+                  53.96123123168945,
+                  644.7714233398438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.354697227478027,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "签    字",
+                "bboxPt": [
+                  10.326972007751465,
+                  742.5234375,
+                  53.35526657104492,
+                  755.1637573242188
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.350839614868164,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "日    期",
+                "bboxPt": [
+                  10.54566478729248,
+                  779.25830078125,
+                  53.13645935058594,
+                  791.8986206054688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.28788948059082,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "零 件 代 号",
+                "bboxPt": [
+                  12.705305099487305,
+                  520.94677734375,
+                  59.76410675048828,
+                  533.5870971679688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.31669807434082,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  71.5234375,
+                  822.3414306640625,
+                  75.87776184082031,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "2",
+                "bboxPt": [
+                  216.09036254882812,
+                  822.3414306640625,
+                  220.44468688964844,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  1066.490478515625,
+                  822.3414306640625,
+                  1070.8310546875,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "7",
+                "bboxPt": [
+                  924.7582397460938,
+                  822.3414306640625,
+                  929.0988159179688,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "6",
+                "bboxPt": [
+                  783.0260009765625,
+                  822.3414306640625,
+                  787.3665771484375,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "5",
+                "bboxPt": [
+                  641.2869873046875,
+                  822.3414306640625,
+                  645.6412963867188,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "4",
+                "bboxPt": [
+                  499.55462646484375,
+                  822.3414306640625,
+                  503.9089660644531,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "3",
+                "bboxPt": [
+                  357.8223876953125,
+                  822.3414306640625,
+                  362.1767272949219,
+                  834.9817504882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "A",
+                "bboxPt": [
+                  33.263427734375,
+                  -1.122899055480957,
+                  37.603973388671875,
+                  11.517388343811035
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "B",
+                "bboxPt": [
+                  33.263427734375,
+                  140.60946655273438,
+                  37.603973388671875,
+                  153.249755859375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "C",
+                "bboxPt": [
+                  33.2564811706543,
+                  282.4499816894531,
+                  37.610809326171875,
+                  295.09027099609375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "D",
+                "bboxPt": [
+                  33.263427734375,
+                  424.1823425292969,
+                  37.603973388671875,
+                  436.8226318359375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403080940246582,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "F",
+                "bboxPt": [
+                  10.537810325622559,
+                  749.9170532226562,
+                  17.808650970458984,
+                  770.4220581054688
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995710372924805,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "F",
+                "bboxPt": [
+                  1172.74267578125,
+                  749.9170532226562,
+                  1180.0135498046875,
+                  770.4220581054688
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995710372924805,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "E",
+                "bboxPt": [
+                  10.1524658203125,
+                  624.48388671875,
+                  18.19413948059082,
+                  644.9888916015625
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.001561164855957,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "E",
+                "bboxPt": [
+                  1172.3570556640625,
+                  624.48388671875,
+                  1180.398681640625,
+                  644.9888916015625
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.001561164855957,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "D",
+                "bboxPt": [
+                  8.58984375,
+                  482.7518005371094,
+                  19.75650978088379,
+                  503.2568054199219
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.004478454589844,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "D",
+                "bboxPt": [
+                  1170.794677734375,
+                  482.7518005371094,
+                  1181.9613037109375,
+                  503.2568054199219
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.004478454589844,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "C",
+                "bboxPt": [
+                  8.0794677734375,
+                  341.0195007324219,
+                  20.26696014404297,
+                  361.5245056152344
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995381355285645,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "C",
+                "bboxPt": [
+                  1170.2840576171875,
+                  341.0195007324219,
+                  1182.4715576171875,
+                  361.5245056152344
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.995381355285645,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "B",
+                "bboxPt": [
+                  9.87109375,
+                  199.28720092773438,
+                  18.475261688232422,
+                  219.7921905517578
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.994917869567871,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "B",
+                "bboxPt": [
+                  1172.07568359375,
+                  199.28720092773438,
+                  1180.6798095703125,
+                  219.7921905517578
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 14.994917869567871,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "A",
+                "bboxPt": [
+                  8.620849609375,
+                  73.8540267944336,
+                  19.72500991821289,
+                  94.3590316772461
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.00281047821045,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "A",
+                "bboxPt": [
+                  1170.82568359375,
+                  73.8540267944336,
+                  1181.9298095703125,
+                  94.3590316772461
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.00281047821045,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  95.05615234375,
+                  818.6572265625,
+                  103.36865234375,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  95.05615234375,
+                  5.113794326782227,
+                  103.36865234375,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "2",
+                "bboxPt": [
+                  236.7884521484375,
+                  818.6572265625,
+                  245.1009521484375,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "2",
+                "bboxPt": [
+                  236.7884521484375,
+                  5.113794326782227,
+                  245.1009521484375,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "3",
+                "bboxPt": [
+                  378.520751953125,
+                  818.6572265625,
+                  386.833251953125,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "3",
+                "bboxPt": [
+                  378.520751953125,
+                  5.113794326782227,
+                  386.833251953125,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "4",
+                "bboxPt": [
+                  520.2529296875,
+                  818.6572265625,
+                  528.5654296875,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "4",
+                "bboxPt": [
+                  520.2529296875,
+                  5.113794326782227,
+                  528.5654296875,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "5",
+                "bboxPt": [
+                  661.9852294921875,
+                  818.6572265625,
+                  670.2977294921875,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "5",
+                "bboxPt": [
+                  661.9852294921875,
+                  5.113794326782227,
+                  670.2977294921875,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "6",
+                "bboxPt": [
+                  803.717529296875,
+                  818.6572265625,
+                  812.030029296875,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "6",
+                "bboxPt": [
+                  803.717529296875,
+                  5.113794326782227,
+                  812.030029296875,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "7",
+                "bboxPt": [
+                  945.4498291015625,
+                  818.6572265625,
+                  953.7623291015625,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "7",
+                "bboxPt": [
+                  945.4498291015625,
+                  5.113794326782227,
+                  953.7623291015625,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  1087.18212890625,
+                  818.6572265625,
+                  1095.49462890625,
+                  839.1622314453125
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "8",
+                "bboxPt": [
+                  1087.18212890625,
+                  5.113794326782227,
+                  1095.49462890625,
+                  25.618793487548828
+                ],
+                "font": "CenturyGothic",
+                "fontSizePt": 15.002259254455566,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "材质 <未指定>",
+                "bboxPt": [
+                  923.260986328125,
+                  673.6737060546875,
+                  984.3043823242188,
+                  686.3140258789062
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403367042541504,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "“图样代号”",
+                "bboxPt": [
+                  1067.3399658203125,
+                  768.4403686523438,
+                  1119.39892578125,
+                  781.0806884765625
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402758598327637,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "“图样名称”",
+                "bboxPt": [
+                  1067.3330078125,
+                  726.6541137695312,
+                  1119.4058837890625,
+                  739.29443359375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.402921676635742,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "27",
+                "bboxPt": [
+                  965.1701049804688,
+                  743.338623046875,
+                  973.864990234375,
+                  755.9789428710938
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.404065132141113,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  933.9576416015625,
+                  796.3577880859375,
+                  938.3119506835938,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1",
+                "bboxPt": [
+                  896.1514892578125,
+                  796.3577880859375,
+                  900.5057983398438,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405043601989746,
+                "dimensionCandidate": true
+              },
+              {
+                "page": 1,
+                "text": "1:1",
+                "bboxPt": [
+                  997.2371826171875,
+                  743.338623046875,
+                  1010.3001098632812,
+                  755.9789428710938
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.405052185058594,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "替代",
+                "bboxPt": [
+                  1024.89697265625,
+                  796.3577880859375,
+                  1042.25927734375,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403087615966797,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "主管设计",
+                "bboxPt": [
+                  651.700927734375,
+                  778.98388671875,
+                  686.42529296875,
+                  791.6242065429688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403087615966797,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "版本",
+                "bboxPt": [
+                  955.6952514648438,
+                  796.3577880859375,
+                  973.0574340820312,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.403087615966797,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "比例",
+                "bboxPt": [
+                  995.3276977539062,
+                  714.7396240234375,
+                  1012.2092895507812,
+                  727.3799438476562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.230233192443848,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "重量",
+                "bboxPt": [
+                  961.0524291992188,
+                  714.7396240234375,
+                  977.9822998046875,
+                  727.3799438476562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.252067565917969,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "第  张",
+                "bboxPt": [
+                  922.1575317382812,
+                  796.3577880859375,
+                  947.8339233398438,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.312481880187988,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "共  张",
+                "bboxPt": [
+                  884.560302734375,
+                  796.3577880859375,
+                  914.5599975585938,
+                  808.9981079101562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.326952934265137,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "阶 段 标 记",
+                "bboxPt": [
+                  891.5858764648438,
+                  714.7396240234375,
+                  938.6826171875,
+                  727.3799438476562
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.320055961608887,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "批准",
+                "bboxPt": [
+                  775.0034790039062,
+                  798.511962890625,
+                  792.0487670898438,
+                  811.1522827148438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.293755531311035,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "标准化",
+                "bboxPt": [
+                  770.747314453125,
+                  738.1530151367188,
+                  796.3048706054688,
+                  750.7933349609375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.289804458618164,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "工艺",
+                "bboxPt": [
+                  775.055908203125,
+                  758.3804931640625,
+                  791.99609375,
+                  771.0208129882812
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.25142765045166,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "年 月 日",
+                "bboxPt": [
+                  840.5001220703125,
+                  718.360595703125,
+                  874.1119384765625,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.202750205993652,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "签名",
+                "bboxPt": [
+                  808.9360961914062,
+                  718.360595703125,
+                  825.8607788085938,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.245821952819824,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "更改文件号",
+                "bboxPt": [
+                  755.4273681640625,
+                  718.360595703125,
+                  797.9131469726562,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.274476051330566,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "分区",
+                "bboxPt": [
+                  722.4667358398438,
+                  718.360595703125,
+                  739.3948364257812,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.247068405151367,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "处数",
+                "bboxPt": [
+                  686.1928100585938,
+                  718.360595703125,
+                  703.234619140625,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.292512893676758,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "标记",
+                "bboxPt": [
+                  657.3489990234375,
+                  718.360595703125,
+                  674.4580078125,
+                  731.0009155273438
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.31231689453125,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "设计",
+                "bboxPt": [
+                  661.4299926757812,
+                  738.1530151367188,
+                  678.4976196289062,
+                  750.7933349609375
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.297432899475098,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "校核",
+                "bboxPt": [
+                  661.427490234375,
+                  758.5007934570312,
+                  678.5003662109375,
+                  771.14111328125
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.299294471740723,
+                "dimensionCandidate": false
+              },
+              {
+                "page": 1,
+                "text": "审核",
+                "bboxPt": [
+                  775.0541381835938,
+                  778.98388671875,
+                  791.9977416992188,
+                  791.6242065429688
+                ],
+                "font": "HYSWLongFangSong",
+                "fontSizePt": 12.252674102783203,
+                "dimensionCandidate": false
+              }
+            ]
+          }
+        ],
+        "text_span_count": 83,
+        "numeric_text_span_count": 30,
+        "overlaps": [],
+        "manual_review_required": true,
+        "retryable": false,
+        "error_code": null,
+        "limitations": [
+          "PDF 文字框属于导出产物证据，不是 IAnnotation/IDisplayDimension 原生包围盒。",
+          "只能检查可提取矢量文字之间的重叠，不能证明文字与尺寸线、几何线或标题栏边框无碰撞。"
+        ],
+        "message": "PDF 矢量文字边界已读取。"
+      }
+    },
+    "manual_review_required": false,
+    "error_code": null,
+    "capability_level": "pilot"
+  },
+  "native_validation": "pass",
+  "reportPath": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\drawings\\Fit_Coupon_delivery\\Fit_Coupon_review_report.json"
+}

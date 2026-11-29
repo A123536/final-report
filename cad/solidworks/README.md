@@ -2,6 +2,10 @@
 
 2026-11-03 按用户指定，当前最新版采用桌面提供的 **2026-10-13 三维模型 ZIP**。原始交付包保存于 [cad/releases](../releases/V型管道检测机器人_3D模型_2026-10-13.zip)；版本选择、50 个文件的映射及 SHA-256 记录在 [CURRENT_MODEL.json](CURRENT_MODEL.json)。文件日期较旧不影响此次版本选择。
 
+后续的 165 mm 支臂及 AS5048A-HTSP 测角装配见 [V3 集成候选](../motor_revision_20261103/native_v3_sensor/README.md)。
+
+2026-11-29 的开发候选见 [V5 带弹簧低速样机](../print_prototype_20261129/README.md)，包括金属支臂、打印附件、可调锁定机构、原生验证和固件入口。上方当前模型路径继续指用户选定的归档基线。
+
 ## 当前交付物
 
 - [model/V_Pipe_Robot_Concept_ID150.SLDASM](model/V_Pipe_Robot_Concept_ID150.SLDASM)：SOLIDWORKS 2026 原生主装配。

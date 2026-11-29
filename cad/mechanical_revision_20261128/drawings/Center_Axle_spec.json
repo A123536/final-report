@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\mechanical_revision_20261128\\parts\\V4_CenterAxle_D8_L98p25_LocatingPocket.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    8,
+    8,
+    98.25
+  ],
+  "scale": "1:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        280,
+        200
+      ]
+    },
+    "top": {
+      "positionMm": [
+        280,
+        130
+      ]
+    },
+    "right": {
+      "positionMm": [
+        140,
+        200
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "SHAFT_D",
+      "kind": "diameter",
+      "view": "front",
+      "valueMm": 8,
+      "positionMm": [
+        300,
+        220
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          0,
+          52
+        ],
+        "radiusMm": 4
+      }
+    },
+    {
+      "id": "SHAFT_L",
+      "kind": "overall",
+      "view": "right",
+      "valueMm": 98.25,
+      "positionMm": [
+        140,
+        172
+      ],
+      "axis": "horizontal",
+      "targets": [
+        {
+          "kind": "circle",
+          "centerMm": [
+            0,
+            0,
+            -46.25
+          ],
+          "radiusMm": 4
+        },
+        {
+          "kind": "circle",
+          "centerMm": [
+            0,
+            0,
+            52
+          ],
+          "radiusMm": 4
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "V4 试制设计审查图；工程复核后定稿。",
+    "轴长 98.25 mm；配合轴径及直线度待按实物轴承/铰耳确定。",
+    "孔位表 H1：数量 1，φ2.10，负 X 侧径向钻入，OD 极点至孔底 1.25 mm。",
+    "H1 轴线 Z=48.20、Y=0，距 Z=52 端面 3.80 mm；与实际 M3 圆柱端紧定螺钉配钻。",
+    "轴材料及防腐处理待载荷与供应商复核。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

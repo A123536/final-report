@@ -1,0 +1,372 @@
+{
+  "status": "calculation_and_dimensional_drafts_only",
+  "native_assembly_included": false,
+  "native_part_count": 8,
+  "files": [
+    {
+      "path": "00_交付状态.txt",
+      "bytes": 393,
+      "sha256": "6dfdc9585fd6095f485a2a040907e92ec75e5574fb23e6ee13d20fa6ba0e72e2"
+    },
+    {
+      "path": "all_corner_journeys.csv",
+      "bytes": 23375,
+      "sha256": "1e0e75cbab3a48aa807a0db7b4c4d58c65414bc4ef7f1959a1ed535b340b99de"
+    },
+    {
+      "path": "cable_and_rolling_tradeoff.csv",
+      "bytes": 957,
+      "sha256": "37384385c45f98ca9bc8decf691c349de011ef06dd0ad26620ec77c26cf6c9ee"
+    },
+    {
+      "path": "cad_parts/active_hub_bore_edit.json",
+      "bytes": 1154,
+      "sha256": "fd768a526ffbb1458ad1e2a4eca63dc0d80a7a680e7a074fb936b07886a73f96"
+    },
+    {
+      "path": "cad_parts/ActiveWheelHub_V3_OD18_ID8_L32.SLDPRT",
+      "bytes": 88064,
+      "sha256": "14153cce9709f16b361a82b50b8471a626e6f9c365bc4a8665c12cf579d186f9"
+    },
+    {
+      "path": "cad_parts/Bearing619_8_Envelope_19x8x6.SLDPRT",
+      "bytes": 79913,
+      "sha256": "0cb479d21a3789411635f0abbcd9f55355caea63c4e399e592950c1ac7b8ec56"
+    },
+    {
+      "path": "cad_parts/CenterAxle_V3_D8_L104.SLDPRT",
+      "bytes": 71824,
+      "sha256": "d3dfda3af466fbc18dbb1b6ce62182d839e6a1ff1bef15ab77f4fb9d786178c6"
+    },
+    {
+      "path": "cad_parts/EquipmentBay_V3_90x62x30_SHELL_PENDING.SLDPRT",
+      "bytes": 69218,
+      "sha256": "97652bdf823158041fd65bded91ac20a4d62934cfd7d41bcaaba24d3c8eb405e"
+    },
+    {
+      "path": "cad_parts/LinkRail_V3_131x7x16.SLDPRT",
+      "bytes": 63277,
+      "sha256": "77008f66b7b58088264b2cbae56deae2b0fe9bc3e1c220cb542d84d843170ebe"
+    },
+    {
+      "path": "cad_parts/MotorGear45T_m1_Envelope_D47_ID6_W7.SLDPRT",
+      "bytes": 76376,
+      "sha256": "1b9440a99cb40045988c6593a7933d8ebffab27366d29f9570b7a934d47f6569"
+    },
+    {
+      "path": "cad_parts/native_part_edits.json",
+      "bytes": 3381,
+      "sha256": "45b6bc451ca67bab063e6122f27e18b44fffaf098599a3dd56bb7695dc853445"
+    },
+    {
+      "path": "cad_parts/TorsionSpring_V3_FREE_Envelope_OD32_ID26_W23p180_LEGS_PENDING.SLDPRT",
+      "bytes": 92078,
+      "sha256": "2c87a12941a2c598368c7736e182fd541253f772db24eb833a1dda610c6fdfe1"
+    },
+    {
+      "path": "cad_parts/WheelGear45T_m1_Envelope_D47_ID8_W7.SLDPRT",
+      "bytes": 77454,
+      "sha256": "65fdb2b41f406653be4dc85813efc2d73e5229e2ab25290e60702c85700a822d"
+    },
+    {
+      "path": "cad_review/ActiveWheelHub_V3_OD18_ID8_L32_front.png",
+      "bytes": 180369,
+      "sha256": "fa98cd86fbdadfe905af15a81aab848f3e46c80b1a999534e152fd6c57a61212"
+    },
+    {
+      "path": "cad_review/ActiveWheelHub_V3_OD18_ID8_L32_isometric.png",
+      "bytes": 258085,
+      "sha256": "173fa32b8ec587e14bb7f3b0312a7ed7bf03c4b8cd65232a5af19a6a8b84c406"
+    },
+    {
+      "path": "cad_review/ActiveWheelHub_V3_OD18_ID8_L32_review_report.json",
+      "bytes": 10403,
+      "sha256": "29649ae0120edfdcba8eac70fca911ff511fe85bbea0aae0073a58ba08ec2825"
+    },
+    {
+      "path": "cad_review/ActiveWheelHub_V3_OD18_ID8_L32_review_summary.md",
+      "bytes": 1177,
+      "sha256": "8190dedcc9711895da4fbb4c2c36b830efce755cedcf21213c750902df8f9055"
+    },
+    {
+      "path": "cad_review/ActiveWheelHub_V3_OD18_ID8_L32_right.png",
+      "bytes": 118968,
+      "sha256": "ad18627581499ab10a61aeb906f3babda12ec6a77e3111c797ba94e37e8a17c4"
+    },
+    {
+      "path": "cad_review/ActiveWheelHub_V3_OD18_ID8_L32_top.png",
+      "bytes": 162478,
+      "sha256": "42e0ba0af5934c2ae83d3f62ad04444b483f8715ef44d531ec554277d8def8fe"
+    },
+    {
+      "path": "cad_review/Bearing619_8_Envelope_19x8x6_front.png",
+      "bytes": 175500,
+      "sha256": "8d2ac40e23886f0f3c9b97648033bfaba343aae8ec9cb1bcf5227bd11a56b367"
+    },
+    {
+      "path": "cad_review/Bearing619_8_Envelope_19x8x6_isometric.png",
+      "bytes": 230797,
+      "sha256": "fffe2f302dfd758f121ead2c5c4209dec57a8939e141b57c5c9b84cf2b544bab"
+    },
+    {
+      "path": "cad_review/Bearing619_8_Envelope_19x8x6_review_report.json",
+      "bytes": 10070,
+      "sha256": "a7049984f07a87a0a06e0ecd11e7f560e25fdd173079021ee02fb90d196951f7"
+    },
+    {
+      "path": "cad_review/Bearing619_8_Envelope_19x8x6_review_summary.md",
+      "bytes": 1227,
+      "sha256": "5715311a07959236bcd53a6ae15552982af665a971778f6520ea6ee7dbb4aa2c"
+    },
+    {
+      "path": "cad_review/Bearing619_8_Envelope_19x8x6_right.png",
+      "bytes": 189437,
+      "sha256": "d67a05fffd816cc38b51ea6c43518924feff2b9378af67d676e3bda04cf548b2"
+    },
+    {
+      "path": "cad_review/Bearing619_8_Envelope_19x8x6_top.png",
+      "bytes": 168114,
+      "sha256": "6d473b68fc804d56a1a95c6181ccf96ef1792d183ac53705c7b32a2db77c7482"
+    },
+    {
+      "path": "cad_review/CenterAxle_V3_D8_L104_front.png",
+      "bytes": 151406,
+      "sha256": "8a6787ede070c3444db574219939764524e0635fb954e3e7d0ef6a8da0c24ea8"
+    },
+    {
+      "path": "cad_review/CenterAxle_V3_D8_L104_isometric.png",
+      "bytes": 277863,
+      "sha256": "586d665006e83528f431116148124714cac596ee6911c8becb602cc38982531d"
+    },
+    {
+      "path": "cad_review/CenterAxle_V3_D8_L104_review_report.json",
+      "bytes": 8318,
+      "sha256": "68977942715dcf0fc804c94e04778c0d38578dff8dcf72d52e1ae27e8103a297"
+    },
+    {
+      "path": "cad_review/CenterAxle_V3_D8_L104_review_summary.md",
+      "bytes": 1199,
+      "sha256": "7aa556931447dbbaae4d3ffc06b8b272238ff68503a0eb403743cf78e902dee7"
+    },
+    {
+      "path": "cad_review/CenterAxle_V3_D8_L104_right.png",
+      "bytes": 206969,
+      "sha256": "074e708b24fd678b9c546d55f76dd553f79292cd9eee6dd4f12290789c76f42c"
+    },
+    {
+      "path": "cad_review/CenterAxle_V3_D8_L104_top.png",
+      "bytes": 214733,
+      "sha256": "8a7292b4921f83a4dbda6d1730baba91fa7e45e839e7d307d4cd60ad4142b493"
+    },
+    {
+      "path": "cad_review/EquipmentBay_V3_90x62x30_SHELL_PENDING_front.png",
+      "bytes": 240791,
+      "sha256": "fddc5fb2dc0139351d6262946c5e04a578642c0c771a2b943b06c14b9c51782f"
+    },
+    {
+      "path": "cad_review/EquipmentBay_V3_90x62x30_SHELL_PENDING_isometric.png",
+      "bytes": 286012,
+      "sha256": "3ceba0407afd7f1b0ae21b03e3e2f81f615d3b0292e0224aeb5325fb2645b5f6"
+    },
+    {
+      "path": "cad_review/EquipmentBay_V3_90x62x30_SHELL_PENDING_review_report.json",
+      "bytes": 8000,
+      "sha256": "ca7b859268d628d83b4a09aae798b53e13b7c2bbcefbe77e50a94feac989750d"
+    },
+    {
+      "path": "cad_review/EquipmentBay_V3_90x62x30_SHELL_PENDING_review_summary.md",
+      "bytes": 1267,
+      "sha256": "ccb33d5c9b8ec2411a665d4515eabe8c0d5c4f1a137a19b0a76faa5f797e07a5"
+    },
+    {
+      "path": "cad_review/EquipmentBay_V3_90x62x30_SHELL_PENDING_right.png",
+      "bytes": 234137,
+      "sha256": "10cdb94cd7a9bfc520e6bb1d26ebd1521f97e1586dc4ca954cc796164cc08c49"
+    },
+    {
+      "path": "cad_review/EquipmentBay_V3_90x62x30_SHELL_PENDING_top.png",
+      "bytes": 224077,
+      "sha256": "255134d3da79d38dba05ecfdd6f7c95b50a308e9348c63d747093035deff1856"
+    },
+    {
+      "path": "cad_review/LinkRail_V3_131x7x16_front.png",
+      "bytes": 210381,
+      "sha256": "53abb3793c357d0fd5548219629f51d0c8df1387da2f793396c9f78862c69825"
+    },
+    {
+      "path": "cad_review/LinkRail_V3_131x7x16_isometric.png",
+      "bytes": 228341,
+      "sha256": "14a645eb67adc4457e0f9f18ea90fa3e88639ccfab92901b0a061f3a029bba1a"
+    },
+    {
+      "path": "cad_review/LinkRail_V3_131x7x16_review_report.json",
+      "bytes": 7705,
+      "sha256": "dfebb52c304fbdd0d7dc151b1c4eec3ee182c40cfe98fed3d6883cb4db6b84b1"
+    },
+    {
+      "path": "cad_review/LinkRail_V3_131x7x16_review_summary.md",
+      "bytes": 1195,
+      "sha256": "0306319ba461e5c41406d19f35eeddfac077cf2b92d34fccd8e188558002ac20"
+    },
+    {
+      "path": "cad_review/LinkRail_V3_131x7x16_right.png",
+      "bytes": 140491,
+      "sha256": "d636c232d8a8884304eda4b8e677a6229f027b4661ec41de6a03b11c59e18568"
+    },
+    {
+      "path": "cad_review/LinkRail_V3_131x7x16_top.png",
+      "bytes": 201757,
+      "sha256": "343d5bf964a1c799aec8112d74a9f28ed809ba26f1e22dbd49c5db5673115cbd"
+    },
+    {
+      "path": "cad_review/MotorGear45T_m1_Envelope_D47_ID6_W7_front.png",
+      "bytes": 154646,
+      "sha256": "4dc235b25f6f455f304a4d3008e0f97d5b91619af0a9bb47bc4953ebca956d68"
+    },
+    {
+      "path": "cad_review/MotorGear45T_m1_Envelope_D47_ID6_W7_isometric.png",
+      "bytes": 228716,
+      "sha256": "3c679a276338e3383f8157cd55e677d78912543b651823eb4333edb26904ce85"
+    },
+    {
+      "path": "cad_review/MotorGear45T_m1_Envelope_D47_ID6_W7_review_report.json",
+      "bytes": 9962,
+      "sha256": "b232babf803f5d594eedb76bb7e2e7d18342e12e652e3b04fcb4b2516b5713ee"
+    },
+    {
+      "path": "cad_review/MotorGear45T_m1_Envelope_D47_ID6_W7_review_summary.md",
+      "bytes": 1255,
+      "sha256": "528441e50c0f5cf298b07546a3ef8dfdb179361e98f16ebd2a3abf2cb6dc6c72"
+    },
+    {
+      "path": "cad_review/MotorGear45T_m1_Envelope_D47_ID6_W7_right.png",
+      "bytes": 208419,
+      "sha256": "12b8dab82eb6d56db72b210e010f90d96b30b47a19991a882c1ee0fceaafd900"
+    },
+    {
+      "path": "cad_review/MotorGear45T_m1_Envelope_D47_ID6_W7_top.png",
+      "bytes": 198521,
+      "sha256": "c9b2e6f7483d15eab919ea3a1da1be06056d3bb09427246c7d5e063ca149469b"
+    },
+    {
+      "path": "cad_review/review_index.json",
+      "bytes": 6333,
+      "sha256": "26fc51d7a7df3a7e69c8b8a5684d6bd03ebc63fa532300b2600502a5a04293e5"
+    },
+    {
+      "path": "cad_review/TorsionSpring_V3_FREE_Envelope_OD32_ID26_W23p180_LEGS_PENDING_front.png",
+      "bytes": 222757,
+      "sha256": "1cf7889f6cc6b782726fc8e1b0d3966f1913e2f89a00eb49973050f492588089"
+    },
+    {
+      "path": "cad_review/TorsionSpring_V3_FREE_Envelope_OD32_ID26_W23p180_LEGS_PENDING_isometric.png",
+      "bytes": 257260,
+      "sha256": "cdbee0941b8b77f30c8dbb96d445a1fd9015b81c888ddd0f405a33661f9cd37d"
+    },
+    {
+      "path": "cad_review/TorsionSpring_V3_FREE_Envelope_OD32_ID26_W23p180_LEGS_PENDING_review_report.json",
+      "bytes": 10526,
+      "sha256": "2958f33739b72e327fc90481cd283066a66de1c4640f92f642c14bba226e51b9"
+    },
+    {
+      "path": "cad_review/TorsionSpring_V3_FREE_Envelope_OD32_ID26_W23p180_LEGS_PENDING_review_summary.md",
+      "bytes": 1359,
+      "sha256": "ba76951762803921ec1c0b5bd1300fd7feb822351f4a0347ab36256ec444f2d8"
+    },
+    {
+      "path": "cad_review/TorsionSpring_V3_FREE_Envelope_OD32_ID26_W23p180_LEGS_PENDING_right.png",
+      "bytes": 145131,
+      "sha256": "c4e9756d57fb87a770bf4614d8005590ec0ab9ba00f4aa2be756e9f5d6067f69"
+    },
+    {
+      "path": "cad_review/TorsionSpring_V3_FREE_Envelope_OD32_ID26_W23p180_LEGS_PENDING_top.png",
+      "bytes": 93250,
+      "sha256": "1c8c88ca14a466b77321b9708bb838e0bb984b4cabeeccd661b6152700deefde"
+    },
+    {
+      "path": "cad_review/WheelGear45T_m1_Envelope_D47_ID8_W7_front.png",
+      "bytes": 156822,
+      "sha256": "9c4b76425846a2da07b7cd6f3666f263e9586a238342cb5e18dd78613dddbf5b"
+    },
+    {
+      "path": "cad_review/WheelGear45T_m1_Envelope_D47_ID8_W7_isometric.png",
+      "bytes": 230125,
+      "sha256": "b2b8ed3ef9f0b0c9148d6d3f0f12270faed3cdf4767298620cdcb09ddb7b17ea"
+    },
+    {
+      "path": "cad_review/WheelGear45T_m1_Envelope_D47_ID8_W7_review_report.json",
+      "bytes": 9965,
+      "sha256": "7f0469588820b4d17021a0e0889010393449f1a7d8ffd0b970b53381b434ce09"
+    },
+    {
+      "path": "cad_review/WheelGear45T_m1_Envelope_D47_ID8_W7_review_summary.md",
+      "bytes": 1255,
+      "sha256": "bc036dfe9633d3b8feab789321722f64439bce75217970abe3b60ef060b58f29"
+    },
+    {
+      "path": "cad_review/WheelGear45T_m1_Envelope_D47_ID8_W7_right.png",
+      "bytes": 208414,
+      "sha256": "36c6cab8662f002561d18361a25cfe29d45266b494a77258a50cbfe702e7b5d5"
+    },
+    {
+      "path": "cad_review/WheelGear45T_m1_Envelope_D47_ID8_W7_top.png",
+      "bytes": 198484,
+      "sha256": "a2fff9dde1bc01cf048f566da582f0d5219e81953dbb11a11a310637d4a94fb4"
+    },
+    {
+      "path": "corrected_corner_cases.csv",
+      "bytes": 66387,
+      "sha256": "1f4e71bd063354753a68a197ba5e23c72bd0fa0fe8d33d997746df6fc9af78b5"
+    },
+    {
+      "path": "critical_journey.csv",
+      "bytes": 819246,
+      "sha256": "8e24b3067f38f930c3c7a6e8e37ab221aa000ca46fdc2cff0ec317c819d14870"
+    },
+    {
+      "path": "HARDWARE_ACCEPTANCE.md",
+      "bytes": 1758,
+      "sha256": "89ab5a7a24766ea169654248979d693a4f2ad96f2605b7a8173e54d4aa583a8d"
+    },
+    {
+      "path": "loaded_spring_dimensions.csv",
+      "bytes": 104195,
+      "sha256": "f80448cb9b1cd21d9b161daa838c72b9decd2b6b1add6051c4aafd2a0b6e127f"
+    },
+    {
+      "path": "manufacturing_and_test_inputs.json",
+      "bytes": 2497,
+      "sha256": "900bf04d4b1dffb594ac04ef5dedaafa6a4b65d20728d8b4cdb18b9d7a8191bd"
+    },
+    {
+      "path": "native_dimensions_and_bores.json",
+      "bytes": 1313,
+      "sha256": "cd0adad42b4803bfbf110e2caf860e4c46e087ff37a474b125cf94bcf78a28e1"
+    },
+    {
+      "path": "parameter_search.csv",
+      "bytes": 3014,
+      "sha256": "237ff37955f1b387ae2957cd6894ed754f80aca947912562c7a03c4f36c0cbec"
+    },
+    {
+      "path": "posture_check.csv",
+      "bytes": 33305,
+      "sha256": "9fd7ed18f58f0f750ceb4f00bd3239762e613305d1ea01214d56b13c3a3f8015"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11013,
+      "sha256": "17a4990cf2108f55cc8107eea3159dd0c6e56cf2db80cc1741df158608f3edf0"
+    },
+    {
+      "path": "solution.json",
+      "bytes": 6185,
+      "sha256": "67c1bc03e6248c84e7bb1f68a3b5080ff8a91500ff4489f17300e5698a5051ba"
+    },
+    {
+      "path": "solution_comparison.png",
+      "bytes": 91296,
+      "sha256": "61402c54c3769d7215d6410bc27d3b048d601fc57d498ee367842f5002cf4d2b"
+    }
+  ]
+}

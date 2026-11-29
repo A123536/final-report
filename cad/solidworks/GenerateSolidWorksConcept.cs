@@ -28,7 +28,7 @@ namespace VPipeRobotSolidWorks
         }
     }
 
-    internal sealed class Generator
+    internal sealed partial class Generator
     {
         // All design constants are expressed in millimetres here and converted
         // to metres only when calling the SOLIDWORKS API.

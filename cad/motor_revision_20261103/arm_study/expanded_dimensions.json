@@ -1,0 +1,236 @@
+{
+  "status": "analytic_candidate_not_complete_assembly",
+  "arm_lengths": [
+    {
+      "arm_axis_distance_mm": 140,
+      "angle_id140_deg": 113.09788551405032,
+      "angle_id150_deg": 102.77868247468996,
+      "angle_id160_deg": 91.68236351007536,
+      "wheelbase_id150_mm": 218.79323151319923,
+      "insertion_envelope_at_125deg_mm": 127.75103767135637,
+      "insertion_radial_clearance_at_125deg_mm": 6.124481164321814,
+      "opening_for_3mm_radial_clearance_deg": 119.01272218273213,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 52.944081139860174,
+      "conditional_required_combined_k_Nm_deg": 0.03138068626804745
+    },
+    {
+      "arm_axis_distance_mm": 150,
+      "angle_id140_deg": 118.07510414236292,
+      "angle_id150_deg": 108.75766735931188,
+      "angle_id160_deg": 98.88568000593071,
+      "wheelbase_id150_mm": 243.86569696451446,
+      "insertion_envelope_at_125deg_mm": 132.2601229746946,
+      "insertion_radial_clearance_at_125deg_mm": 3.869938512652695,
+      "opening_for_3mm_radial_clearance_deg": 123.46181379700168,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 50.326304502674326,
+      "conditional_required_combined_k_Nm_deg": 0.033012986278611274
+    },
+    {
+      "arm_axis_distance_mm": 160,
+      "angle_id140_deg": 122.3257459348955,
+      "angle_id150_deg": 113.81095791029965,
+      "angle_id160_deg": 104.88339114724096,
+      "wheelbase_id150_mm": 268.0866989538802,
+      "insertion_envelope_at_125deg_mm": 136.77644164409037,
+      "insertion_radial_clearance_at_125deg_mm": 1.6117791779548156,
+      "opening_for_3mm_radial_clearance_deg": 127.27966538553576,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 47.96092459806733,
+      "conditional_required_combined_k_Nm_deg": 0.034641150351529086
+    },
+    {
+      "arm_axis_distance_mm": 165,
+      "angle_id140_deg": 124.22906905120628,
+      "angle_id150_deg": 116.05992170450224,
+      "angle_id160_deg": 107.53026122370662,
+      "wheelbase_id150_mm": 279.9472774577177,
+      "insertion_envelope_at_125deg_mm": 139.03709326012628,
+      "insertion_radial_clearance_at_125deg_mm": 0.48145336993685817,
+      "opening_for_3mm_radial_clearance_deg": 128.99411591745138,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 46.861495069517375,
+      "conditional_required_combined_k_Nm_deg": 0.03545387524523791
+    },
+    {
+      "arm_axis_distance_mm": 170,
+      "angle_id140_deg": 126.00526486250277,
+      "angle_id150_deg": 118.15169460967252,
+      "angle_id160_deg": 109.98110945064232,
+      "wheelbase_id150_mm": 291.66843873821585,
+      "insertion_envelope_at_125deg_mm": 141.29930008574735,
+      "insertion_radial_clearance_at_125deg_mm": -0.6496500428736738,
+      "opening_for_3mm_radial_clearance_deg": 130.5966052119085,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 45.81237305317178,
+      "conditional_required_combined_k_Nm_deg": 0.03626578343958921
+    },
+    {
+      "arm_axis_distance_mm": 175,
+      "angle_id140_deg": 127.6672028448166,
+      "angle_id150_deg": 120.10318486605105,
+      "angle_id160_deg": 112.25872043696134,
+      "wheelbase_id150_mm": 303.266348538687,
+      "insertion_envelope_at_125deg_mm": 143.56298860190367,
+      "insertion_radial_clearance_at_125deg_mm": -1.7814943009518345,
+      "opening_for_3mm_radial_clearance_deg": 132.09813290674737,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 44.81011409729121,
+      "conditional_required_combined_k_Nm_deg": 0.03707693304223106
+    },
+    {
+      "arm_axis_distance_mm": 180,
+      "angle_id140_deg": 129.2260025226484,
+      "angle_id150_deg": 121.92882673250077,
+      "angle_id160_deg": 114.38222251379892,
+      "wheelbase_id150_mm": 314.7546316672534,
+      "insertion_envelope_at_125deg_mm": 145.82808980779316,
+      "insertion_radial_clearance_at_125deg_mm": -2.914044903896581,
+      "opening_for_3mm_radial_clearance_deg": 133.50825642887378,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 43.85158710103171,
+      "conditional_required_combined_k_Nm_deg": 0.03788737671391855
+    },
+    {
+      "arm_axis_distance_mm": 190,
+      "angle_id140_deg": 132.07164479061936,
+      "angle_id150_deg": 125.25057861553182,
+      "angle_id160_deg": 118.22944020579504,
+      "wheelbase_id150_mm": 337.4470005141376,
+      "insertion_envelope_at_125deg_mm": 150.36227487512414,
+      "insertion_radial_clearance_at_125deg_mm": -5.181137437562072,
+      "opening_for_3mm_radial_clearance_deg": 136.08667916130995,
+      "unchanged_25_40_best_motor_wheel_gap_mm": -9.200000000000003,
+      "conditional_min_center_normal_N": 42.054563366627825,
+      "conditional_required_combined_k_Nm_deg": 0.0395063333678174
+    }
+  ],
+  "gear_alternatives": [
+    {
+      "motor_pinion_teeth": 25,
+      "wheel_gear_teeth": 40,
+      "module": 1,
+      "pinion_tip_diameter_mm": 27,
+      "center_distance_mm": 32.5,
+      "optimistic_motor_wheel_gap_mm": -9.200000000000003,
+      "external_ratio": 1.6,
+      "target_motor_rpm_at_0p15ms": 76.39437268410977,
+      "conditional_required_motor_torque_Nm_at_1p5_old_worst_drag": 0.11404124999999998,
+      "conditional_force_if_motor_is_0p2942Nm": 28.243152000000002
+    },
+    {
+      "motor_pinion_teeth": 40,
+      "wheel_gear_teeth": 40,
+      "module": 1,
+      "pinion_tip_diameter_mm": 42,
+      "center_distance_mm": 40.0,
+      "optimistic_motor_wheel_gap_mm": -1.7000000000000028,
+      "external_ratio": 1.0,
+      "target_motor_rpm_at_0p15ms": 47.74648292756861,
+      "conditional_required_motor_torque_Nm_at_1p5_old_worst_drag": 0.182466,
+      "conditional_force_if_motor_is_0p2942Nm": 17.651970000000002
+    },
+    {
+      "motor_pinion_teeth": 45,
+      "wheel_gear_teeth": 40,
+      "module": 1,
+      "pinion_tip_diameter_mm": 47,
+      "center_distance_mm": 42.5,
+      "optimistic_motor_wheel_gap_mm": 0.7999999999999972,
+      "external_ratio": 0.8888888888888888,
+      "target_motor_rpm_at_0p15ms": 42.44131815783876,
+      "conditional_required_motor_torque_Nm_at_1p5_old_worst_drag": 0.20527425,
+      "conditional_force_if_motor_is_0p2942Nm": 15.69064
+    },
+    {
+      "motor_pinion_teeth": 50,
+      "wheel_gear_teeth": 40,
+      "module": 1,
+      "pinion_tip_diameter_mm": 52,
+      "center_distance_mm": 45.0,
+      "optimistic_motor_wheel_gap_mm": 3.299999999999997,
+      "external_ratio": 0.8,
+      "target_motor_rpm_at_0p15ms": 38.197186342054884,
+      "conditional_required_motor_torque_Nm_at_1p5_old_worst_drag": 0.22808249999999997,
+      "conditional_force_if_motor_is_0p2942Nm": 14.121576000000001
+    },
+    {
+      "motor_pinion_teeth": 55,
+      "wheel_gear_teeth": 40,
+      "module": 1,
+      "pinion_tip_diameter_mm": 57,
+      "center_distance_mm": 47.5,
+      "optimistic_motor_wheel_gap_mm": 5.799999999999997,
+      "external_ratio": 0.7272727272727273,
+      "target_motor_rpm_at_0p15ms": 34.724714856413534,
+      "conditional_required_motor_torque_Nm_at_1p5_old_worst_drag": 0.25089075,
+      "conditional_force_if_motor_is_0p2942Nm": 12.837796363636363
+    },
+    {
+      "motor_pinion_teeth": 60,
+      "wheel_gear_teeth": 40,
+      "module": 1,
+      "pinion_tip_diameter_mm": 62,
+      "center_distance_mm": 50.0,
+      "optimistic_motor_wheel_gap_mm": 8.299999999999997,
+      "external_ratio": 0.6666666666666666,
+      "target_motor_rpm_at_0p15ms": 31.83098861837907,
+      "conditional_required_motor_torque_Nm_at_1p5_old_worst_drag": 0.27369899999999997,
+      "conditional_force_if_motor_is_0p2942Nm": 11.76798
+    }
+  ],
+  "candidate": {
+    "arm_axis_distance_mm": 165,
+    "wheel_mm": [
+      60,
+      28
+    ],
+    "motor_pinion_teeth": 50,
+    "wheel_gear_teeth": 40,
+    "module": 1,
+    "face_width_mm": 7,
+    "center_distance_mm": 45,
+    "external_ratio": 0.8,
+    "shaft_offset_from_arm_mm": 45,
+    "housing_eccentricity_mm": 6.8,
+    "opening_stop_initial_candidate_deg": 135,
+    "pairwise_sampled_pipe_clearances": [
+      {
+        "pipe_id_mm": 140,
+        "wheel_gear_pipe_clearance_mm": 6.654067457829001,
+        "motor_gear_pipe_clearance_mm": 35.337395958063986,
+        "gearbox_pipe_clearance_mm": 39.726843586054784,
+        "can_pipe_clearance_mm": 25.549255636789212,
+        "encoder_pipe_clearance_mm": 13.140210886760784
+      },
+      {
+        "pipe_id_mm": 150,
+        "wheel_gear_pipe_clearance_mm": 6.8385847082440705,
+        "motor_gear_pipe_clearance_mm": 36.85621192402475,
+        "gearbox_pipe_clearance_mm": 50.3424747144771,
+        "can_pipe_clearance_mm": 33.80252870729274,
+        "encoder_pipe_clearance_mm": 20.715869894900216
+      },
+      {
+        "pipe_id_mm": 160,
+        "wheel_gear_pipe_clearance_mm": 6.996770921150997,
+        "motor_gear_pipe_clearance_mm": 35.93106512634064,
+        "gearbox_pipe_clearance_mm": 49.90994061615406,
+        "can_pipe_clearance_mm": 35.663278437268005,
+        "encoder_pipe_clearance_mm": 23.231396956130126
+      }
+    ],
+    "change_part_count": "no idler/belt/new shaft in this concept; actual mount fasteners/interfaces still need design",
+    "not_verified": [
+      "full assembly interference and insertion path",
+      "bay/camera/tether relocation",
+      "shaft strength and actual gears",
+      "motor torque-speed-temperature envelope at ~38rpm",
+      "spring capacity and fatigue after preload changes",
+      "actual wheel and connector sizes"
+    ]
+  },
+  "interpretation": "Arm length frees longitudinal packaging but cannot change the mesh center distance. A no-idler candidate must also revise the gear dimensions/ratio and mounting positions.",
+  "conditional_load_source": "existing repository simulation assumptions: 7.29864N worst drag, mu=.15, mass1.6kg, k=.029Nm/deg, eta=.9. Not newly measured."
+}

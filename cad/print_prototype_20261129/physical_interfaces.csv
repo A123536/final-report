@@ -1,0 +1,25 @@
+group,item,quantity,design_target,status,required_measurement_or_decision
+mechanical,driven omni wheel,2,D60 x W28 custom D18 hub interface,pending_actual_part,actual OD and width; hub drawing; rolling diameter under load
+mechanical,passive omni wheel,1,D60 x W28 custom D24 bearing hub,pending_actual_part,actual OD and width; hub drawing; roller freedom
+mechanical,encoder gearmotor,2,JGB37 family D6 flat shaft offset 6.8,pending_exact_model,voltage; ratio; rated and stall current; encoder counts; mounting pattern and shaft length
+mechanical,bearings,6,619/8 envelope 8 x 19 x 6,pending_actual_part,manufacturer drawing; clearance class; fits and axial locating scheme
+mechanical,drive shafts,2,D8 flat L74,pending_interface_freeze,flat depth; hub torque transfer; end retention; shoulder and bearing stack
+mechanical,central axle,1,D8 L98.25 with locating pocket,review_candidate,axial stack; dog point actual dimensions; support overlap and clearance
+mechanical,continuous metal arms,4,V5 reinforced geometry; yield target 400 MPa,supplier_review_pending,material and heat treatment certificate; bearing fits; radii; machining and inspection
+mechanical,stop shoulder pins,2,D4 smooth shoulder and M4 threaded tail; yield target 700 MPa,supplier_review_pending,actual shoulders; threads; head tool; locking method; contact and fatigue qualification
+mechanical,torsion springs,2,mirrored pair; provisional 0.022 Nm/deg each and 0.044 Nm/deg pair,pending_supplier_data,actual torque-angle curve; preload zero; permanent set; fatigue; mounting legs and handedness
+mechanical,lock plate,1,6 thick metal plate; pin span 64 to 72.5046,supplier_review_pending,material certificate; thread stripping and release-load test; manufacturing drawing
+mechanical,lock pins,2,D10 fixed pin and integral sliding pin; yield target 700 MPa,supplier_review_pending,head shoulder and cross-hole geometry; retention; material and heat treatment
+mechanical,lock spacers,2,ID10.3 OD16 L12.3,supplier_review_pending,stack tolerance and contact pressure
+mechanical,lock screw and jam nut,1 set,M4x20 adjuster plus M4 nut,pending_exact_part,thread form; engagement; head tool access; end contact; supplier drawing
+mechanical,lock anti-loss retainers,2,fit D1.5 cross holes,pending_exact_part,actual clip shape; insertion route; retention and neighbor clearance
+mechanical,cover fasteners,4 sets,M3x12 screw plus M3 nut,pending_exact_part,head envelope; torque limit for printed material; vibration and antirotation
+sensor,angle IC,1,AS5048A-HTSP SPI 3.3 V TSSOP-14,selected_model_actual_part_pending,source and suffix; datasheet revision; supply and decoupling
+sensor,custom sensor PCB,1,12 x 8 x 0.8 with two D1.55 holes,pending_electrical_manufacture,layout and copper keepout; pinout; connector; chip centering and actual package height
+sensor,diametric magnet,1,D6 x 3 radially magnetized,pending_actual_part,magnetization direction; field and diagnostic status across travel; eccentricity
+sensor,magnet retaining cap,1,brass OD9.1 height1.65 lip0.25,supplier_review_pending,thin-wall manufacture; adhesive compatibility; pull-off and magnetic test
+sensor,printed clamps and strain sleeve,3,front clamp rear clamp and sleeve,process_pending,printing process; clamping retention; cable diameter; insulation protection
+electronics,controller and motor driver,1 set,STM32F411CEU6 and dual MC33926 external permitted,pending_board_verification,actual schematic and jumpers; logic supply; EN pull-down; current feedback scaling
+electronics,external control box and cable,1 set,external location allowed,pending_location_and_length,short SPI route or qualified extension; motor cable drop; common ground and EMC; fuse and disconnect
+test,printer and material,1 process,not selected,pending_selection,usable volume; material; nozzle or supplier process; slicing and fit coupon
+test,pipe and tether,1 set,ID140 ID150 ID160 horizontal trial,pending_physical_setup,actual pipe ID and surface; free withdrawal; tether force; mass and center of gravity

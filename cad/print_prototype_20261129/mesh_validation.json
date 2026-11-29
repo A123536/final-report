@@ -1,0 +1,261 @@
+{
+  "status": "geometry_pass_process_qualification_pending",
+  "units": "mm",
+  "parts": [
+    {
+      "part": "V5_Rail_Cover_Print",
+      "quantity": 4,
+      "source_sha256": "d3a4906a73201debd6ed79ff95334003b98d3d954125e446946c366b25ce0786",
+      "mesh": {
+        "vertices": 90,
+        "triangles": 180,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 3108.197418096541
+      },
+      "native_bbox_error_mm": 1.9073486257070726e-07,
+      "native_volume_relative_error": 1.687869128352837e-05,
+      "cad_to_print_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cad_to_print_translation_mm": [
+        38.0,
+        9.5,
+        8.800000190734863
+      ],
+      "print_bbox_mm": [
+        0.0,
+        0.0,
+        0.0,
+        76.0,
+        19.0,
+        8.800000190734863
+      ],
+      "notes": "PETG process candidate; non-primary-load cover; first validate one fit sample",
+      "files": {
+        "V5_Rail_Cover_Print.stl": "23f01e99a8fa7ad33e9332171346574979fbd21b0068f9dd0737c6a8e0b0fd40",
+        "V5_Rail_Cover_Print.3mf": "0886920195b9e9b884eae53a909c4f8414c3a989183470fb7eea919b26c9b8ea"
+      }
+    },
+    {
+      "part": "V5_Fit_Coupon_8mm_19mm",
+      "quantity": 1,
+      "source_sha256": "1eb859bb89046fea012ed0084a81cedb78bd3a8279bcacd72015a4fc6a7567f7",
+      "mesh": {
+        "vertices": 990,
+        "triangles": 2016,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 26977.505611002125
+      },
+      "native_bbox_error_mm": 0.0,
+      "native_volume_relative_error": 0.0018058173271642275,
+      "cad_to_print_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "cad_to_print_translation_mm": [
+        62.0,
+        25.0,
+        -0.0
+      ],
+      "print_bbox_mm": [
+        0.0,
+        0.0,
+        0.0,
+        124.0,
+        50.0,
+        6.0
+      ],
+      "notes": "print first with the intended machine/material/profile",
+      "files": {
+        "V5_Fit_Coupon_8mm_19mm.stl": "71f3032d274dd103eb7b25c482c0ebf1963c776f32427d71188f261c7dbe581e",
+        "V5_Fit_Coupon_8mm_19mm.3mf": "b7d16b3a70e118ebdb07e68609d19dc766bb955e70abc18371485ef5220e7397"
+      }
+    },
+    {
+      "part": "V4_Sensor_Front_Clip_RaisedSeat",
+      "quantity": 1,
+      "source_sha256": "4d0cba318e06f089d1ff3cfb67d2183c19a5d7593bd4c9d153f07987f9d833f6",
+      "mesh": {
+        "vertices": 376,
+        "triangles": 760,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 401.4171295985335
+      },
+      "native_bbox_error_mm": 6.103515630684342e-06,
+      "native_volume_relative_error": 0.00017414557874728676,
+      "cad_to_print_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cad_to_print_translation_mm": [
+        -144.64999389648438,
+        5.849999904632568,
+        54.150001525878906
+      ],
+      "print_bbox_mm": [
+        0.0,
+        0.0,
+        0.0,
+        15.850006103515625,
+        13.25,
+        14.800003051757812
+      ],
+      "notes": "process qualification and support review required for the small clamp features",
+      "files": {
+        "V4_Sensor_Front_Clip_RaisedSeat.stl": "54c0260668ccedc34b359f799a83ce614716e179558a5414df739255b324ce93",
+        "V4_Sensor_Front_Clip_RaisedSeat.3mf": "d6cc19ea515da1f622ea30ef48c76b123497f5e4c6f9d49008abe40ca5d9ed68"
+      }
+    },
+    {
+      "part": "JointSensor_Rear_MagnetClip_Clamped_PA12",
+      "quantity": 1,
+      "source_sha256": "ea5353105a11a1c59706b843aa5ff9750af085c7c3bfff0a0bf1e27f4fd66789",
+      "mesh": {
+        "vertices": 349,
+        "triangles": 698,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 235.12040739851687
+      },
+      "native_bbox_error_mm": 0.013671875,
+      "native_volume_relative_error": 0.0018805563440463802,
+      "cad_to_print_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cad_to_print_translation_mm": [
+        -144.64999389648438,
+        5.849999904632568,
+        49.54999923706055
+      ],
+      "print_bbox_mm": [
+        0.0,
+        0.0,
+        0.0,
+        24.336334228515625,
+        13.25,
+        6.900001525878906
+      ],
+      "notes": "PA12 design baseline; qualify the actual process, supports and clamp retention",
+      "files": {
+        "JointSensor_Rear_MagnetClip_Clamped_PA12.stl": "4e4ba22a2006d639358f0755001548c06153dcb4e93b3434394e05bbf583257e",
+        "JointSensor_Rear_MagnetClip_Clamped_PA12.3mf": "398a6fa68d8df2efc44616f8cd4482b292c34640dc28bb28aae903cf7ea60e46"
+      }
+    },
+    {
+      "part": "V3_Strainsleeve",
+      "quantity": 1,
+      "source_sha256": "b482ac4d940f5e03d4f8e9d446b3d0dde0c1c6b9daf8e9686790358214dce2e0",
+      "mesh": {
+        "vertices": 187,
+        "triangles": 374,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 1808.7925799949276
+      },
+      "native_bbox_error_mm": 0.011842727661132812,
+      "native_volume_relative_error": 0.001532047259519831,
+      "cad_to_print_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "cad_to_print_translation_mm": [
+        7.0,
+        6.988157272338867,
+        8.0
+      ],
+      "print_bbox_mm": [
+        0.0,
+        0.0,
+        0.0,
+        14.0,
+        13.976314544677734,
+        16.0
+      ],
+      "notes": "verify actual cable diameter and cable strain relief",
+      "files": {
+        "V3_Strainsleeve.stl": "b8c30fc051f3d3d964253e490ca4491c00f6842f485c4fb322053ff270033260",
+        "V3_Strainsleeve.3mf": "8d19646cb7c20a5f789834a57918e762e54a00975ea05f637303b79c950ec62f"
+      }
+    }
+  ],
+  "unique_print_parts": 5,
+  "physical_quantity_including_fit_coupon": 8,
+  "vertex_weld_quantisation_mm": 0.0001,
+  "printer_profile_selected": false,
+  "spring_loaded_release": false
+}

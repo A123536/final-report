@@ -15,3 +15,9 @@
 /design/assembly_and_procurement.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /design/basic_mechanical_scheme.md -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /cad/releases/*.zip -text
+
+# Preserve generated CAD evidence and firmware checksum manifests across clones.
+/cad/motor_revision_20261103/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/cad/mechanical_revision_20261128/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/cad/print_prototype_20261129/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/firmware/Final_project5/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

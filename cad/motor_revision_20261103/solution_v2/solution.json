@@ -1,0 +1,231 @@
+{
+  "status": "superseded_incomplete_rolling_model_do_not_use_for_acceptance",
+  "user_confirmed": {
+    "rated_motor_torque_kgf_cm": 3,
+    "rated_motor_torque_Nm": 0.2941995,
+    "motor_mass_each_kg": 0.158
+  },
+  "selected": {
+    "arm_axis_mm": 165,
+    "wheel_mm": [
+      60,
+      28
+    ],
+    "motor_gear_teeth": 49,
+    "wheel_gear_teeth": 40,
+    "module": 1,
+    "face_width_mm": 7,
+    "center_distance_mm": 44.5,
+    "external_ratio": 0.8163265306122449,
+    "pinion_material": "7075-T6 provisional, surface/wear and supplier certificate pending",
+    "gear_plane_mm": 22,
+    "wheel_hub_length_mm": 32,
+    "gear_side_bearing_center_mm": 29.5,
+    "bearing_target_mm": [
+      19,
+      8,
+      6
+    ],
+    "center_shaft_mm": [
+      8,
+      104
+    ],
+    "spring_count": 2,
+    "spring_pair_rate_Nm_degree": 0.04,
+    "spring_rate_acceptance_tolerance": 0.05,
+    "indexed_preload_deg": 15,
+    "preload_acceptance_tolerance_deg": 2,
+    "opening_stop_deg": 130,
+    "cable_length_m": 15,
+    "complete_bundle_mass_max_g_m": 90,
+    "complete_bundle_target_g_m": 80,
+    "cable_slide_mu_max": 0.5,
+    "startup_time_s": 3,
+    "equivalent_rotating_mass_test_ceiling_kg": 2,
+    "vehicle_mass_max_kg": 1.8,
+    "minimum_reference_motor_torque_fraction": 0.8,
+    "adverse_normal_load_reserve_N": 3,
+    "effective_weight_factor_test_range": [
+      0.4,
+      1.2
+    ]
+  },
+  "deterministic_corner_count": 256,
+  "worst_corner": {
+    "pipe_mm": 140,
+    "mass_kg": 1.8,
+    "k_factor": 0.95,
+    "preload_deg": 13,
+    "effective_weight_factor": 0.4,
+    "eta": 0.85,
+    "torque_factor": 0.8,
+    "equivalent_rotating_mass_kg": 2.0,
+    "safety": 1.3237921422917516,
+    "margin_N": 2.662992857142859,
+    "capacity_N": 10.887382857142859,
+    "friction_N": 11.336315053646949,
+    "motor_N": 10.887382857142859,
+    "demand_N": 8.22439,
+    "normal_center_N": 60.91743369097967,
+    "normal_driven_total_N": 75.57543369097966,
+    "torque_each_Nm": 0.17779196029411762,
+    "spring_each_torque_Nm": 2.6073523119729196
+  },
+  "maximum_center_normal_N": 84.87531753867513,
+  "spring_preliminary_geometry": {
+    "wire_mm": 3.0,
+    "mean_diameter_free_mm": 29.0,
+    "active_turns": 7.39942528735632,
+    "outer_diameter_loaded_mm": 32.0,
+    "inner_diameter_loaded_mm": 26.0,
+    "body_length_loaded_mm": 25.198275862068957,
+    "stress_correction": 1.0865384615384615
+  },
+  "spring_at_max_deflection": {
+    "wire_mm": 3.0,
+    "mean_diameter_free_mm": 29.0,
+    "active_turns": 7.39942528735632,
+    "outer_diameter_loaded_mm": 30.483346214714217,
+    "inner_diameter_loaded_mm": 24.483346214714217,
+    "body_length_loaded_mm": 26.423275862068962,
+    "stress_correction": 1.0918992028404915
+  },
+  "spring_peak_torque_each_Nm": 3.087,
+  "spring_required_proof_torque_each_Nm": 3.7044,
+  "spring_peak_corrected_bending_stress_MPa": 1271.6146417733623,
+  "spring_strength_status": "NOT PASSED: require supplier material/allowable stress, proof and fatigue test; formulas are screening only",
+  "spring_body_min_pipe_gap_mm": 2.3917604243650175,
+  "min_spring_inner_diameter_mm": 24.483346214714217,
+  "rail_joint_cutback_mm": 20,
+  "joint_support_status": "integral offsets/legs/bearing seats not yet native-validated",
+  "motor_wheel_nominal_gap_mm": 2.799999999999997,
+  "motor_wheel_gap_with_declared_0p55mm_stack_mm": 2.2499999999999973,
+  "minimum_other_body_pipe_gap_mm": 5.187955189425324,
+  "modeled_collision_pairs": [],
+  "geometry_samples": 451,
+  "journey": {
+    "reached": true,
+    "time_s": 69.66999999999874,
+    "end_distance_m": 10.001492223303588,
+    "peak_speed": 0.15,
+    "peak_torque_each_Nm": 0.1715278644264736,
+    "rms_torque_each_Nm": 0.12905479628141547
+  },
+  "half_step_journey": {
+    "reached": true,
+    "time_s": 69.66000000000913,
+    "end_distance_m": 10.000742640201993,
+    "peak_speed": 0.15,
+    "peak_torque_each_Nm": 0.17153502175919444,
+    "rms_torque_each_Nm": 0.12905711695339225
+  },
+  "monte_carlo": {
+    "samples": 200000,
+    "seed": 20261104,
+    "min_safety": 1.3385275167802613,
+    "fraction_above_1p3": 1.0,
+    "interpretation": "sampled declared bounds, not field reliability"
+  },
+  "cable_sensitivity": [
+    {
+      "bundle_mass_g_m": 80.0,
+      "worst_safety": 1.4538531505243752,
+      "worst_torque_each_Nm": 0.16188677647058827
+    },
+    {
+      "bundle_mass_g_m": 90.0,
+      "worst_safety": 1.3237921422917516,
+      "worst_torque_each_Nm": 0.17779196029411762
+    },
+    {
+      "bundle_mass_g_m": 100.0,
+      "worst_safety": 1.2150907080852376,
+      "worst_torque_each_Nm": 0.19369714411764702
+    },
+    {
+      "bundle_mass_g_m": 120.0,
+      "worst_safety": 1.0436885146671915,
+      "worst_torque_each_Nm": 0.22550751176470582
+    }
+  ],
+  "mass_budget": [
+    {
+      "item": "motors",
+      "quantity": 2,
+      "total_kg": 0.316,
+      "source": "user confirmed158g each"
+    },
+    {
+      "item": "Al707549T pinion envelopes",
+      "quantity": 2,
+      "total_kg": 0.07925225101376265,
+      "source": "specified material and envelope volume"
+    },
+    {
+      "item": "steel40T gear envelopes",
+      "quantity": 2,
+      "total_kg": 0.14673593886754524,
+      "source": "specified material and envelope volume"
+    },
+    {
+      "item": "four Al rails, before integral mounting tabs",
+      "quantity": 4,
+      "total_kg": 0.1584576,
+      "source": "131x7x16 nominal solids"
+    },
+    {
+      "item": "three8mm steel shafts",
+      "quantity": 3,
+      "total_kg": 0.09943517739730126,
+      "source": "74+74+104mm"
+    },
+    {
+      "item": "two torsion spring wires",
+      "quantity": 2,
+      "total_kg": 0.08369128432498975,
+      "source": "computed coils plus80mm total leg wire each"
+    },
+    {
+      "item": "three Al6061 hubs OD18 ID8 L32",
+      "quantity": 3,
+      "total_kg": 0.052929553027680834,
+      "source": "specified solid annulus; no lightening pockets"
+    },
+    {
+      "item": "remaining wheels,hubs,bearings,enclosures,electronics,mounts,wiring",
+      "quantity": 0,
+      "total_kg": 0.8634981953687203,
+      "source": "remaining maximum budget, NOT measured mass"
+    }
+  ],
+  "pinion_mass_saving_vs_same_steel_blanks_kg": 0.14214638615991593,
+  "minimum_effective_drive_mass_bound_kg": 0.731216955464901,
+  "minimum_effective_weight_factor_at_1p8kg": 0.406231641924945,
+  "required_hardware_acceptance": [
+    "complete cable<=90g/m including all wires,rope,jacket and distributed ties",
+    "spring pair rate .040Nm/deg within5percent; mounting index15deg within2deg",
+    "spring vendor strength/proof/fatigue approval, legs and integral seats CAD checks",
+    "measured total vehicle<=1.8kg, wheel/center joint radial rating>=100N",
+    "drive at~39rpm, torque calibration and thermal/control verification",
+    "native full assembly, real gear teeth and assembly paths"
+  ],
+  "references": [
+    {
+      "url": "https://www.acxesspring.com/torsion-spring-rate-force-constant.html",
+      "use": "rate per360degrees"
+    },
+    {
+      "url": "https://www.acxesspring.com/wire-springs-nomenclature-torsion-springs-nomenclature.html",
+      "use": "(N+1)d free-body length allowance"
+    },
+    {
+      "url": "https://www.newcombspring.com/resources/torsion-spring-stress",
+      "use": "corrected bending stress"
+    },
+    {
+      "url": "https://vn.lapp.com/en/products/2170289",
+      "use": "example Ethernet cable48g/m; not complete bundle weight"
+    }
+  ],
+  "superseded_by": "../solution_v3/README.md"
+}

@@ -1,0 +1,17 @@
+{
+  "candidate": "print_prototype_20261129",
+  "status": "prototype_geometry_print_meshes_and_host_firmware_validated_manufacturing_and_hardware_pending",
+  "report": "../print_prototype_20261129/README.md",
+  "parameters": "../print_prototype_20261129/design_plan.json",
+  "assembly": "../print_prototype_20261129/V5_Robot_ID150.SLDASM",
+  "validation": "../print_prototype_20261129/prototype_validation.json",
+  "archive": "../print_prototype_20261129/VPipeRobot_V5_Prototype.zip",
+  "print_archive": "../print_prototype_20261129/VPipeRobot_V5_PrintFit.zip",
+  "package_validation": "../print_prototype_20261129/package_validation.json",
+  "firmware": "../../firmware/Final_project5/README.md",
+  "previous_candidate": "../print_prototype_20261129/previous_candidate.json",
+  "source_model": "../solidworks/CURRENT_MODEL.json",
+  "source_model_promoted_or_overwritten": false,
+  "manufacturing_release": false,
+  "hardware_tested": false
+}

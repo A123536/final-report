@@ -1,0 +1,161 @@
+{
+  "plan_version": 1,
+  "source_brief": "Implement a spring-loaded, low-speed prototype using printed locating/protection parts with continuous metal load paths, an adjustable 130-degree locking/release strut, external electronics, printable calibration coupons and basic control firmware.",
+  "part_family": "assembly",
+  "parameters": {
+    "arm_axis_mm": 165,
+    "lock_attachment_from_hinge_mm": 40,
+    "lock_angle_deg": 130,
+    "lock_min_span_mm": 64,
+    "lock_plate_thickness_mm": 6,
+    "lock_plate_candidate": "7075-T6 with certified yield >=400 MPa",
+    "lock_pin_mm": 10,
+    "lock_pin_required_yield_MPa": 700,
+    "stop_pin_required_yield_MPa": 700,
+    "adjuster": "M4x20",
+    "cover_wall_mm": 1.2,
+    "cover_fit_clearance_mm": 0.3,
+    "printer": "not_selected",
+    "lock_lateral_offset_mm": -12.8,
+    "lock_spacer_length_mm": 12.3,
+    "lock_plate_to_clevis_nominal_gap_mm": 0.3
+  },
+  "features": [
+    {
+      "name": "continuous_metal_arms",
+      "type": "retained_load_path_with_anchor_holes",
+      "params": {
+        "anchor_local_x_mm": 125,
+        "reinforcement_diameter_mm": 20,
+        "hole_mm": 10.2
+      },
+      "required": true
+    },
+    {
+      "name": "double_shear_hinge_stops",
+      "type": "reinforced_metal_clevis",
+      "params": {
+        "eye_diameter_mm": 26,
+        "pin_diameter_mm": 4,
+        "pin_radius_mm": 9.5,
+        "slot_width_mm": 4.2,
+        "outer_support_thickness_mm": 3,
+        "outer_thread": "M4x0.7 through",
+        "candidate_arm_yield_MPa": 400
+      },
+      "required": true
+    },
+    {
+      "name": "removable_rail_covers",
+      "type": "printed_open_channel",
+      "params": {
+        "length_mm": 76,
+        "wall_mm": 1.2,
+        "quantity": 4
+      },
+      "required": true
+    },
+    {
+      "name": "adjustable_lock",
+      "type": "metal_slot_slider_and_screw",
+      "params": {
+        "angle_deg": 130,
+        "minimum_span_mm": 64
+      },
+      "required": true
+    },
+    {
+      "name": "fit_coupon",
+      "type": "printed_hole_array",
+      "params": {
+        "shaft_holes_mm": [
+          8,
+          8.1,
+          8.2,
+          8.3,
+          8.4
+        ],
+        "bearing_holes_mm": [
+          19,
+          19.1,
+          19.2,
+          19.3,
+          19.4
+        ]
+      },
+      "required": true
+    },
+    {
+      "name": "magnet_cap",
+      "type": "nonferromagnetic_machined_cap",
+      "params": {
+        "candidate_material": "brass",
+        "supplier_process_review": true
+      },
+      "required": true
+    }
+  ],
+  "operation_sequence": [
+    "stage V4 copies",
+    "add metal anchor holes",
+    "build covers and fit coupons",
+    "build adjustable strut",
+    "assemble four fixed poses",
+    "export STL/STEP",
+    "reopen and audit geometry",
+    "validate mesh and explicit print transforms",
+    "integrate and build bench firmware"
+  ],
+  "assumptions": [
+    "V4 nominal wheel/motor/bearing dimensions are design targets pending physical checks",
+    "four continuous metal arms carry wheel, spring and stop loads",
+    "0.3 mm cover clearance is a fit-coupon starting point",
+    "brass cap geometry requires supplier confirmation and magnetic tests",
+    "firmware remains disarmed until configuration and physical checks are complete"
+  ],
+  "risk_register": [
+    {
+      "risk": "printed material/process not selected",
+      "mitigation": "issue machine-independent mesh and fit coupons with process qualification pending"
+    },
+    {
+      "risk": "spring preload stored energy",
+      "mitigation": "adjustable metal strut with screw-controlled shortening, retained pins and physical loading qualification"
+    },
+    {
+      "risk": "external electronics change mass and tether load",
+      "mitigation": "explicitly suppress relocated hardware and recalculate using actual component masses"
+    },
+    {
+      "risk": "unmeasured encoder/current calibration",
+      "mitigation": "configuration validity prevents motor arming until measured parameters are supplied"
+    }
+  ],
+  "review_plan": {
+    "expected_outputs": [
+      "SLDPRT",
+      "SLDASM",
+      "STEP",
+      "STL",
+      "3MF",
+      "geometry_audit.json",
+      "mesh_validation.json",
+      "firmware.elf"
+    ],
+    "views": [
+      "isometric",
+      "front",
+      "top",
+      "right"
+    ],
+    "checks": [
+      "native rebuild and local references",
+      "four-pose interference",
+      "lock span and travel",
+      "mesh topology and millimetre scale",
+      "source preservation",
+      "firmware native and cross builds",
+      "physical release remains pending"
+    ]
+  }
+}

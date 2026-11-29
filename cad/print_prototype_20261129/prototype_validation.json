@@ -1,0 +1,252 @@
+{
+  "fixed_poses": [
+    {
+      "station": "ID140",
+      "active_components_including_pipe": 78,
+      "native_interferences": 0
+    },
+    {
+      "station": "ID150",
+      "active_components_including_pipe": 78,
+      "native_interferences": 0
+    },
+    {
+      "station": "ID160",
+      "active_components_including_pipe": 78,
+      "native_interferences": 0
+    },
+    {
+      "station": "Insertion",
+      "active_components_including_pipe": 85,
+      "native_interferences": 0
+    }
+  ],
+  "reopened_native_mates": 83,
+  "rigid_sweep_samples": 81,
+  "lock_travel_samples": [
+    {
+      "target_beta_deg": 130,
+      "span_mm": 72.50462296293199,
+      "screw_retraction_mm": 0,
+      "interferences": 0,
+      "assembly": "V5_Lock_Travel_0.SLDASM"
+    },
+    {
+      "target_beta_deg": 124.22906905120631,
+      "span_mm": 70.71074431203078,
+      "screw_retraction_mm": 1.7938786509012061,
+      "interferences": 0,
+      "assembly": "V5_Lock_Travel_1.SLDASM"
+    },
+    {
+      "target_beta_deg": 116.05992170450224,
+      "span_mm": 67.86600665641642,
+      "screw_retraction_mm": 4.638616306515573,
+      "interferences": 0,
+      "assembly": "V5_Lock_Travel_2.SLDASM"
+    },
+    {
+      "target_beta_deg": 107.53026122370662,
+      "span_mm": 64.52805828826808,
+      "screw_retraction_mm": 7.976564674663905,
+      "interferences": 0,
+      "assembly": "V5_Lock_Travel_3.SLDASM"
+    },
+    {
+      "target_beta_deg": 106.260204708312,
+      "span_mm": 64.00000000000001,
+      "screw_retraction_mm": 8.504622962931975,
+      "interferences": 0,
+      "assembly": "V5_Lock_Travel_4.SLDASM"
+    }
+  ],
+  "installed_lock_travel_samples": [
+    {
+      "target_beta_deg": 130,
+      "span_mm": 72.50462296293205,
+      "interferences": [],
+      "assembly": "V5_Lock_Installed_0.SLDASM"
+    },
+    {
+      "target_beta_deg": 124.22906905120631,
+      "span_mm": 70.71074431203091,
+      "interferences": [],
+      "assembly": "V5_Lock_Installed_1.SLDASM"
+    },
+    {
+      "target_beta_deg": 116.05992170450224,
+      "span_mm": 67.86600665641647,
+      "interferences": [],
+      "assembly": "V5_Lock_Installed_2.SLDASM"
+    },
+    {
+      "target_beta_deg": 107.53026122370662,
+      "span_mm": 64.52805828826814,
+      "interferences": [],
+      "assembly": "V5_Lock_Installed_3.SLDASM"
+    },
+    {
+      "target_beta_deg": 106.260204708312,
+      "span_mm": 64.00000000000011,
+      "interferences": [],
+      "assembly": "V5_Lock_Installed_4.SLDASM"
+    }
+  ],
+  "insertion_lock_boss_pipe_nominal_clearance_mm": 1.2955048850973583,
+  "lock_plate_to_front_clevis_nominal_gap_mm": 0.3,
+  "clearance_status": "nominal geometry only; tolerance and actual hardware qualification pending",
+  "native_evidence_sha256": {
+    "V5_Lock_Installed_0.SLDASM": "1bad00d3a36d0f32a4391c3679ed4fd18377e96e770934994b5972705bbb0b68",
+    "V5_Lock_Installed_1.SLDASM": "536a0d948273e86e8c5624b388037705eaf79d9cc2cc0be30b8e48dad8e681cc",
+    "V5_Lock_Installed_2.SLDASM": "25feb34e5526fc9198994497613713eee11e6c7746f2fa000762883de0c9ae62",
+    "V5_Lock_Installed_3.SLDASM": "e44c54cfedd8885b77733086225e4703dc88d5ff6d46abb230fcd3ccd734a6a3",
+    "V5_Lock_Installed_4.SLDASM": "3afc9cba95111092978037708c8c5714707f0bade37090027147f8a66c809f78",
+    "V5_Lock_Travel_0.SLDASM": "35e930cfd4ff8a62a784aee2bf0692dbdc1d76b23d184baefd5132903fa2fbbd",
+    "V5_Lock_Travel_1.SLDASM": "f55e6cbe25ba91b1a90e1b4a66a5b1716cf62c95ef1e55631cc134364ce8574a",
+    "V5_Lock_Travel_2.SLDASM": "6e21ee97d6d7eb03c7797e57a241df0e03a1964ef3d7b386cb65a1f4f8430591",
+    "V5_Lock_Travel_3.SLDASM": "324080ddbcf18f76d113ea38567785de7e3bd851731d0acc5b485eeeec652f01",
+    "V5_Lock_Travel_4.SLDASM": "babf43936b1fb8535ede3ce14b1df147fe819846ddd5d830b3a19aa31aff950d",
+    "V5_Robot_ID140.SLDASM": "cc28eac5b52d235ebd47ee2d81d4889afce5944992d151b7218006d72da1283e",
+    "V5_Robot_ID150.SLDASM": "41a77886aa5f580109efc2afbb12eae9ca60239ab9102b2fc4643b5300795c3c",
+    "V5_Robot_ID160.SLDASM": "1b98a3c0efd22cb12314333e9ef2cdcbb702b024c83c53c6993d2307e4481a58",
+    "V5_Robot_Insertion.SLDASM": "172d57f883952bce5f6f2fb6b3ead79cd483a48c55dbf50bbba90f45baa82597",
+    "V5_Robot_Motion.SLDASM": "3127d73a5d399636ddd76b6ea5fdfbfe5e6bd4b7e95ef76e87b1017879b44880",
+    "parts/AS5048A_HTSP_TSSOP14_ClearanceEnvelope.SLDPRT": "05d2f4e54fd11a3dc2acb527c3cffabe5ebf15b3313dfbbe1d3b60268e4b9980",
+    "parts/Bay_M3_ScrewSimplified.SLDPRT": "cf94d4e7655e94d394692e02a1516dbe52785653cc3ca5c63024ce298b46c082",
+    "parts/Bearing619_8_Envelope_19x8x6.SLDPRT": "0cb479d21a3789411635f0abbcd9f55355caea63c4e399e592950c1ac7b8ec56",
+    "parts/Buck24to12_65x42x17.SLDPRT": "ae8c5227e9ffb3879af930dc515f1b2db4ab2da1fa4b5b2fe4b6915eb2fb8a69",
+    "parts/CameraLensEnvelope_D18_L7.SLDPRT": "0c31c60e68354fbba44ee1ec6dbcb477f5a997fdef658ebf58c32cb10635c431",
+    "parts/EncoderEnvelope_D33p8_L13p8.SLDPRT": "80ec5026a38c5b5bf28f07a02180b15ba7761cb18adb308e51dad56f701e8595",
+    "parts/FuseTerminal_24x16x12.SLDPRT": "0757669f7d143643f13d6a8a4f461af3a3c5bdba8a1c42eb364e8746fadbafbf",
+    "parts/Gear45_Motor_D6D_Centered.SLDPRT": "dd6fc8f0ddc2936aeb714601d365eceb7e1435279951e4f69b9c51e768eaefce",
+    "parts/Gear45_Wheel_D8D_Centered.SLDPRT": "4d6b519e50178821c877003407840926902f88cc4a657c4ffde511f5807d3d40",
+    "parts/JGB37_Gearbox_Eccentric6p8.SLDPRT": "68ce20a513fe3046d7c5125c812f3972ee274a9593d87fa6a10015a275ddcaf5",
+    "parts/JointSensor_CustomPCB_12x8x0p8.SLDPRT": "7d414ac344ca4be3c80a2db3512ac68684dd75445bb2b068ae45a441630220c9",
+    "parts/JointSensor_DiametricMagnet_D6x3.SLDPRT": "1e5c9299b547859ec49c6998dbb624e0a83801f616d7393e3484c7b92143d526",
+    "parts/JointSensor_M1p4_Screw_Envelope.SLDPRT": "8f544247e3f4d95de44229340fcbcfaf0dfb8769f323f1b2701ae0a94554a4fd",
+    "parts/JointSensor_M2_Clamp_Screw_Envelope.SLDPRT": "d6fa4c03b83d961eadaaa34e6fb71bf8f65bb2fa06807bf7fb70910302cf752c",
+    "parts/JointSensor_Rear_MagnetClip_Clamped_PA12.SLDPRT": "ea5353105a11a1c59706b843aa5ff9750af085c7c3bfff0a0bf1e27f4fd66789",
+    "parts/JointSensor_SPI_Lead_Clear_D1p6.SLDPRT": "5189df7d3b7783e81b8484996d1bd1cf868dc0bac0884e2a2bfec270d6e93287",
+    "parts/Lid_M3_ScrewSimplified.SLDPRT": "82feb91a2cf94da30234f2f51b3f7248b05ba351b62e42bc079fba698a395fda",
+    "parts/MC33926_50x30x12.SLDPRT": "58c13b5b55ad11ea6dda25bd0c58207922d0f4222805825aa4ff9c28d6732b25",
+    "parts/MotorEnvelope_D32p7_L21p7.SLDPRT": "ff2841626f39aa23ace5d506e363efc46c5e7a3948b711c5af63b5b7eb9bbbed",
+    "parts/Motor_M3_ScrewSimplified.SLDPRT": "482b215bce4fcaecdd33a0ff8428ea7a4c893ec776594985fb432ab6465e8f6a",
+    "parts/Motor_Output_D6_Flat.SLDPRT": "ce8bef2227bbb027a09450513db4a5c17544159d6f1a1d8b4eecef228ba03f41",
+    "parts/RS485_25x18x9.SLDPRT": "a1afa10904927bfd77a6be3f35a77f3e80bfa27d2662a8bd801a80932fbc93a0",
+    "parts/SpringSeated_ID140_L.SLDPRT": "64730413f69e7fc7b6ddce02d24e4d36a6acaf556181133edb4632e28b2c7392",
+    "parts/SpringSeated_ID140_R.SLDPRT": "cde50a043010d637318a40c1de61c7b28a07f2b2fb19b326b8648b8520061dc9",
+    "parts/SpringSeated_ID150_L.SLDPRT": "31a6b88d0b56fcefdebbcbf35a0198975332591bd3f39ab65186b7f691aa9fd6",
+    "parts/SpringSeated_ID150_R.SLDPRT": "338ceea1c92a7611fd7013572bed758b43b3569ff9df99081f9789d2863443e2",
+    "parts/SpringSeated_ID160_L.SLDPRT": "77f57c19ff92b5174e75cc040b52bc9c48b2703626b16353f04a1c70d2976a77",
+    "parts/SpringSeated_ID160_R.SLDPRT": "c090a9bb528f4a2b8337c282fd86d5fb7e1a1b9ee95a7de418122571ce910207",
+    "parts/SpringSeated_Insertion_L.SLDPRT": "c155db2ad1f3fa640ed36c21b233948b56ee46b13e0c672fd9adc4180b82dc2f",
+    "parts/SpringSeated_Insertion_R.SLDPRT": "3ca2195269c53d87189cddddc6f0e3a8a2ca6ee9ed0ea2b6345fc32d4938aba4",
+    "parts/STM32F411_53x22x10.SLDPRT": "1874a4e4296d5143ed7cec943b1485e70ac41cf7cbecb06ab0bce56abde04abc",
+    "parts/TestPipe_ID140.SLDPRT": "dd3d4507b9a410fc2698e530f0b80b02d0826036882ee2af07d76fcd0f7e36a0",
+    "parts/TestPipe_ID150.SLDPRT": "efe6acac463c044b5f3d152cf4a66f9fe36cb9560e09b4ad61c054bdab4c2088",
+    "parts/TestPipe_ID160.SLDPRT": "9a329d0a6ec7abf1c06b71222fc9f8b54abcfeec53ed806a48658a0e870c19b7",
+    "parts/V3_BayCover_Drilled.SLDPRT": "1d51461fb7d39e38465fb74dd15770daf34103dc9fc431ab7fc7cd8bd64add84",
+    "parts/V3_CameraBezel.SLDPRT": "303c073fb3184a40cc2732b6a51ee95169db996caf9885e7d4b71dd35c07eed1",
+    "parts/V3_CameraShell.SLDPRT": "0866e8ef1c618c7370632853fc8f8bbf1e692f3c31793b7b8c42840cf43790b2",
+    "parts/V3_ControlBay_Routed.SLDPRT": "31565bcee09a37339db114c1d5ac6b5df18c54e0a8096422a42d78cc6daf04bc",
+    "parts/V3_DriveHub_D18D_D8D.SLDPRT": "19cbc9ddea6871308b2f53078fe24c383ce3977e874c0635542bb529600e6745",
+    "parts/V3_DrivenWheel_D60_W28_D18D.SLDPRT": "b2da9d84400b177fe320c11fad9b069f2fe589fad8c74db0a9f8d2cd56ebb866",
+    "parts/V3_DriveShaft_D8_Flat_L74.SLDPRT": "e76ee6b7699719fd1b8a15b582fcc75fd59d3be74adf22648a877afd62c8a970",
+    "parts/V3_Motor_Lead.SLDPRT": "9d9225bf994424a4c547f303263f10de2a69cbb0b8abef805977d1342a916419",
+    "parts/V3_PassiveHub_BearingSeats_D24D.SLDPRT": "71833bdcbf947c2efc40497d86b4258545daa10d1256d8818aea4eee83a7f830",
+    "parts/V3_PassiveWheel_D60_W28_D24D.SLDPRT": "081d8b861e0c763ea488b2c01f11db0592852a6220383ef027e514ea47672226",
+    "parts/V3_PowerBay_Routed.SLDPRT": "2880ace7350412f052f2005cdd36fcd6f6a5def491d023cd8f0a876602bd85b3",
+    "parts/V3_PowerLoopClear2_ID160.SLDPRT": "e4da838daea684be2050c8b4202fe22d771c7fda3d83e24a423f1d7d6dbed38b",
+    "parts/V3_PowerLoopClear_ID140.SLDPRT": "5143442ace33cd35c8aeb52f77f52e275cef5bab3b1bf460133f99d13c16ae5d",
+    "parts/V3_PowerLoopClear_ID150.SLDPRT": "10cb4d81b40a344d2debebbf837d943cc5efb3a1a3a39321d2d793512e771e57",
+    "parts/V3_PowerLoopClear_Insertion.SLDPRT": "94937f0524ad40d0595539bc1d65bb30bb8df5b501e24d1928fe148be1c965de",
+    "parts/V3_SignalLoopClear2_ID160.SLDPRT": "1e556551bc485edcf66e8a311a5b6f6bb15f1deeb2a8cd628ae1ccc7f4006861",
+    "parts/V3_SignalLoopClear_ID140.SLDPRT": "1a52fa4a1d92728c90befe1ee5f67c5e43377fbde40cae7545fbaeab0c256f73",
+    "parts/V3_SignalLoopClear_ID150.SLDPRT": "5abd5acf4b622a7efa70df7fbbaf6f2b0397b4b374c96c9c62e3fb91d5cbd17d",
+    "parts/V3_SignalLoopClear_Insertion.SLDPRT": "ba4b6be6bdd7f60804b01c296c2f4d1f53ed82bc5cad4d76be3e4704acc0ad82",
+    "parts/V3_SpringGuide_OD21p8.SLDPRT": "1c959ab40737b1051500129814c3932ec5d8ab8fb1c81437d3de1c6678234d7f",
+    "parts/V3_Strainsleeve.SLDPRT": "b482ac4d940f5e03d4f8e9d446b3d0dde0c1c6b9daf8e9686790358214dce2e0",
+    "parts/V3_Tether_D7.SLDPRT": "f30f4569290afa347e80573de22fea48192be3d19dcbd0add852ec936b6d00b7",
+    "parts/V4_CenterAxle_D8_L98p25_LocatingPocket.SLDPRT": "c52e25204aeff3d8a6a77a60da336fd0b4b81d63c0c2dd0f457651d45f6b443f",
+    "parts/V4_Front_Drive_Rail_StopPin.SLDPRT": "245b67f719b310d36d2082e9a89b88066438edb8f1739089545024687197060f",
+    "parts/V4_Front_Opposite_Rail_StopPin.SLDPRT": "d45ab79379b7a37209f5709e3ebc360ede242c7a75106de29de064eb04f207dc",
+    "parts/V4_M3x4_DogPoint_Envelope.SLDPRT": "fcad7226f05e6c2e9c2ef30ff4cf69043e270001c7a9fde9925cc1c00d009c07",
+    "parts/V4_Magnet_RetainingCap_PA12.SLDPRT": "ca5cdb80f4876425abe4c69ab18e0d4acec45394ad6e3a1023fc0160654c59bc",
+    "parts/V4_Rear_Drive_Rail_StopSlot.SLDPRT": "21eddb6ef4d39d780de48ded06b52f5ededce66f8e066548bd50d83990d403cc",
+    "parts/V4_Rear_Opposite_Rail_Retention.SLDPRT": "86d7c3b3d3b8ee8566fcc62d58ffb2635dc1f93154b983e1f13d76e5d4db193d",
+    "parts/V4_Sensor_Front_Clip_RaisedSeat.SLDPRT": "4d0cba318e06f089d1ff3cfb67d2183c19a5d7593bd4c9d153f07987f9d833f6",
+    "parts/V4_StopPin_M3_ShoulderD2p5.SLDPRT": "972b516fa73b301c8e3a82706bca2fa17b360a8c7313627bb246c0d8f694548f",
+    "parts/V5_Cover_M3x12_Envelope.SLDPRT": "5e8daa2b91ab4a3d48584aa0935d40352dbd02e1c2085ccadc068f547d4011a1",
+    "parts/V5_Cover_M3_Nut_Envelope.SLDPRT": "cf2be1ac6f7d326117151d8d97c9d05e4b391c1225c6f5457c694d455fee5345",
+    "parts/V5_Fit_Coupon_8mm_19mm.SLDPRT": "1eb859bb89046fea012ed0084a81cedb78bd3a8279bcacd72015a4fc6a7567f7",
+    "parts/V5_Front_Drive_Rail_Metal.SLDPRT": "35f2ed6e498a3cf79dc98dd959b2831cca88bbebebd2cf7a1fe4c78dba8530d0",
+    "parts/V5_Front_Opposite_Rail_Metal.SLDPRT": "851e7af437445fcef7accd39601012a4313afed6b2f3ec098bdfb75e03bc4d9b",
+    "parts/V5_Joint_SPI_Lead_D1p6.SLDPRT": "6b1b335bf61b7e625bb9689d4babdc9c5c198fec8d4781daf3e1e77c7707fa53",
+    "parts/V5_Lock_Fixed_Pin_Steel.SLDPRT": "f7c2ddde60405ee97328454b29bbee83d8f86cd4cb39e06fd6a40c3087d23118",
+    "parts/V5_Lock_M4x20_Adjuster_Envelope.SLDPRT": "92837655b5c415876facc370a0c54296f3ad826bbec0022e94854a168247cdc2",
+    "parts/V5_Lock_M4_JamNut_Envelope.SLDPRT": "eafb5ffd0633a0075e4bd6981bb3d088beab18c17fbde2b328fec4800a8e4386",
+    "parts/V5_Lock_Slider_Pin_Steel.SLDPRT": "bc69e47ef697fe39f177fbbdef8d65e5e80456ea266dc78cccac94f1f67867b1",
+    "parts/V5_Lock_Spacer_10p3x16_L12p3.SLDPRT": "3f5fae1b534722fc189c508cfcd8461e396cf4f394a80e98f23765e7f79252d4",
+    "parts/V5_Lock_Strut_Plate_Metal.SLDPRT": "098c18f9b13761792f86a7e05355d8c4b789f27aa08f3a81fa5201112b697cb4",
+    "parts/V5_Magnet_RetainingCap_Brass.SLDPRT": "20987c52ccdc536645cc1e0401cb93feb6eb30fd7e3b0df148504f591f9081eb",
+    "parts/V5_Rail_Cover_Print.SLDPRT": "d3a4906a73201debd6ed79ff95334003b98d3d954125e446946c366b25ce0786",
+    "parts/V5_Rear_Drive_Rail_Metal.SLDPRT": "4cd2575617f2d5b79beab39de3c99ba9827fc2cbb395f2dede7ede3f39bd7838",
+    "parts/V5_Rear_Opposite_Rail_Metal.SLDPRT": "0cdcbd49efc6cc86ed3976ba41a3bbc9b5add19d238afa8a46b4f0bbd436cf47",
+    "parts/V5_StopPin_D4_DoubleShear.SLDPRT": "f0ee4709ebd4046fa9ff3eb8d0bfdf20f6ea2433f44c08de1f87368216357ee4"
+  },
+  "print_mesh_status": "geometry_pass_process_qualification_pending",
+  "source_revision_unchanged": true,
+  "load_screening": {
+    "method": "gross-section analytical screen; two-times load and two-times local multiplier",
+    "material_values": "required procurement targets, not measured properties",
+    "pair_torque_Nm": 7.064197500232052,
+    "strut_compression_N": 425.09332043244376,
+    "force_per_stop_pin_N": 371.79986843326594,
+    "cases": {
+      "lock_pin_combined": {
+        "screen_stress_MPa": 448.42301681169914,
+        "required_material_yield_MPa": 700.0,
+        "screen_ratio": 1.5610260262218933
+      },
+      "stop_pin_combined": {
+        "screen_stress_MPa": 431.13021088793175,
+        "required_material_yield_MPa": 700.0,
+        "screen_ratio": 1.623639407125562
+      },
+      "lock_plate_gross_section": {
+        "screen_stress_MPa": 328.7388344677565,
+        "required_material_yield_MPa": 400.0,
+        "screen_ratio": 1.21677136395406
+      },
+      "clevis_base_biaxial_gross_section": {
+        "screen_stress_MPa": 146.61586507288348,
+        "required_material_yield_MPa": 400.0,
+        "screen_ratio": 2.7282177123270936
+      },
+      "clevis_return_leg_gross_section": {
+        "screen_stress_MPa": 160.89911661725105,
+        "required_material_yield_MPa": 400.0,
+        "screen_ratio": 2.486029808053734
+      },
+      "rear_eye_average_bearing": {
+        "screen_stress_MPa": 132.78566729759498,
+        "required_material_yield_MPa": 400.0,
+        "screen_ratio": 3.0123733091127436
+      }
+    },
+    "minimum_screen_ratio": 1.21677136395406,
+    "limitations": [
+      "support reactions and sections idealized",
+      "notch multiplier is an assumption",
+      "thread stripping, detailed contact, buckling, fatigue and actual spring curve need engineering and physical review"
+    ]
+  },
+  "remaining_engineering": [
+    "final bearing/hub fits and wheel-axle axial retention after component selection",
+    "supplier-reviewed manufacturing drawings, material certificates and fasteners",
+    "process-specific slicing and fit confirmation",
+    "board and driver bench calibration",
+    "actual mass, center of gravity, full cable routing and tether force update"
+  ],
+  "spring_loaded_release": false
+}

@@ -1,0 +1,153 @@
+{
+  "status": "review_required",
+  "model": "analytic envelopes, not FEA",
+  "assumptions": [
+    "wheel width 28 mm is an unmeasured baseline assumption",
+    "parallel motor and wheel axes with overlapping axial intervals",
+    "idler gap calculation tests motor/wheel pair only; rails/bays/supports unvalidated"
+  ],
+  "wheel_choice": "retain 60 mm nominal pending actual wheel dimensions",
+  "reason": "65 mm offers less insertion clearance and worsens motor/wheel overlap",
+  "stock_bracket_choice": "do not approve stock 40x40x47 bracket from bolt pattern alone",
+  "direct_drive_pair": "incompatible with motor/wheel envelopes in present axial layout",
+  "minimum_local_alternative": "one idler gear per drive module plus engineered support; needs scope decision",
+  "results": [
+    {
+      "pipe_id_mm": 140.0,
+      "wheel_d_mm": 60.0,
+      "assumed_width_mm": 28,
+      "wheel_axis_radial_mm": 38.58571279792899,
+      "wheelbase_mm": 257.25140288443873,
+      "v_angle_deg": 118.07510414236292,
+      "stop_range_pass": true,
+      "insertion_envelope_mm": 132.2601229746946,
+      "insertion_radial_clearance_mm": 3.869938512652695,
+      "target_motor_rpm_at_0p15ms": 76.39437268410977,
+      "direct_best_case_planar_gap_mm": -9.200000000000003,
+      "inline_idler_best_case_planar_gap_mm": 15.799999999999997
+    },
+    {
+      "pipe_id_mm": 150.0,
+      "wheel_d_mm": 60.0,
+      "assumed_width_mm": 28,
+      "wheel_axis_radial_mm": 43.68174807915459,
+      "wheelbase_mm": 243.86569696451446,
+      "v_angle_deg": 108.75766735931188,
+      "stop_range_pass": true,
+      "insertion_envelope_mm": 132.2601229746946,
+      "insertion_radial_clearance_mm": 3.869938512652695,
+      "target_motor_rpm_at_0p15ms": 76.39437268410977,
+      "direct_best_case_planar_gap_mm": -9.200000000000003,
+      "inline_idler_best_case_planar_gap_mm": 15.799999999999997
+    },
+    {
+      "pipe_id_mm": 160.0,
+      "wheel_d_mm": 60.0,
+      "assumed_width_mm": 28,
+      "wheel_axis_radial_mm": 48.76547467006087,
+      "wheelbase_mm": 227.92730350543445,
+      "v_angle_deg": 98.88568000593071,
+      "stop_range_pass": true,
+      "insertion_envelope_mm": 132.2601229746946,
+      "insertion_radial_clearance_mm": 3.869938512652695,
+      "target_motor_rpm_at_0p15ms": 76.39437268410977,
+      "direct_best_case_planar_gap_mm": -9.200000000000003,
+      "inline_idler_best_case_planar_gap_mm": 15.799999999999997
+    },
+    {
+      "pipe_id_mm": 140.0,
+      "wheel_d_mm": 65.0,
+      "assumed_width_mm": 28,
+      "wheel_axis_radial_mm": 36.08571279792899,
+      "wheelbase_mm": 262.99266398484605,
+      "v_angle_deg": 122.479861698418,
+      "stop_range_pass": true,
+      "insertion_envelope_mm": 137.15087695357215,
+      "insertion_radial_clearance_mm": 1.4245615232139244,
+      "target_motor_rpm_at_0p15ms": 70.51788247763979,
+      "direct_best_case_planar_gap_mm": -11.700000000000003,
+      "inline_idler_best_case_planar_gap_mm": 13.299999999999997
+    },
+    {
+      "pipe_id_mm": 150.0,
+      "wheel_d_mm": 65.0,
+      "assumed_width_mm": 28,
+      "wheel_axis_radial_mm": 41.18174807915459,
+      "wheelbase_mm": 250.72897320078658,
+      "v_angle_deg": 113.39079242543735,
+      "stop_range_pass": true,
+      "insertion_envelope_mm": 137.15087695357215,
+      "insertion_radial_clearance_mm": 1.4245615232139244,
+      "target_motor_rpm_at_0p15ms": 70.51788247763979,
+      "direct_best_case_planar_gap_mm": -11.700000000000003,
+      "inline_idler_best_case_planar_gap_mm": 13.299999999999997
+    },
+    {
+      "pipe_id_mm": 160.0,
+      "wheel_d_mm": 65.0,
+      "assumed_width_mm": 28,
+      "wheel_axis_radial_mm": 46.26547467006087,
+      "wheelbase_mm": 236.11881258566268,
+      "v_angle_deg": 103.82371619727985,
+      "stop_range_pass": true,
+      "insertion_envelope_mm": 137.15087695357215,
+      "insertion_radial_clearance_mm": 1.4245615232139244,
+      "target_motor_rpm_at_0p15ms": 70.51788247763979,
+      "direct_best_case_planar_gap_mm": -11.700000000000003,
+      "inline_idler_best_case_planar_gap_mm": 13.299999999999997
+    }
+  ],
+  "original_files_verified": 50,
+  "size_only_screening": {
+    "sample_count": 1769,
+    "wheel_d_range_mm": [
+      40,
+      70
+    ],
+    "wheel_width_range_mm": [
+      14,
+      28
+    ],
+    "clearance_criteria_mm": {
+      "motor_wheel": 2,
+      "motor_pipe": 2
+    },
+    "passes_necessary_conditions": 0,
+    "scope": "m1 25T/40T retained; L150 links and 90-125deg stops retained; true motor sizes retained",
+    "optimism": "best eccentric orientation and body centered radially; ignores other obstacles",
+    "conclusion": "no feasible size-only candidate in screened range; fails necessary conditions even before rail/bay checks",
+    "out_of_scope": "tooth counts/module, new transmission topology, shorter purchased motor, wholesale link/stop changes"
+  },
+  "replacement_gear_screening": {
+    "sample_count": 780,
+    "passing_pairwise_candidates": [
+      {
+        "wheel_d_mm": 63.5,
+        "wheel_width_mm": 28,
+        "pinion_teeth": 70,
+        "wheel_gear_teeth": 112,
+        "module": 0.5,
+        "gear_face_width_mm": 4.0,
+        "center_distance_mm": 45.5,
+        "optimistic_motor_wheel_gap_mm": 2.049999999999997,
+        "minimum_gear_pipe_gap_mm": 2.095615997098818,
+        "insertion_radial_clearance_mm": 2.1585927084753678,
+        "passes_pairwise_necessary_conditions": true
+      },
+      {
+        "wheel_d_mm": 64.5,
+        "wheel_width_mm": 14,
+        "pinion_teeth": 45,
+        "wheel_gear_teeth": 72,
+        "module": 0.8,
+        "gear_face_width_mm": 4.0,
+        "center_distance_mm": 46.800000000000004,
+        "optimistic_motor_wheel_gap_mm": 2.8500000000000014,
+        "minimum_gear_pipe_gap_mm": 2.021090323296278,
+        "insertion_radial_clearance_mm": 2.753530283834536,
+        "passes_pairwise_necessary_conditions": true
+      }
+    ],
+    "warning": "pairwise necessary conditions only; supports, rails, bays, strength and true gears not validated"
+  }
+}

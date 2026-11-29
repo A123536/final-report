@@ -1,0 +1,13 @@
+{
+  "counts_per_wheel_rev": [0, 0],
+  "encoder_sign": [1, 1],
+  "motor_sign": [1, 1],
+  "current_zero": [0.0, 0.0],
+  "amps_per_count": [0.0, 0.0],
+  "current_limit": 0.0,
+  "kp": 2.0,
+  "ki": 4.0,
+  "joint_offset_deg": 0.0,
+  "joint_sign": 1,
+  "verified_checks": 0
+}

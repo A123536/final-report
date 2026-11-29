@@ -1,0 +1,12 @@
+{
+  "candidate": "mechanical_revision_20261128",
+  "status": "four_fixed_poses_and_rigid_joint_sweep_validated_manufacturing_review_pending",
+  "report": "../mechanical_revision_20261128/README.md",
+  "parameters": "solution_v3/solution.json",
+  "assembly": "../mechanical_revision_20261128/V4_Robot_ID150.SLDASM",
+  "validation": "../mechanical_revision_20261128/mechanical_validation.json",
+  "archive": "../mechanical_revision_20261128/VPipeRobot_V4_Mechanics.zip",
+  "source_model": "../solidworks/CURRENT_MODEL.json",
+  "source_model_promoted_or_overwritten": false,
+  "manufacturing_release": false
+}

@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\mechanical_revision_20261128\\parts\\JointSensor_CustomPCB_12x8x0p8.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    12,
+    0.8,
+    8
+  ],
+  "scale": "5:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        280,
+        190
+      ]
+    },
+    "top": {
+      "positionMm": [
+        280,
+        140
+      ]
+    },
+    "right": {
+      "positionMm": [
+        140,
+        190
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "BOARD_X",
+      "kind": "overall",
+      "view": "top",
+      "valueMm": 12,
+      "positionMm": [
+        280,
+        110
+      ],
+      "axis": "horizontal",
+      "target": {
+        "kind": "line",
+        "startMm": [
+          157.5,
+          52.15,
+          4
+        ],
+        "endMm": [
+          169.5,
+          52.15,
+          4
+        ]
+      }
+    },
+    {
+      "id": "BOARD_Z",
+      "kind": "overall",
+      "view": "top",
+      "valueMm": 8,
+      "positionMm": [
+        325,
+        140
+      ],
+      "axis": "vertical",
+      "target": {
+        "kind": "line",
+        "startMm": [
+          169.5,
+          52.15,
+          -4
+        ],
+        "endMm": [
+          169.5,
+          52.15,
+          4
+        ]
+      }
+    },
+    {
+      "id": "HOLES",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 1.55,
+      "positionMm": [
+        315,
+        165
+      ],
+      "prefix": "2X ",
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          159.2,
+          52.15,
+          2.5
+        ],
+        "radiusMm": 0.775
+      }
+    },
+    {
+      "id": "PITCH_Z",
+      "kind": "linear",
+      "view": "top",
+      "valueMm": 5,
+      "positionMm": [
+        310,
+        140
+      ],
+      "axis": "vertical",
+      "targets": [
+        {
+          "kind": "circle",
+          "centerMm": [
+            159.2,
+            52.15,
+            -2.5
+          ],
+          "radiusMm": 0.775
+        },
+        {
+          "kind": "circle",
+          "centerMm": [
+            159.2,
+            52.15,
+            2.5
+          ],
+          "radiusMm": 0.775
+        }
+      ]
+    },
+    {
+      "id": "HOLE_X",
+      "kind": "linear",
+      "view": "top",
+      "valueMm": 1.7,
+      "positionMm": [
+        255,
+        175
+      ],
+      "axis": "horizontal",
+      "targets": [
+        {
+          "kind": "line",
+          "startMm": [
+            157.5,
+            52.15,
+            -4
+          ],
+          "endMm": [
+            157.5,
+            52.15,
+            4
+          ]
+        },
+        {
+          "kind": "circle",
+          "centerMm": [
+            159.2,
+            52.15,
+            2.5
+          ],
+          "radiusMm": 0.775
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "V4 试制设计审查图；工程复核后定稿。",
+    "板厚 0.80 mm。两孔中心局部坐标 X=159.20，Z=±2.50 mm。",
+    "芯片感应中心 X=165.00，Z=0；PCB 左边 X=157.50，故感应中心距左边 7.50 mm。",
+    "用于板框和机械对位；焊盘、走线和铜皮由实际 PCB 工程完成。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

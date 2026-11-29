@@ -1,0 +1,1736 @@
+{
+  "nominal_geometry_pass": true,
+  "interference_volume_threshold_mm3": 1e-05,
+  "station_readback": [
+    {
+      "station": "ID140",
+      "nominal_pipe_id_mm": 140,
+      "native_components_robot": 77,
+      "native_component_count_with_pipe": 78,
+      "arm_center_distances_mm": [
+        165.0,
+        165.0
+      ],
+      "installed_angle_deg": 124.22906905120631,
+      "gear_centers_mm": [
+        45.00000000000001,
+        45.00000000000001
+      ],
+      "native_interferences_above_threshold": [],
+      "native_interferences_raw": [],
+      "mass_estimate_kg": 1.715867779435088,
+      "effective_weight_factor_estimate": 0.7712699390979774,
+      "estimated_cg_mm": [
+        7.859684760596282,
+        0.10180058816134056,
+        -4.062893884556105
+      ],
+      "x_bounds_mm": [
+        -230.52336908894347,
+        252.67200360189645
+      ],
+      "bom": [
+        {
+          "instance": "Gear45_Motor_D6D_Centered-1",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.030399225154196203
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-1",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "V3_Rear_Drive_Rail_WireRelief-1",
+          "file": "V3_Rear_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.07589077014277698
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-1",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "V3_Rear_Opposite_Rail_WireRelief-1",
+          "file": "V3_Rear_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.058010422834543156
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-1",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-1",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.02877103601326396
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-1",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-2",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-1",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.0837112237532864
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-1",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "V3_PowerBay_Routed-1",
+          "file": "V3_PowerBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.037078244533036514
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-1",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-2",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-4",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-3",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-1",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "V3_Motor_Lead-1",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-2",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-4",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-1",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-1",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "V3_BayCover_Drilled-1",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-1",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-3",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-5",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-6",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-2",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "Buck24to12_65x42x17-1",
+          "file": "Buck24to12_65x42x17.SLDPRT",
+          "allocated_mass_kg": 0.07
+        },
+        {
+          "instance": "FuseTerminal_24x16x12-1",
+          "file": "FuseTerminal_24x16x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "V3_Tether_D7-1",
+          "file": "V3_Tether_D7.SLDPRT",
+          "allocated_mass_kg": 0.0017595117974960352
+        },
+        {
+          "instance": "V3_Strainsleeve-1",
+          "file": "V3_Strainsleeve.SLDPRT",
+          "allocated_mass_kg": 0.0023006913444628433
+        },
+        {
+          "instance": "V3_Front_Drive_Rail_WireRelief-1",
+          "file": "V3_Front_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.0769510788335407
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-2",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "Gear45_Motor_D6D_Centered-2",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.030399225154196203
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-4",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "V3_Front_Opposite_Rail_WireRelief-1",
+          "file": "V3_Front_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.05907162932495418
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-2",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.02877103601326396
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-3",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-2",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-2",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.0837112237532864
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-6",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "V3_BayCover_Drilled-2",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-8",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "V3_ControlBay_Routed-1",
+          "file": "V3_ControlBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.03920346253303651
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-2",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-2",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-2",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "V3_Motor_Lead-2",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-5",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-2",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-7",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "STM32F411_53x22x10-1",
+          "file": "STM32F411_53x22x10.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "RS485_25x18x9-1",
+          "file": "RS485_25x18x9.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-7",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-8",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-9",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-12",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-10",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "MC33926_50x30x12-1",
+          "file": "MC33926_50x30x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-11",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-3",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-4",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "V3_CameraShell-1",
+          "file": "V3_CameraShell.SLDPRT",
+          "allocated_mass_kg": 0.02243894251930477
+        },
+        {
+          "instance": "V3_CameraBezel-1",
+          "file": "V3_CameraBezel.SLDPRT",
+          "allocated_mass_kg": 0.003782805788152753
+        },
+        {
+          "instance": "V3_SignalLoopClear_ID140-1",
+          "file": "V3_SignalLoopClear_ID140.SLDPRT",
+          "allocated_mass_kg": 0.00044628175770920704
+        },
+        {
+          "instance": "V3_PowerLoopClear_ID140-1",
+          "file": "V3_PowerLoopClear_ID140.SLDPRT",
+          "allocated_mass_kg": 0.0004462637043265114
+        },
+        {
+          "instance": "CameraLensEnvelope_D18_L7-1",
+          "file": "CameraLensEnvelope_D18_L7.SLDPRT",
+          "allocated_mass_kg": 0.045
+        },
+        {
+          "instance": "CenterAxle_V3_D8_L104-1",
+          "file": "CenterAxle_V3_D8_L104.SLDPRT",
+          "allocated_mass_kg": 0.041036739878251315
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-5",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-2",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893536
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-1",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893536
+        },
+        {
+          "instance": "SpringSeated_ID140_L-1",
+          "file": "SpringSeated_ID140_L.SLDPRT",
+          "allocated_mass_kg": 0.0352566435700901
+        },
+        {
+          "instance": "V3_PassiveHub_BearingSeats_D24D-1",
+          "file": "V3_PassiveHub_BearingSeats_D24D.SLDPRT",
+          "allocated_mass_kg": 0.022219089307981717
+        },
+        {
+          "instance": "V3_PassiveWheel_D60_W28_D24D-1",
+          "file": "V3_PassiveWheel_D60_W28_D24D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-6",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "SpringSeated_ID140_R-1",
+          "file": "SpringSeated_ID140_R.SLDPRT",
+          "allocated_mass_kg": 0.03525500072934824
+        }
+      ]
+    },
+    {
+      "station": "ID150",
+      "nominal_pipe_id_mm": 150,
+      "native_components_robot": 77,
+      "native_component_count_with_pipe": 78,
+      "arm_center_distances_mm": [
+        164.99999999999997,
+        164.99999999999997
+      ],
+      "installed_angle_deg": 116.05992170450224,
+      "gear_centers_mm": [
+        45.00000000000001,
+        45.00000000000001
+      ],
+      "native_interferences_above_threshold": [],
+      "native_interferences_raw": [],
+      "mass_estimate_kg": 1.715904976815294,
+      "effective_weight_factor_estimate": 0.77985867480306,
+      "estimated_cg_mm": [
+        7.736756008208664,
+        0.10178507526313493,
+        -6.869784527958512
+      ],
+      "x_bounds_mm": [
+        -226.2456144969393,
+        247.66436796244977
+      ],
+      "bom": [
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-2",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-1",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "V3_PowerBay_Routed-1",
+          "file": "V3_PowerBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.03707824453303646
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-1",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-1",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-1",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.08371122375328634
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-1",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.02877103601326396
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-1",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "Gear45_Motor_D6D_Centered-1",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.0303992251541962
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-1",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-2",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-1",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "V3_BayCover_Drilled-1",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-6",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-2",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238503
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-1",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-4",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "V3_Motor_Lead-1",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-3",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-4",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-3",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-1",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-2",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-5",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-1",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238503
+        },
+        {
+          "instance": "V3_Front_Drive_Rail_WireRelief-1",
+          "file": "V3_Front_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.07695107883354071
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-2",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.02877103601326396
+        },
+        {
+          "instance": "Buck24to12_65x42x17-1",
+          "file": "Buck24to12_65x42x17.SLDPRT",
+          "allocated_mass_kg": 0.07
+        },
+        {
+          "instance": "FuseTerminal_24x16x12-1",
+          "file": "FuseTerminal_24x16x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "Gear45_Motor_D6D_Centered-2",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.0303992251541962
+        },
+        {
+          "instance": "V3_Front_Opposite_Rail_WireRelief-1",
+          "file": "V3_Front_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.05907162932495419
+        },
+        {
+          "instance": "V3_Strainsleeve-1",
+          "file": "V3_Strainsleeve.SLDPRT",
+          "allocated_mass_kg": 0.0023006913444628433
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-2",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-2",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-2",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "V3_Tether_D7-1",
+          "file": "V3_Tether_D7.SLDPRT",
+          "allocated_mass_kg": 0.0017595117974960352
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-2",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-2",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.08371122375328634
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-4",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-3",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-2",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-2",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "V3_ControlBay_Routed-1",
+          "file": "V3_ControlBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.03920346253303648
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-6",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-5",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "V3_BayCover_Drilled-2",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-7",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "V3_Motor_Lead-2",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-8",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-7",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "MC33926_50x30x12-1",
+          "file": "MC33926_50x30x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-10",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-12",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "CameraLensEnvelope_D18_L7-1",
+          "file": "CameraLensEnvelope_D18_L7.SLDPRT",
+          "allocated_mass_kg": 0.045
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-9",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-4",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238503
+        },
+        {
+          "instance": "V3_CameraShell-1",
+          "file": "V3_CameraShell.SLDPRT",
+          "allocated_mass_kg": 0.022438942519304766
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-8",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-11",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-3",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238503
+        },
+        {
+          "instance": "STM32F411_53x22x10-1",
+          "file": "STM32F411_53x22x10.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "RS485_25x18x9-1",
+          "file": "RS485_25x18x9.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "V3_CameraBezel-1",
+          "file": "V3_CameraBezel.SLDPRT",
+          "allocated_mass_kg": 0.0037828057881527533
+        },
+        {
+          "instance": "CenterAxle_V3_D8_L104-1",
+          "file": "CenterAxle_V3_D8_L104.SLDPRT",
+          "allocated_mass_kg": 0.041036739878251315
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-5",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-1",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893536
+        },
+        {
+          "instance": "SpringSeated_ID150_L-1",
+          "file": "SpringSeated_ID150_L.SLDPRT",
+          "allocated_mass_kg": 0.035261394777021345
+        },
+        {
+          "instance": "V3_SignalLoopClear_ID150-1",
+          "file": "V3_SignalLoopClear_ID150.SLDPRT",
+          "allocated_mass_kg": 0.0004604994059005016
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-6",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "SpringSeated_ID150_R-1",
+          "file": "SpringSeated_ID150_R.SLDPRT",
+          "allocated_mass_kg": 0.03525899355285796
+        },
+        {
+          "instance": "V3_PowerLoopClear_ID150-1",
+          "file": "V3_PowerLoopClear_ID150.SLDPRT",
+          "allocated_mass_kg": 0.00046049940590049286
+        },
+        {
+          "instance": "V3_PassiveHub_BearingSeats_D24D-1",
+          "file": "V3_PassiveHub_BearingSeats_D24D.SLDPRT",
+          "allocated_mass_kg": 0.022219089307981717
+        },
+        {
+          "instance": "V3_PassiveWheel_D60_W28_D24D-1",
+          "file": "V3_PassiveWheel_D60_W28_D24D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-2",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893536
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-1",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "V3_Rear_Drive_Rail_WireRelief-1",
+          "file": "V3_Rear_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.07589077014277697
+        },
+        {
+          "instance": "V3_Rear_Opposite_Rail_WireRelief-1",
+          "file": "V3_Rear_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.05801042283454317
+        }
+      ]
+    },
+    {
+      "station": "ID160",
+      "nominal_pipe_id_mm": 160,
+      "native_components_robot": 77,
+      "native_component_count_with_pipe": 78,
+      "arm_center_distances_mm": [
+        165.0,
+        165.0
+      ],
+      "installed_angle_deg": 107.53026122370662,
+      "gear_centers_mm": [
+        45.00000000000001,
+        45.00000000000001
+      ],
+      "native_interferences_above_threshold": [],
+      "native_interferences_raw": [],
+      "mass_estimate_kg": 1.7159356332173932,
+      "effective_weight_factor_estimate": 0.7896901931385174,
+      "estimated_cg_mm": [
+        7.566515247357034,
+        0.10183549479309796,
+        -9.763737786841476
+      ],
+      "x_bounds_mm": [
+        -221.1305095327321,
+        241.52088330585474
+      ],
+      "bom": [
+        {
+          "instance": "V3_Rear_Drive_Rail_WireRelief-1",
+          "file": "V3_Rear_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.07589077014277697
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-1",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "V3_Rear_Opposite_Rail_WireRelief-1",
+          "file": "V3_Rear_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.05801042283454317
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-1",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-1",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.028771036013263963
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-1",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "V3_PowerBay_Routed-1",
+          "file": "V3_PowerBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.03707824453303646
+        },
+        {
+          "instance": "V3_Motor_Lead-1",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-2",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-4",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-1",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.08371122375328632
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-1",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-2",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-1",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "Gear45_Motor_D6D_Centered-1",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.03039922515419619
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-1",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-1",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "V3_BayCover_Drilled-1",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-1",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-3",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-1",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "FuseTerminal_24x16x12-1",
+          "file": "FuseTerminal_24x16x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "V3_Strainsleeve-1",
+          "file": "V3_Strainsleeve.SLDPRT",
+          "allocated_mass_kg": 0.0023006913444628433
+        },
+        {
+          "instance": "Buck24to12_65x42x17-1",
+          "file": "Buck24to12_65x42x17.SLDPRT",
+          "allocated_mass_kg": 0.07
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-2",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "V3_Tether_D7-1",
+          "file": "V3_Tether_D7.SLDPRT",
+          "allocated_mass_kg": 0.0017595117974960352
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-3",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-2",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-4",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-5",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-6",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-1",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-2",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "V3_Front_Opposite_Rail_WireRelief-1",
+          "file": "V3_Front_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.05907162932495418
+        },
+        {
+          "instance": "Gear45_Motor_D6D_Centered-2",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.03039922515419619
+        },
+        {
+          "instance": "V3_Front_Drive_Rail_WireRelief-1",
+          "file": "V3_Front_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.07695107883354073
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-2",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-4",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-2",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.08371122375328632
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-3",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-2",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.028771036013263963
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-2",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "V3_Motor_Lead-2",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-5",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-7",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-7",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-8",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-2",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-2",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "V3_ControlBay_Routed-1",
+          "file": "V3_ControlBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.03920346253303654
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-2",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "V3_BayCover_Drilled-2",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-6",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "RS485_25x18x9-1",
+          "file": "RS485_25x18x9.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-10",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-11",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-4",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-9",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "STM32F411_53x22x10-1",
+          "file": "STM32F411_53x22x10.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "V3_SignalLoopClear2_ID160-1",
+          "file": "V3_SignalLoopClear2_ID160.SLDPRT",
+          "allocated_mass_kg": 0.00047552289040080846
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-8",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-3",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-12",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "MC33926_50x30x12-1",
+          "file": "MC33926_50x30x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "V3_CameraShell-1",
+          "file": "V3_CameraShell.SLDPRT",
+          "allocated_mass_kg": 0.022438942519304755
+        },
+        {
+          "instance": "V3_CameraBezel-1",
+          "file": "V3_CameraBezel.SLDPRT",
+          "allocated_mass_kg": 0.0037828057881527533
+        },
+        {
+          "instance": "CameraLensEnvelope_D18_L7-1",
+          "file": "CameraLensEnvelope_D18_L7.SLDPRT",
+          "allocated_mass_kg": 0.045
+        },
+        {
+          "instance": "V3_PowerLoopClear2_ID160-1",
+          "file": "V3_PowerLoopClear2_ID160.SLDPRT",
+          "allocated_mass_kg": 0.0004755229466667036
+        },
+        {
+          "instance": "V3_PassiveWheel_D60_W28_D24D-1",
+          "file": "V3_PassiveWheel_D60_W28_D24D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-2",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893532
+        },
+        {
+          "instance": "CenterAxle_V3_D8_L104-1",
+          "file": "CenterAxle_V3_D8_L104.SLDPRT",
+          "allocated_mass_kg": 0.041036739878251315
+        },
+        {
+          "instance": "V3_PassiveHub_BearingSeats_D24D-1",
+          "file": "V3_PassiveHub_BearingSeats_D24D.SLDPRT",
+          "allocated_mass_kg": 0.022219089307981717
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-1",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893532
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-6",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-5",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317886
+        },
+        {
+          "instance": "SpringSeated_ID160_L-1",
+          "file": "SpringSeated_ID160_L.SLDPRT",
+          "allocated_mass_kg": 0.03526043112685017
+        },
+        {
+          "instance": "SpringSeated_ID160_R-1",
+          "file": "SpringSeated_ID160_R.SLDPRT",
+          "allocated_mass_kg": 0.035260566579861735
+        }
+      ]
+    },
+    {
+      "station": "Insertion",
+      "nominal_pipe_id_mm": 140,
+      "native_components_robot": 77,
+      "native_component_count_with_pipe": 78,
+      "arm_center_distances_mm": [
+        165.0,
+        165.0
+      ],
+      "installed_angle_deg": 130.00000000000003,
+      "gear_centers_mm": [
+        45.0,
+        45.0
+      ],
+      "native_interferences_above_threshold": [],
+      "native_interferences_raw": [],
+      "mass_estimate_kg": 1.7158633891693589,
+      "effective_weight_factor_estimate": 0.7655792691862631,
+      "estimated_cg_mm": [
+        7.922399374526576,
+        0.10176855422695008,
+        -2.0663524199902397
+      ],
+      "x_bounds_mm": [
+        -232.84050767227956,
+        255.43713108464055
+      ],
+      "bom": [
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-2",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "Gear45_Motor_D6D_Centered-1",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.030399225154196192
+        },
+        {
+          "instance": "V3_Rear_Opposite_Rail_WireRelief-1",
+          "file": "V3_Rear_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.05801042283454317
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-1",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-1",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-1",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.02877103601326396
+        },
+        {
+          "instance": "V3_Rear_Drive_Rail_WireRelief-1",
+          "file": "V3_Rear_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.07589077014277697
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-1",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-1",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.08371122375328632
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-1",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-2",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-1",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-3",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "V3_Motor_Lead-1",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-1",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-1",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "V3_PowerBay_Routed-1",
+          "file": "V3_PowerBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.03707824453303645
+        },
+        {
+          "instance": "V3_BayCover_Drilled-1",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-1",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-1",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-3",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-4",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-2",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "V3_Strainsleeve-1",
+          "file": "V3_Strainsleeve.SLDPRT",
+          "allocated_mass_kg": 0.0023006913444628433
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-2",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-6",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "FuseTerminal_24x16x12-1",
+          "file": "FuseTerminal_24x16x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "Buck24to12_65x42x17-1",
+          "file": "Buck24to12_65x42x17.SLDPRT",
+          "allocated_mass_kg": 0.07
+        },
+        {
+          "instance": "V3_Front_Drive_Rail_WireRelief-1",
+          "file": "V3_Front_Drive_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.07695107883354073
+        },
+        {
+          "instance": "V3_Front_Opposite_Rail_WireRelief-1",
+          "file": "V3_Front_Opposite_Rail_WireRelief.SLDPRT",
+          "allocated_mass_kg": 0.05907162932495418
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-4",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-1",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "V3_Tether_D7-1",
+          "file": "V3_Tether_D7.SLDPRT",
+          "allocated_mass_kg": 0.0017595117974960352
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-5",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "V3_DriveHub_D18D_D8D-2",
+          "file": "V3_DriveHub_D18D_D8D.SLDPRT",
+          "allocated_mass_kg": 0.01735603655829434
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-3",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "Motor_Output_D6_Flat-2",
+          "file": "Motor_Output_D6_Flat.SLDPRT",
+          "allocated_mass_kg": 0.0011578706676300323
+        },
+        {
+          "instance": "V3_DriveShaft_D8_Flat_L74-2",
+          "file": "V3_DriveShaft_D8_Flat_L74.SLDPRT",
+          "allocated_mass_kg": 0.02877103601326396
+        },
+        {
+          "instance": "V3_DrivenWheel_D60_W28_D18D-2",
+          "file": "V3_DrivenWheel_D60_W28_D18D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "Gear45_Motor_D6D_Centered-2",
+          "file": "Gear45_Motor_D6D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.030399225154196192
+        },
+        {
+          "instance": "Gear45_Wheel_D8D_Centered-2",
+          "file": "Gear45_Wheel_D8D_Centered.SLDPRT",
+          "allocated_mass_kg": 0.08371122375328632
+        },
+        {
+          "instance": "JGB37_Gearbox_Eccentric6p8-2",
+          "file": "JGB37_Gearbox_Eccentric6p8.SLDPRT",
+          "allocated_mass_kg": 0.07228268653625285
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-4",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "V3_ControlBay_Routed-1",
+          "file": "V3_ControlBay_Routed.SLDPRT",
+          "allocated_mass_kg": 0.03920346253303652
+        },
+        {
+          "instance": "EncoderEnvelope_D33p8_L13p8-2",
+          "file": "EncoderEnvelope_D33p8_L13p8.SLDPRT",
+          "allocated_mass_kg": 0.034209945700190786
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-8",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "MotorEnvelope_D32p7_L21p7-2",
+          "file": "MotorEnvelope_D32p7_L21p7.SLDPRT",
+          "allocated_mass_kg": 0.050349497095926336
+        },
+        {
+          "instance": "V3_Motor_Lead-2",
+          "file": "V3_Motor_Lead.SLDPRT",
+          "allocated_mass_kg": 0.000676406161219852
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-10",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-6",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-4",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "V3_BayCover_Drilled-2",
+          "file": "V3_BayCover_Drilled.SLDPRT",
+          "allocated_mass_kg": 0.016906697995314003
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-5",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Lid_M3_ScrewSimplified-7",
+          "file": "Lid_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0005967097103931302
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-7",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-8",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-9",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-11",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Motor_M3_ScrewSimplified-12",
+          "file": "Motor_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.00062490397293268
+        },
+        {
+          "instance": "Bay_M3_ScrewSimplified-3",
+          "file": "Bay_M3_ScrewSimplified.SLDPRT",
+          "allocated_mass_kg": 0.0008634176927238504
+        },
+        {
+          "instance": "RS485_25x18x9-1",
+          "file": "RS485_25x18x9.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "V3_CameraBezel-1",
+          "file": "V3_CameraBezel.SLDPRT",
+          "allocated_mass_kg": 0.0037828057881527525
+        },
+        {
+          "instance": "V3_SignalLoopClear_Insertion-1",
+          "file": "V3_SignalLoopClear_Insertion.SLDPRT",
+          "allocated_mass_kg": 0.00044550584883033535
+        },
+        {
+          "instance": "MC33926_50x30x12-1",
+          "file": "MC33926_50x30x12.SLDPRT",
+          "allocated_mass_kg": 0.022
+        },
+        {
+          "instance": "V3_PowerLoopClear_Insertion-1",
+          "file": "V3_PowerLoopClear_Insertion.SLDPRT",
+          "allocated_mass_kg": 0.00044550584883033746
+        },
+        {
+          "instance": "V3_PassiveHub_BearingSeats_D24D-1",
+          "file": "V3_PassiveHub_BearingSeats_D24D.SLDPRT",
+          "allocated_mass_kg": 0.022219089307981714
+        },
+        {
+          "instance": "STM32F411_53x22x10-1",
+          "file": "STM32F411_53x22x10.SLDPRT",
+          "allocated_mass_kg": 0.012
+        },
+        {
+          "instance": "V3_CameraShell-1",
+          "file": "V3_CameraShell.SLDPRT",
+          "allocated_mass_kg": 0.022438942519304755
+        },
+        {
+          "instance": "CameraLensEnvelope_D18_L7-1",
+          "file": "CameraLensEnvelope_D18_L7.SLDPRT",
+          "allocated_mass_kg": 0.045
+        },
+        {
+          "instance": "V3_PassiveWheel_D60_W28_D24D-1",
+          "file": "V3_PassiveWheel_D60_W28_D24D.SLDPRT",
+          "allocated_mass_kg": 0.075
+        },
+        {
+          "instance": "CenterAxle_V3_D8_L104-1",
+          "file": "CenterAxle_V3_D8_L104.SLDPRT",
+          "allocated_mass_kg": 0.041036739878251315
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-1",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893536
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-6",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "SpringSeated_Insertion_R-1",
+          "file": "SpringSeated_Insertion_R.SLDPRT",
+          "allocated_mass_kg": 0.035252726251859365
+        },
+        {
+          "instance": "Bearing619_8_Envelope_19x8x6-5",
+          "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+          "allocated_mass_kg": 0.010986699288317884
+        },
+        {
+          "instance": "V3_SpringGuide_OD21p8-2",
+          "file": "V3_SpringGuide_OD21p8.SLDPRT",
+          "allocated_mass_kg": 0.021716278852893536
+        },
+        {
+          "instance": "SpringSeated_Insertion_L-1",
+          "file": "SpringSeated_Insertion_L.SLDPRT",
+          "allocated_mass_kg": 0.035256061546225126
+        }
+      ]
+    }
+  ],
+  "gear_phase_sweep": {
+    "samples_one_tooth_pitch": 181,
+    "pitch_degrees": 8,
+    "max_profile_overlap_mm2": 0.0,
+    "nominal_geometric_pass": true,
+    "model": "CAD generator sampled involute coordinates, external conjugate rotation, rigid centers"
+  },
+  "simulation": {
+    "method": "Corrected contact-normal force model with 15 m of sliding tether; ideal speed controller",
+    "corner_count": 256,
+    "trips_completed": 256,
+    "minimum_safety": 1.211136096232042,
+    "worst_case": {
+      "pipe_mm": 140,
+      "mass_kg": 1.8,
+      "k_factor": 1.05,
+      "preload_deg": 22.0,
+      "effective_weight_factor": 1.2,
+      "eta": 0.85,
+      "rated_torque_factor": 0.8,
+      "equivalent_rotating_mass_kg": 2,
+      "safety": 1.211136096232042,
+      "capacity_N": 13.337044,
+      "demand_N": 11.012010988271916,
+      "margin_N": 2.3250330117280846,
+      "rolling_N": 4.200260988271916,
+      "cable_drag_N": 6.62175,
+      "center_normal_N": 96.1775247067979,
+      "drive_normal_N": 113.8355247067979,
+      "total_contact_normal_N": 210.0130494135958,
+      "friction_limit_N": 16.625328706019683,
+      "motor_limit_N": 13.337044,
+      "torque_each_Nm": 0.19432960567538676,
+      "spring_torque_each_Nm": 3.3778914950828653
+    },
+    "worst_case_journey": {
+      "reached_10m": true,
+      "time_s": 69.66999999999874,
+      "end_distance_m": 10.001492223303588,
+      "peak_speed_m_s": 0.15,
+      "peak_torque_each_Nm": 0.18921605802833039,
+      "rms_torque_each_Nm": 0.15373582061249386
+    },
+    "cad_estimate_case": {
+      "safety": 1.2802464985060165,
+      "capacity_N": 13.337044,
+      "demand_N": 10.417559443094484,
+      "margin_N": 2.919484556905516,
+      "rolling_N": 3.6100141942537194,
+      "cable_drag_N": 6.62175,
+      "center_normal_N": 81.83384094506397,
+      "drive_normal_N": 98.66686876762199,
+      "total_contact_normal_N": 180.50070971268596,
+      "friction_limit_N": 14.350030315143298,
+      "motor_limit_N": 13.337044,
+      "torque_each_Nm": 0.18383928428990265,
+      "spring_torque_each_Nm": 2.993318277499049
+    },
+    "verified_arm_mm": 165,
+    "verified_gear_center_mm": 45,
+    "drive_ratio": 1,
+    "empirical_limits_pending": [
+      "15 m drag <=6.62 N",
+      "wheel rolling coefficient <=0.02",
+      "assembled mass <=1.8 kg",
+      "spring strength/curve",
+      "motor low-speed thermal and control test"
+    ]
+  },
+  "original_baseline_hashes_unchanged": true
+}

@@ -1,0 +1,22 @@
+{
+  "M1_IN1": "PA10",
+  "M1_IN2": "PB4",
+  "M2_IN1": "PB5",
+  "M2_IN2": "PB10",
+  "MOTOR_EN": "PB8",
+  "M1_NSF": "PA15",
+  "M2_NSF": "PB3",
+  "RS485_RSE": "PB9",
+  "JOINT_CS": "PB12",
+  "JOINT_SCK": "PB13",
+  "JOINT_MISO": "PB14",
+  "JOINT_MOSI": "PB15",
+  "PWM_M1": "PA8",
+  "PWM_M2": "PA9",
+  "ENC1_A": "PA0",
+  "ENC1_B": "PA1",
+  "ENC2_A": "PB6",
+  "ENC2_B": "PB7",
+  "FB1": "PA4",
+  "FB2": "PA5"
+}

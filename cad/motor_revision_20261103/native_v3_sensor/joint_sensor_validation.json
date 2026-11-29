@@ -1,0 +1,60 @@
+{
+  "sensor": "AS5048A-HTSP",
+  "supply_V": 3.3,
+  "interface": "SPI2",
+  "cad_results": [
+    {
+      "station": "ID140",
+      "v_angle_deg": 124.22906905120631,
+      "nominal_air_gap_mm": 1.000000000000002,
+      "chip_clearance_envelope_air_gap_mm": 0.800000000000002,
+      "radial_axis_offset_mm": 2.842170943040401e-14,
+      "sensor_part_pipe_clearance_lower_bound_mm": 1.0098922682206393,
+      "raw_solidworks_interferences": 0,
+      "instances_with_test_pipe": 88
+    },
+    {
+      "station": "ID150",
+      "v_angle_deg": 116.05992170450224,
+      "nominal_air_gap_mm": 1.000000000000002,
+      "chip_clearance_envelope_air_gap_mm": 0.800000000000002,
+      "radial_axis_offset_mm": 5.684341886080802e-14,
+      "sensor_part_pipe_clearance_lower_bound_mm": 2.544734334795095,
+      "raw_solidworks_interferences": 0,
+      "instances_with_test_pipe": 88
+    },
+    {
+      "station": "ID160",
+      "v_angle_deg": 107.53026122370662,
+      "nominal_air_gap_mm": 1.000000000000002,
+      "chip_clearance_envelope_air_gap_mm": 0.800000000000002,
+      "radial_axis_offset_mm": 0.0,
+      "sensor_part_pipe_clearance_lower_bound_mm": 3.9045131640423847,
+      "raw_solidworks_interferences": 0,
+      "instances_with_test_pipe": 88
+    },
+    {
+      "station": "Insertion",
+      "v_angle_deg": 130.00000000000003,
+      "nominal_air_gap_mm": 1.000000000000002,
+      "chip_clearance_envelope_air_gap_mm": 0.800000000000002,
+      "radial_axis_offset_mm": 0.0,
+      "sensor_part_pipe_clearance_lower_bound_mm": 3.4019628050181296,
+      "raw_solidworks_interferences": 0,
+      "instances_with_test_pipe": 88
+    }
+  ],
+  "sweep": {
+    "samples": 227,
+    "minimum_pipe_clearance_lower_bound_mm": 1.0098922682206535,
+    "limiting_v_angle_deg": 124.22906905120628,
+    "limiting_part": "JointSensor_CustomPCB_12x8x0p8.SLDPRT",
+    "scope": "Rigid added parts' native bounding boxes against circular pipe only"
+  },
+  "mass_budget": {
+    "added_g": 2.1831115459417636,
+    "unloaded_axle_overhang_removed_g": 2.2688582144225444,
+    "net_change_g": -0.08574666848078083
+  },
+  "status": "mechanical_model_validated_electronics_and_hardware_tests_pending"
+}

@@ -1,0 +1,15 @@
+{
+  "revision": "V5 print/metal prototype",
+  "date": "2026-11-29",
+  "spring_loaded_release": false,
+  "printer": "not_selected",
+  "metal_load_path": "four reinforced V5 metal arms and metal shafts/stops; material and physical qualification pending",
+  "phases": {
+    "P1_interfaces": "design_targets_recorded_physical_confirmation_pending",
+    "P2_print_parts": "four fixed poses zero interference; 83 native mates and 81 rigid sweep samples passed; material and actual interfaces pending",
+    "P3_adjustable_lock": "five standalone and five installed travel positions zero interference; actual retainers and loaded release qualification pending",
+    "P4_mesh_and_print_instructions": "five STL and five geometry 3MF verified; instructions and three review drawings written; printer process and slicing pending",
+    "P5_control_firmware": "Debug and Release ARM builds, strict C regression, Python protocol tests and source checks passed; actual board tests and calibration pending",
+    "P6_physical_tests": "hardware_required"
+  }
+}

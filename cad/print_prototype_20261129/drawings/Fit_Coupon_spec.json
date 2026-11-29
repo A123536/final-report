@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Fit_Coupon_8mm_19mm.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    124,
+    50,
+    6
+  ],
+  "scale": "1:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        280,
+        200
+      ]
+    },
+    "top": {
+      "positionMm": [
+        280,
+        130
+      ]
+    },
+    "right": {
+      "positionMm": [
+        140,
+        200
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "COUPON_X",
+      "kind": "overall",
+      "view": "front",
+      "valueMm": 124,
+      "positionMm": [
+        280,
+        238
+      ],
+      "axis": "horizontal",
+      "target": {
+        "kind": "line",
+        "startMm": [
+          -62,
+          -25,
+          6
+        ],
+        "endMm": [
+          62,
+          -25,
+          6
+        ]
+      }
+    },
+    {
+      "id": "COUPON_Y",
+      "kind": "overall",
+      "view": "front",
+      "valueMm": 50,
+      "positionMm": [
+        355,
+        200
+      ],
+      "axis": "vertical",
+      "target": {
+        "kind": "line",
+        "startMm": [
+          62,
+          -25,
+          6
+        ],
+        "endMm": [
+          62,
+          25,
+          6
+        ]
+      }
+    },
+    {
+      "id": "SMALLEST_HOLE",
+      "kind": "diameter",
+      "view": "front",
+      "valueMm": 8,
+      "positionMm": [
+        210,
+        205
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          -44,
+          -13,
+          6
+        ],
+        "radiusMm": 4
+      }
+    }
+  ],
+  "notes": [
+    "V5 试制审查图；制造定稿和实物验收待完成。",
+    "厚 6。孔表坐标以试片中心 X=0、Y=0 为准，所有孔贯穿。",
+    "两排孔 X=-44、-22、0、22、44；小孔排 Y=-13，大孔排 Y=11。",
+    "小孔按 X 增大依次 8.0、8.1、8.2、8.3、8.4；大孔依次 19.0、19.1、19.2、19.3、19.4。",
+    "用于实际打印机/材料/方向的配合试验；不直接指定金属轴承座加工公差。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

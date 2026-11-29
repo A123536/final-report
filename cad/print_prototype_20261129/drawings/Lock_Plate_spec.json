@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Lock_Strut_Plate_Metal.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    100.504622962932,
+    14.3,
+    28
+  ],
+  "scale": "1:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        280,
+        200
+      ]
+    },
+    "top": {
+      "positionMm": [
+        280,
+        130
+      ]
+    },
+    "right": {
+      "positionMm": [
+        140,
+        200
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "END_OD",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 28,
+      "positionMm": [
+        220,
+        150
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          -56.8,
+          0
+        ],
+        "radiusMm": 14
+      }
+    },
+    {
+      "id": "LEFT_HOLE",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 10.2,
+      "positionMm": [
+        220,
+        112
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          -56.8,
+          0
+        ],
+        "radiusMm": 5.1
+      }
+    },
+    {
+      "id": "PIN_SPAN",
+      "kind": "linear",
+      "view": "top",
+      "valueMm": 72.504622962932,
+      "positionMm": [
+        280,
+        98
+      ],
+      "axis": "horizontal",
+      "targets": [
+        {
+          "kind": "circle",
+          "centerMm": [
+            0,
+            -56.8,
+            0
+          ],
+          "radiusMm": 14
+        },
+        {
+          "kind": "circle",
+          "centerMm": [
+            72.504622962932,
+            -56.8,
+            0
+          ],
+          "radiusMm": 14
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "V5 试制审查图；制造定稿和实物验收待完成。",
+    "主板厚 6，中央带宽 10；两端眼外径 28。材料及公差待工程和供应商复核。",
+    "右闭口槽宽 10.2，端圆心 X=64、72.5046，Z=0；左孔圆心 X=0、Z=0。",
+    "主板 Y=-56.8..-50.8；调节座 X=52..56，Y=-65.1..-56.4，Z=±4。",
+    "调节孔 M4×0.7 贯穿，底孔 3.3；轴线沿 X，Y=-60.8、Z=0。",
+    "7075-T6 供货路线，屈服采购目标≥400 MPa；需材料证书及螺纹承载复核。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

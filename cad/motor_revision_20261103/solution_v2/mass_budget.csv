@@ -1,0 +1,9 @@
+﻿item,quantity,total_kg,source
+motors,2,0.316,user confirmed158g each
+Al707549T pinion envelopes,2,0.07925225101376265,specified material and envelope volume
+steel40T gear envelopes,2,0.14673593886754524,specified material and envelope volume
+"four Al rails, before integral mounting tabs",4,0.1584576,131x7x16 nominal solids
+three8mm steel shafts,3,0.09943517739730126,74+74+104mm
+two torsion spring wires,2,0.08369128432498975,computed coils plus80mm total leg wire each
+three Al6061 hubs OD18 ID8 L32,3,0.052929553027680834,specified solid annulus; no lightening pockets
+"remaining wheels,hubs,bearings,enclosures,electronics,mounts,wiring",0,0.8634981953687203,"remaining maximum budget, NOT measured mass"

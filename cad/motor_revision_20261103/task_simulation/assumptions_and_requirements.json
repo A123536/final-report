@@ -1,0 +1,87 @@
+{
+  "source_refs": [
+    "design/basic_mechanical_scheme.md",
+    "simulation/v_pipe_robot_sim.py",
+    "cad/motor_revision_20261103/audit/motor_input.json",
+    "cad/motor_revision_20261103/arm_study/README.md"
+  ],
+  "assumptions": {
+    "dry_horizontal_pipe_only": true,
+    "pipe_mu_range": [
+      0.15,
+      0.5
+    ],
+    "motor_torque_is_reference_not_measured": true,
+    "wheel_width_mm_is_placeholder": 28,
+    "recommended_body_clearance_mm": 2,
+    "recommended_insertion_clearance_mm": 3,
+    "recommended_safety_factor_1p5_is_additional_reserve_not_user_standard": true
+  },
+  "acceptance": [
+    {
+      "item": "140-160mm straight horizontal pipe geometry",
+      "status": "conditional_pass",
+      "evidence": "201 pipe sizes, wheels retain contact in ideal kinematics"
+    },
+    {
+      "item": "135deg insertion of modeled subset into ID140",
+      "status": "conditional_pass",
+      "evidence": "min radial clearance 6.8570mm"
+    },
+    {
+      "item": "motor-wheel separation",
+      "status": "conditional_pass",
+      "evidence": "3.3mm best eccentric direction; actual tolerances and mount angle still need CAD"
+    },
+    {
+      "item": "original proposed axial interfaces",
+      "status": "fail",
+      "evidence": "gear/hub/bearing overlap and incomplete D-flat engagement"
+    },
+    {
+      "item": "refined axial interfaces",
+      "status": "conditional_pass",
+      "evidence": "gear plane22, hubL32, gear-side bearing29.5; retention hardware not designed"
+    },
+    {
+      "item": "0.15m/s and 10m pulling under old motor assumptions",
+      "status": "conditional_pass",
+      "evidence": "worst tested corner SF 1.1247"
+    },
+    {
+      "item": "recommended 1.5 traction factor, not original hard requirement",
+      "status": "fail",
+      "evidence": "separate engineering reserve criterion"
+    },
+    {
+      "item": "10m travel if additional external5m cable is dragged",
+      "status": "fail",
+      "evidence": "conservative case SF 0.7982"
+    },
+    {
+      "item": "robot mass <=1.8kg",
+      "status": "unverified",
+      "evidence": "nominal envelope estimate near limit; no verified mass BOM"
+    },
+    {
+      "item": "no additional idler/belt",
+      "status": "conceptually_preserved",
+      "evidence": "existing parts resized/repositioned; mount fasteners and supports remain to be designed"
+    },
+    {
+      "item": "full native CAD interference and assembly paths",
+      "status": "not_verified",
+      "evidence": "only named primitive envelopes checked; source remains unchanged"
+    },
+    {
+      "item": "manufacturing strength, springs and thermal/control",
+      "status": "not_verified",
+      "evidence": "no materials/actual motor curve/spring fatigue/temperature test"
+    },
+    {
+      "item": "gravity moments after motor/camera relocation",
+      "status": "not_verified",
+      "evidence": "old statics retained; additional effective-weight sensitivity can lose margin"
+    }
+  ]
+}

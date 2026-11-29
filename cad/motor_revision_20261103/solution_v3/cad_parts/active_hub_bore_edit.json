@@ -1,0 +1,38 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v3\\cad_parts\\WheelHub_V3_D18_L32_BORE_PENDING.SLDPRT",
+  "output": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v3\\cad_parts\\ActiveWheelHub_V3_OD18_ID8_L32.SLDPRT",
+  "sketch_before_save": {
+    "status": "pass",
+    "constrained_status": 3,
+    "dimension_count": 1,
+    "relation_count": 2,
+    "fix_count": 0,
+    "dimension_names": [
+      "D1@草图1"
+    ],
+    "errors": [],
+    "api_return": 0
+  },
+  "reopened_sketch_quality": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 1,
+        "relation_count": 2,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "V3_ActiveHub_ThroughBore_D8"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "scope": "active drive hubs only; central wheel bearing-seat variant still requires design"
+}

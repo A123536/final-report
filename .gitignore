@@ -10,6 +10,7 @@ venv/
 .pytest_cache/
 .mypy_cache/
 .coverage
+node_modules/
 
 # Local environment and editor state
 .env

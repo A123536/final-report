@@ -1,0 +1,529 @@
+{
+  "overall": "not_ready_for_complete_task_acceptance",
+  "candidate": {
+    "arm_mm": 165,
+    "wheel_mm": [
+      60,
+      28
+    ],
+    "gears": [
+      50,
+      40
+    ],
+    "module": 1,
+    "gear_face_mm": 7,
+    "opening_deg": 135
+  },
+  "scope": "quasi-static forces, finite-width primitive envelopes; not FEA, native CAD update or physical test",
+  "source_refs": [
+    "design/basic_mechanical_scheme.md",
+    "simulation/v_pipe_robot_sim.py",
+    "cad/motor_revision_20261103/audit/motor_input.json",
+    "cad/motor_revision_20261103/arm_study/README.md"
+  ],
+  "assumptions": {
+    "dry_horizontal_pipe_only": true,
+    "pipe_mu_range": [
+      0.15,
+      0.5
+    ],
+    "motor_torque_is_reference_not_measured": true,
+    "wheel_width_mm_is_placeholder": 28,
+    "recommended_body_clearance_mm": 2,
+    "recommended_insertion_clearance_mm": 3,
+    "recommended_safety_factor_1p5_is_additional_reserve_not_user_standard": true
+  },
+  "arm_comparison": [
+    {
+      "length_mm": 150,
+      "angle_range_deg": [
+        98.88568000593071,
+        118.07510414236292
+      ],
+      "wheelbase_range_mm": [
+        227.92730350543445,
+        257.25140288443873
+      ],
+      "wheel_only_insertion_envelope_135deg_mm": 120.69527950265062,
+      "steady_worst_safety_min": 1.3971980636668129,
+      "start_worst_safety_min": 1.3473550962129455,
+      "min_normal_N": 50.326304502674326,
+      "nominal_safety_min": 3.998634046890928
+    },
+    {
+      "length_mm": 160,
+      "angle_range_deg": [
+        104.88339114724096,
+        122.3257459348955
+      ],
+      "wheelbase_range_mm": [
+        253.67470446076888,
+        280.31818400883634
+      ],
+      "wheel_only_insertion_envelope_135deg_mm": 124.42087888381883,
+      "steady_worst_safety_min": 1.3485853103742753,
+      "start_worst_safety_min": 1.3004765307519053,
+      "min_normal_N": 47.96092459806733,
+      "nominal_safety_min": 3.998634046890928
+    },
+    {
+      "length_mm": 165,
+      "angle_range_deg": [
+        107.53026122370662,
+        124.22906905120628
+      ],
+      "wheelbase_range_mm": [
+        266.1782404391058,
+        291.681820287127
+      ],
+      "wheel_only_insertion_envelope_135deg_mm": 126.2859489489108,
+      "steady_worst_safety_min": 1.3259900831425586,
+      "start_worst_safety_min": 1.2786873547199504,
+      "min_normal_N": 46.861495069517375,
+      "nominal_safety_min": 3.998634046890928
+    },
+    {
+      "length_mm": 170,
+      "angle_range_deg": [
+        109.98110945064232,
+        126.00526486250277
+      ],
+      "wheelbase_range_mm": [
+        278.47954266563,
+        302.94930976322064
+      ],
+      "wheel_only_insertion_envelope_135deg_mm": 128.15244450303015,
+      "steady_worst_safety_min": 1.3044287645336345,
+      "start_worst_safety_min": 1.257895204155009,
+      "min_normal_N": 45.81237305317178,
+      "nominal_safety_min": 3.998634046890928
+    }
+  ],
+  "interfaces": {
+    "as_proposed": {
+      "gear_interval_mm": [
+        14.5,
+        21.5
+      ],
+      "hub_length_mm": 36,
+      "bearing_center_mm": 23,
+      "gear_hub_axial_gap_mm": -3.5,
+      "gear_bearing_axial_gap_mm": -2.0,
+      "flat_engagement_mm": 4.300000000000001,
+      "gear_face_width_mm": 7,
+      "full_flat_engagement": false,
+      "shaft_remaining_past_bearing_mm": 10.5,
+      "passed": false
+    },
+    "refined_same_part_count": {
+      "gear_interval_mm": [
+        18.5,
+        25.5
+      ],
+      "hub_length_mm": 32,
+      "bearing_center_mm": 29.5,
+      "gear_hub_axial_gap_mm": 2.5,
+      "gear_bearing_axial_gap_mm": 0.5,
+      "flat_engagement_mm": 7.0,
+      "gear_face_width_mm": 7,
+      "full_flat_engagement": true,
+      "shaft_remaining_past_bearing_mm": 4.0,
+      "passed": true
+    },
+    "center_shaft": "baseline D10 vs bearing ID8 incompatible; candidate must change center shaft to D8 and specify hub bores"
+  },
+  "motor": {
+    "target_speed_m_s": 0.15,
+    "target_motor_rpm": 38.197186342054884,
+    "required_torque_each_worst_start_Nm": 0.16695529411764704,
+    "torque_for_1p5_factor_Nm": 0.2504329411764705,
+    "estimated_current_each_A": 0.46921316297674354,
+    "reference_rated_torque_Nm": 0.2941995,
+    "reference_rated_current_A": 0.65,
+    "measurement_status": "not measured; torque/current/speed inputs are old design assumptions",
+    "thermal_and_control_status": "unknown: motor temperature, PWM ripple, encoder resolution and low-speed control unvalidated"
+  },
+  "mass": {
+    "assumptions": "steel gear annular envelopes rho7850; four solid aluminium 7x16 rails rho2700",
+    "gear_envelope_delta_kg": 0.17047263486082462,
+    "rail_delta_kg": 0.018144,
+    "combined_delta_kg": 0.1886166348608246,
+    "nominal_if_old_was_1p6kg": 1.7886166348608246,
+    "upper_if_old_was_1p8kg": 1.9886166348608245,
+    "old_mass_must_not_exceed_for_1p8kg_cap": 1.6113833651391756,
+    "saving_if_hubs_are_steel_kg": 0.0192359718179303,
+    "saving_if_hubs_are_aluminium_kg": 0.006616194128460104,
+    "saving_if_center_axle_is_steel_kg": 0.020419723929802933,
+    "partial_refined_nominal_mass_range_kg": [
+      1.7489609391130914,
+      1.7615807168025615
+    ],
+    "status": "conditional estimate; gear teeth, lightening pockets, mounts, cable changes and real BOM unverified"
+  },
+  "trajectories": {
+    "reference_motor_worst_tether": {
+      "reached_10m": true,
+      "time_s": 67.66999999999771,
+      "end_distance_m": 10.001476676419106,
+      "peak_speed_m_s": 0.15,
+      "peak_torque_each_Nm": 0.15112305000000392,
+      "rms_torque_each_Nm": 0.09747241689144436,
+      "peak_estimated_current_A": 0.43894242044939646,
+      "external_cable_contact_length_m": 0.0,
+      "time_step_s": 0.01,
+      "translational_work_energy_residual_J": -6.863507971601596e-18,
+      "assumptions": "ideal speed tracking; translation only, rotating inertia/control dynamics omitted"
+    },
+    "conservative_corner": {
+      "reached_10m": true,
+      "time_s": 67.66999999999771,
+      "end_distance_m": 10.001476676419106,
+      "peak_speed_m_s": 0.15,
+      "peak_torque_each_Nm": 0.1530879352941218,
+      "rms_torque_each_Nm": 0.09681770672999679,
+      "peak_estimated_current_A": 0.44269921805762247,
+      "external_cable_contact_length_m": 0.0,
+      "time_step_s": 0.01,
+      "translational_work_energy_residual_J": -2.822102022014515e-18,
+      "assumptions": "ideal speed tracking; translation only, rotating inertia/control dynamics omitted"
+    },
+    "external_5m_also_dragged": {
+      "reached_10m": false,
+      "time_s": 150.00000000000855,
+      "end_distance_m": 7.1135414872459855,
+      "peak_speed_m_s": 0.15,
+      "peak_torque_each_Nm": 0.1785052509809917,
+      "rms_torque_each_Nm": 0.16650397099571052,
+      "peak_estimated_current_A": 0.49129630973814653,
+      "external_cable_contact_length_m": 5,
+      "time_step_s": 0.01,
+      "translational_work_energy_residual_J": 1.2460757808250138e-07,
+      "assumptions": "ideal speed tracking; translation only, rotating inertia/control dynamics omitted"
+    }
+  },
+  "geometry_length_variants": [
+    {
+      "length_mm": 150,
+      "test_states": 3,
+      "flagged_pair_states": 6,
+      "pairs": "center_wheel / front_bay; center_wheel / rear_bay"
+    },
+    {
+      "length_mm": 160,
+      "test_states": 3,
+      "flagged_pair_states": 6,
+      "pairs": "center_wheel / front_bay; center_wheel / rear_bay"
+    },
+    {
+      "length_mm": 165,
+      "test_states": 3,
+      "flagged_pair_states": 0,
+      "pairs": ""
+    },
+    {
+      "length_mm": 170,
+      "test_states": 3,
+      "flagged_pair_states": 0,
+      "pairs": ""
+    }
+  ],
+  "cable_contact_sensitivity": {
+    "contacted_lengths_m": [
+      10,
+      15
+    ],
+    "at_15m_contacted": {
+      "safety": 0.7982305729958634,
+      "margin_N": -2.045481955528375,
+      "required_force_N": 10.13772,
+      "available_N": 8.092238044471625,
+      "required_mu": 0.1879156287349787
+    },
+    "interpretation": "15m total cable does not imply all 15m are sliding; this tests an additional5m outside the pipe also sliding"
+  },
+  "effective_weight_sensitivity": [
+    {
+      "effective_weight_factor": 0.4,
+      "steady_safety": 0.9815966917029781,
+      "restart_safety": 0.9529457775245771,
+      "interpretation": "sensitivity only; real component mass moments not supplied"
+    },
+    {
+      "effective_weight_factor": 0.5,
+      "steady_safety": 1.01109107372545,
+      "restart_safety": 0.9815792754230358,
+      "interpretation": "sensitivity only; real component mass moments not supplied"
+    },
+    {
+      "effective_weight_factor": 0.6,
+      "steady_safety": 1.0405854557479217,
+      "restart_safety": 1.0102127733214947,
+      "interpretation": "sensitivity only; real component mass moments not supplied"
+    },
+    {
+      "effective_weight_factor": 0.75,
+      "steady_safety": 1.0848270287816297,
+      "restart_safety": 1.053163020169183,
+      "interpretation": "sensitivity only; real component mass moments not supplied"
+    },
+    {
+      "effective_weight_factor": 1.0,
+      "steady_safety": 1.1585629838378095,
+      "restart_safety": 1.1247467649153302,
+      "interpretation": "sensitivity only; real component mass moments not supplied"
+    }
+  ],
+  "verification": {
+    "half_time_step_reached_10m": true,
+    "half_time_step_time_s": 67.66000000001095,
+    "work_energy_residual_J": -2.822102022014515e-18,
+    "native_kernel_pairs_matching_prediction": 7
+  },
+  "kernel_probe": {
+    "solidworks_revision": "34.0.0",
+    "scope": "temporary primitive/ring kernel bodies, not full native assembly or real teeth",
+    "native_documents_modified": false,
+    "results": [
+      {
+        "pair": "proposed_gear_vs_hub",
+        "kernel_error_code": 0,
+        "result_body_count": 1,
+        "intersection_mm3": 714.7123286916769,
+        "expected_overlap": true,
+        "matches_analytic_prediction": true
+      },
+      {
+        "pair": "proposed_gear_vs_bearing",
+        "kernel_error_code": 0,
+        "result_body_count": 1,
+        "intersection_mm3": 659.7344572538572,
+        "expected_overlap": true,
+        "matches_analytic_prediction": true
+      },
+      {
+        "pair": "refined_gear_vs_hub",
+        "kernel_error_code": 0,
+        "result_body_count": 0,
+        "intersection_mm3": 0,
+        "expected_overlap": false,
+        "matches_analytic_prediction": true
+      },
+      {
+        "pair": "refined_gear_vs_bearing",
+        "kernel_error_code": 0,
+        "result_body_count": 0,
+        "intersection_mm3": 0,
+        "expected_overlap": false,
+        "matches_analytic_prediction": true
+      },
+      {
+        "pair": "candidate_gearbox_vs_wheel",
+        "kernel_error_code": 0,
+        "result_body_count": 0,
+        "intersection_mm3": 0,
+        "expected_overlap": false,
+        "matches_analytic_prediction": true
+      },
+      {
+        "pair": "proposed_camera_vs_motor_gear",
+        "kernel_error_code": 0,
+        "result_body_count": 1,
+        "intersection_mm3": 8154.276207547924,
+        "expected_overlap": true,
+        "matches_analytic_prediction": true
+      },
+      {
+        "pair": "relocated_camera_vs_motor_gear",
+        "kernel_error_code": 0,
+        "result_body_count": 0,
+        "intersection_mm3": 0,
+        "expected_overlap": false,
+        "matches_analytic_prediction": true
+      }
+    ]
+  },
+  "refined_geometry_changes": {
+    "gear_plane_from_center_mm": 22,
+    "hub_length_mm": 32,
+    "gear_side_bearing_y_abs_mm": 29.5,
+    "center_axle_diameter_mm": 8,
+    "bay_outer_envelope_mm": [
+      90,
+      62,
+      30
+    ],
+    "camera_center_arm_coordinates_mm": [
+      -55,
+      55
+    ],
+    "camera_axes": "length aligned with arm; lens faces away from center joint"
+  },
+  "deterministic_corner_count": 128,
+  "worst_corner": {
+    "pipe_mm": 160,
+    "mass_kg": 1.4,
+    "mu": 0.15,
+    "k_factor": 0.9,
+    "free_deg": 5,
+    "eta": 0.85,
+    "rated_factor": 0.8,
+    "safety": 1.1247467649153302,
+    "margin_N": 0.8975180444716244,
+    "torque_each_Nm": 0.1587070588235294
+  },
+  "traction_requirements": {
+    "min_mu_for_motion": 0.13336335313779885,
+    "min_mu_for_1p5_factor": 0.20004502970669824,
+    "min_k_for_1p5_factor_at_mu_0p15": 0.041979712356231574
+  },
+  "monte_carlo": {
+    "samples": 200000,
+    "seed": 20261103,
+    "fraction_positive_margin": 1.0,
+    "fraction_safety_ge_1p2": 1.0,
+    "fraction_safety_ge_1p5": 0.99936,
+    "safety_percentiles": {
+      "0": 1.2832846110991,
+      "1": 1.745906396105064,
+      "5": 1.9925870490836826,
+      "50": 3.110953622723805,
+      "95": 4.899755213786041,
+      "100": 8.011491375710593
+    },
+    "interpretation": "sampled model coverage; not real-world success probability"
+  },
+  "spatial": {
+    "articulation_samples": 551,
+    "object_count": 25,
+    "min_nonwheel_pipe_gap_mm": [
+      "rear_wheel_gear",
+      5.187798181264199
+    ],
+    "insertion_min_radial_gap_mm": 6.8570255255446,
+    "pairs_below_2mm": [],
+    "original_camera_conflicts": [
+      {
+        "a": "front_wheel",
+        "b": "camera",
+        "gap_mm": -0.5584121172580581,
+        "planar_gap_mm": -0.5584121172580581,
+        "y_gap_mm": 0.0,
+        "screening_threshold_mm": 2.0
+      },
+      {
+        "a": "front_motor_gear",
+        "b": "camera",
+        "gap_mm": -36.49288066507966,
+        "planar_gap_mm": -36.49288066507966,
+        "y_gap_mm": 0.0,
+        "screening_threshold_mm": 2.0
+      },
+      {
+        "a": "front_gearbox",
+        "b": "camera",
+        "gap_mm": -34.23850876912495,
+        "planar_gap_mm": -34.23850876912495,
+        "y_gap_mm": 0.0,
+        "screening_threshold_mm": 2.0
+      },
+      {
+        "a": "front_motor",
+        "b": "camera",
+        "gap_mm": -32.08850876912495,
+        "planar_gap_mm": -32.08850876912495,
+        "y_gap_mm": 0.0,
+        "screening_threshold_mm": 2.0
+      },
+      {
+        "a": "front_boss",
+        "b": "camera",
+        "gap_mm": -16.46788066507966,
+        "planar_gap_mm": -16.46788066507966,
+        "y_gap_mm": 0.0,
+        "screening_threshold_mm": 2.0
+      },
+      {
+        "a": "front_shaft",
+        "b": "camera",
+        "gap_mm": -13.49288066507966,
+        "planar_gap_mm": -13.49288066507966,
+        "y_gap_mm": 0.0,
+        "screening_threshold_mm": 2.0
+      }
+    ],
+    "omitted": [
+      "true gear teeth",
+      "hollow enclosure details and PCB mounts",
+      "spring legs and stops",
+      "unrevised harness/tether route",
+      "hub bores, retention and fastener access"
+    ]
+  },
+  "acceptance": [
+    {
+      "item": "140-160mm straight horizontal pipe geometry",
+      "status": "conditional_pass",
+      "evidence": "201 pipe sizes, wheels retain contact in ideal kinematics"
+    },
+    {
+      "item": "135deg insertion of modeled subset into ID140",
+      "status": "conditional_pass",
+      "evidence": "min radial clearance 6.8570mm"
+    },
+    {
+      "item": "motor-wheel separation",
+      "status": "conditional_pass",
+      "evidence": "3.3mm best eccentric direction; actual tolerances and mount angle still need CAD"
+    },
+    {
+      "item": "original proposed axial interfaces",
+      "status": "fail",
+      "evidence": "gear/hub/bearing overlap and incomplete D-flat engagement"
+    },
+    {
+      "item": "refined axial interfaces",
+      "status": "conditional_pass",
+      "evidence": "gear plane22, hubL32, gear-side bearing29.5; retention hardware not designed"
+    },
+    {
+      "item": "0.15m/s and 10m pulling under old motor assumptions",
+      "status": "conditional_pass",
+      "evidence": "worst tested corner SF 1.1247"
+    },
+    {
+      "item": "recommended 1.5 traction factor, not original hard requirement",
+      "status": "fail",
+      "evidence": "separate engineering reserve criterion"
+    },
+    {
+      "item": "10m travel if additional external5m cable is dragged",
+      "status": "fail",
+      "evidence": "conservative case SF 0.7982"
+    },
+    {
+      "item": "robot mass <=1.8kg",
+      "status": "unverified",
+      "evidence": "nominal envelope estimate near limit; no verified mass BOM"
+    },
+    {
+      "item": "no additional idler/belt",
+      "status": "conceptually_preserved",
+      "evidence": "existing parts resized/repositioned; mount fasteners and supports remain to be designed"
+    },
+    {
+      "item": "full native CAD interference and assembly paths",
+      "status": "not_verified",
+      "evidence": "only named primitive envelopes checked; source remains unchanged"
+    },
+    {
+      "item": "manufacturing strength, springs and thermal/control",
+      "status": "not_verified",
+      "evidence": "no materials/actual motor curve/spring fatigue/temperature test"
+    },
+    {
+      "item": "gravity moments after motor/camera relocation",
+      "status": "not_verified",
+      "evidence": "old statics retained; additional effective-weight sensitivity can lose margin"
+    }
+  ]
+}

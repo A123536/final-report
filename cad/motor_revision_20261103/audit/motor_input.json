@@ -1,0 +1,44 @@
+{
+  "units": "mm",
+  "source": "user product drawing, 2026-11-03",
+  "gearbox_length": 24.0,
+  "gearbox_length_confirmed_by_user": true,
+  "gearbox_diameter": 37.0,
+  "motor_diameter": 32.7,
+  "motor_length": 21.7,
+  "encoder_diameter": 33.8,
+  "encoder_length": 13.8,
+  "body_stack_length": 59.5,
+  "front_extension_from_flange": 21.2,
+  "shaft_diameter": 6.0,
+  "eccentricity": 6.8,
+  "boss_diameter": 11.95,
+  "boss_projection": 6.0,
+  "shaft_exposed_length_from_boss": 15.2,
+  "d_flat_length": 12.0,
+  "d_flat_thickness": 5.5,
+  "mounting_thread": "6x M3",
+  "mounting_pcd": 31.0,
+  "mounting_thread_depth": null,
+  "stock_bracket": {
+    "width": 40,
+    "height": 47,
+    "base_depth": 40,
+    "thickness": 1.5,
+    "pcd": 31,
+    "face_holes": 6,
+    "face_hole_diameter": 3.1,
+    "base_pattern": [
+      30,
+      24
+    ],
+    "base_hole_diameter": 3.4,
+    "center_slot_width": 13
+  },
+  "unknowns": [
+    "motor M3 permissible engagement/thread depth",
+    "purchased wheel width, tread profile and hub interface",
+    "stock bracket exact bend radius and central slot full length",
+    "manufacturing tolerances, material and loads for new support"
+  ]
+}

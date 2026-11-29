@@ -1,0 +1,202 @@
+[
+  {
+    "path": "cad/solidworks/model/00_发送老师前请阅读.txt",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "design/assembly_and_procurement.md",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "design/basic_mechanical_scheme.md",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/HARNESS_PART_MAPPING.txt",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/MODEL_VALIDATION.txt",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/SOLIDWORKS_ASSEMBLY_AUDIT.txt",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/V_Pipe_Robot_Concept_ID150_GA.SLDDRW",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/V_Pipe_Robot_Concept_ID150.SLDASM",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/BearingEnvelope_22x8x7.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/Buck24to12_65x42x17.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/CableTieBridge_10x76x5.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/CameraLensEnvelope_D18_L7.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/CenterAxle_D10_L92.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/CenterStopTab_12x9x18.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/DrivenWheel_D60_W28.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/EncoderEnvelope_D33p8_L13p8.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/EquipmentBay_92x64x30.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/ExternalTether_D7_L30.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/FuseTerminal_24x16x12.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/FutureCameraBay_50x48x32.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/Gear25T_m1_Envelope_D27_ID6_W7.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/Gear40T_m1_Envelope_D42_ID8_W7.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/GearboxEnvelope_D37_L24.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/InsertionLockPin_D4_L84.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/LinkRail_122x7x16.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/M12GlandEnvelope_D14_L15.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/M3Boss_D3p2_L21.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/M3CameraMount_D3p2_L7.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/MC33926_50x30x12.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/MotorEnvelope_D32p7_L21p7.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/OmniRoller_D6_L8.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/PassiveWheel_D60_W28.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/Pipe_ID150_OD154_L430.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/POWER_HARNESS_D4p4_L115p6_0.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/POWER_HARNESS_D4p4_L60p4_2.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/POWER_HARNESS_D4p4_L61p0_1.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/POWER_HARNESS_D4p4_L93p3_3.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/RS485_25x18x9.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/SIGNAL_HARNESS_D3p2_L114p4_0.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/SIGNAL_HARNESS_D3p2_L64p1_2.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/SIGNAL_HARNESS_D3p2_L64p4_1.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/SIGNAL_HARNESS_D3p2_L93p3_3.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/STM32F411_53x22x10.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/TorsionSpringEnvelope_OD38_ID12_W6p4.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/WheelHub_D18_L36.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/parts/WheelShaft_D8_L74.SLDPRT",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/V_Pipe_Robot_Concept_ID150.STEP",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/general_arrangement.png",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/overview_robot_only.png",
+    "matches_selected_baseline": true
+  },
+  {
+    "path": "cad/solidworks/model/overview_with_pipe.png",
+    "matches_selected_baseline": true
+  }
+]

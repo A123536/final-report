@@ -1,0 +1,5 @@
+﻿length_mm,test_states,flagged_pair_states,pairs
+150,3,6,center_wheel / front_bay; center_wheel / rear_bay
+160,3,6,center_wheel / front_bay; center_wheel / rear_bay
+165,3,0,
+170,3,0,

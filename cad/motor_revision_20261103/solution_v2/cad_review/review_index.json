@@ -1,0 +1,142 @@
+[
+  {
+    "file": "Bearing619_8_Envelope_19x8x6.SLDPRT",
+    "evaluation": {
+      "status": "warn",
+      "score": 90,
+      "issues": [
+        {
+          "code": "sketch_quality_review_required",
+          "severity": "warn",
+          "message": "建模草图的约束或驱动尺寸未通过回读。"
+        }
+      ],
+      "recommendations": [
+        "检查草图约束、Fix 与设计参数后重新验收。"
+      ],
+      "manual_review_required": true,
+      "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+    },
+    "report": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v2\\cad_review\\Bearing619_8_Envelope_19x8x6_review_report.json"
+  },
+  {
+    "file": "CenterAxle_V2_D8_L104.SLDPRT",
+    "evaluation": {
+      "status": "warn",
+      "score": 90,
+      "issues": [
+        {
+          "code": "sketch_quality_review_required",
+          "severity": "warn",
+          "message": "建模草图的约束或驱动尺寸未通过回读。"
+        }
+      ],
+      "recommendations": [
+        "检查草图约束、Fix 与设计参数后重新验收。"
+      ],
+      "manual_review_required": true,
+      "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+    },
+    "report": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v2\\cad_review\\CenterAxle_V2_D8_L104_review_report.json"
+  },
+  {
+    "file": "EquipmentBay_V2_90x62x30_SHELL_PENDING.SLDPRT",
+    "evaluation": {
+      "status": "warn",
+      "score": 90,
+      "issues": [
+        {
+          "code": "sketch_quality_review_required",
+          "severity": "warn",
+          "message": "建模草图的约束或驱动尺寸未通过回读。"
+        }
+      ],
+      "recommendations": [
+        "检查草图约束、Fix 与设计参数后重新验收。"
+      ],
+      "manual_review_required": true,
+      "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+    },
+    "report": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v2\\cad_review\\EquipmentBay_V2_90x62x30_SHELL_PENDING_review_report.json"
+  },
+  {
+    "file": "LinkRail_V2_131x7x16.SLDPRT",
+    "evaluation": {
+      "status": "warn",
+      "score": 90,
+      "issues": [
+        {
+          "code": "sketch_quality_review_required",
+          "severity": "warn",
+          "message": "建模草图的约束或驱动尺寸未通过回读。"
+        }
+      ],
+      "recommendations": [
+        "检查草图约束、Fix 与设计参数后重新验收。"
+      ],
+      "manual_review_required": true,
+      "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+    },
+    "report": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v2\\cad_review\\LinkRail_V2_131x7x16_review_report.json"
+  },
+  {
+    "file": "MotorGear49T_m1_Envelope_D51_ID6_W7.SLDPRT",
+    "evaluation": {
+      "status": "warn",
+      "score": 90,
+      "issues": [
+        {
+          "code": "sketch_quality_review_required",
+          "severity": "warn",
+          "message": "建模草图的约束或驱动尺寸未通过回读。"
+        }
+      ],
+      "recommendations": [
+        "检查草图约束、Fix 与设计参数后重新验收。"
+      ],
+      "manual_review_required": true,
+      "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+    },
+    "report": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v2\\cad_review\\MotorGear49T_m1_Envelope_D51_ID6_W7_review_report.json"
+  },
+  {
+    "file": "TorsionSpring_V2_FREE_Envelope_OD32_ID26_W25p198_LEGS_PENDING.SLDPRT",
+    "evaluation": {
+      "status": "warn",
+      "score": 90,
+      "issues": [
+        {
+          "code": "sketch_quality_review_required",
+          "severity": "warn",
+          "message": "建模草图的约束或驱动尺寸未通过回读。"
+        }
+      ],
+      "recommendations": [
+        "检查草图约束、Fix 与设计参数后重新验收。"
+      ],
+      "manual_review_required": true,
+      "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+    },
+    "report": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v2\\cad_review\\TorsionSpring_V2_FREE_Envelope_OD32_ID26_W25p198_LEGS_PENDING_review_report.json"
+  },
+  {
+    "file": "WheelHub_V2_D18_L32_BORE_PENDING.SLDPRT",
+    "evaluation": {
+      "status": "warn",
+      "score": 90,
+      "issues": [
+        {
+          "code": "sketch_quality_review_required",
+          "severity": "warn",
+          "message": "建模草图的约束或驱动尺寸未通过回读。"
+        }
+      ],
+      "recommendations": [
+        "检查草图约束、Fix 与设计参数后重新验收。"
+      ],
+      "manual_review_required": true,
+      "manual_review_reason": "规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。"
+    },
+    "report": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\motor_revision_20261103\\solution_v2\\cad_review\\WheelHub_V2_D18_L32_BORE_PENDING_review_report.json"
+  }
+]

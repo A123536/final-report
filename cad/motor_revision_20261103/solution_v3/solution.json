@@ -1,0 +1,179 @@
+{
+  "status": "bounded_corrected_model_pass_hardware_and_native_assembly_pending",
+  "supersedes": "solution_v2: rolling resistance there used vehicle weight; V3 uses all3 contact normals",
+  "user_confirmed": {
+    "motor_rated_torque_Nm": 0.2941995,
+    "motor_mass_each_kg": 0.158
+  },
+  "selected": {
+    "arm_axis_mm": 165,
+    "wheel_mm": [
+      60,
+      28
+    ],
+    "motor_gear_teeth": 45,
+    "wheel_gear_teeth": 45,
+    "gear_module": 1,
+    "gear_width_mm": 7,
+    "gear_center_mm": 45,
+    "external_ratio": 1,
+    "pinion_planned_material": "7075-T6; wear and actual material verification pending",
+    "wheel_gear_planned_material": "45steel",
+    "gear_plane_mm": 22,
+    "hub_length_mm": 32,
+    "bearing_envelope_mm": [
+      19,
+      8,
+      6
+    ],
+    "center_shaft_mm": [
+      8,
+      104
+    ],
+    "enclosure_envelope_mm": [
+      90,
+      62,
+      30
+    ],
+    "spring_count": 2,
+    "pair_spring_rate_Nm_degree": 0.044,
+    "rate_tolerance": 0.05,
+    "indexed_preload_degree": 20.0,
+    "preload_tolerance_degree": 2,
+    "opening_stop_degree": 130,
+    "complete_bundle_mass_max_g_m": 90,
+    "complete_bundle_target_g_m": 80,
+    "cable_drag_peak_limit_N": 6.62175,
+    "rolling_coefficient_max": 0.02,
+    "soft_start_s": 3,
+    "equivalent_rotating_mass_test_max_kg": 2,
+    "max_vehicle_mass_kg": 1.8,
+    "weight_factor_range": [
+      0.4,
+      1.2
+    ],
+    "normal_load_reserve_N": 3,
+    "continuous_motor_torque_fraction_min": 0.8,
+    "pipe_mu_min": 0.15,
+    "wheel_radial_rating_min_N": 120
+  },
+  "corner_count": 256,
+  "minimum_safety": 1.211136096232042,
+  "worst_case": {
+    "pipe_mm": 140,
+    "mass_kg": 1.8,
+    "k_factor": 1.05,
+    "preload_deg": 22.0,
+    "effective_weight_factor": 1.2,
+    "eta": 0.85,
+    "rated_torque_factor": 0.8,
+    "equivalent_rotating_mass_kg": 2,
+    "safety": 1.211136096232042,
+    "capacity_N": 13.337044,
+    "demand_N": 11.012010988271916,
+    "margin_N": 2.3250330117280846,
+    "rolling_N": 4.200260988271916,
+    "cable_drag_N": 6.62175,
+    "center_normal_N": 96.1775247067979,
+    "drive_normal_N": 113.8355247067979,
+    "total_contact_normal_N": 210.0130494135958,
+    "friction_limit_N": 16.625328706019683,
+    "motor_limit_N": 13.337044,
+    "torque_each_Nm": 0.19432960567538676,
+    "spring_torque_each_Nm": 3.3778914950828653
+  },
+  "max_center_normal_N": 96.1775247067979,
+  "max_drive_normal_N": 113.8355247067979,
+  "max_motor_torque_demand_Nm": 0.19432960567538676,
+  "journey": {
+    "reached_10m": true,
+    "time_s": 69.66999999999874,
+    "end_distance_m": 10.001492223303588,
+    "peak_speed_m_s": 0.15,
+    "peak_torque_each_Nm": 0.189399969675591,
+    "rms_torque_each_Nm": 0.15377079162148152
+  },
+  "half_step_journey": {
+    "reached_10m": true,
+    "time_s": 69.66000000000913,
+    "end_distance_m": 10.000742640201993,
+    "peak_speed_m_s": 0.15,
+    "peak_torque_each_Nm": 0.18939417726551364,
+    "rms_torque_each_Nm": 0.15377294524848512
+  },
+  "all_corner_journeys_pass": true,
+  "monte_carlo": {
+    "samples": 200000,
+    "seed": 20261105,
+    "minimum_sampled_safety": 1.280249413724534,
+    "note": "coverage within specified assumptions, not field reliability"
+  },
+  "geometry": {
+    "poses": 451,
+    "min_nonwheel_pipe_gap_mm": 2.8822956488506577,
+    "min_spring_body_pipe_gap_mm": 3.5760545518764815,
+    "min_spring_inner_diameter_mm": 24.287244149731787,
+    "max_spring_body_length_mm": 24.446917450365728,
+    "wheel_only_insertion_envelope_mm": 132.71923464821452,
+    "flagged_pairs": [],
+    "missing": [
+      "real spring legs and integral sleeves/seats",
+      "real gear teeth",
+      "full118-component assembly",
+      "actual harness and fastener access"
+    ]
+  },
+  "spring_candidate": {
+    "wire_mm": 3.0,
+    "mean_diameter_free_mm": 29.0,
+    "active_turns": 6.72675026123302,
+    "outer_diameter_loaded_mm": 32.0,
+    "inner_diameter_loaded_mm": 26.0,
+    "body_length_loaded_mm": 23.18025078369906,
+    "stress_correction": 1.0865384615384615,
+    "rate_each_Nm_degree": 0.022,
+    "peak_torque_each_Nm": 3.5111999999999997,
+    "required_proof_torque_each_Nm": 4.213439999999999,
+    "preliminary_corrected_stress_MPa": 1447.336420552364,
+    "guide_outer_diameter_target_mm": 21.8,
+    "strength_status": "not qualified: supplier material, proof, permanent set, fatigue and legs compliance required"
+  },
+  "mass": {
+    "pinion_envelope_each_kg": 0.033570203012262434,
+    "wheel_gear_envelope_each_kg": 0.09257311437378958,
+    "pinion_weight_saving_vs_steel_pair_kg": 0.12042264995146097,
+    "effective_drive_mass_lower_bound_kg": 0.7543802321755977,
+    "effective_weight_factor_lower_bound_at_1p8kg": 0.41910012898644317,
+    "assembled_mass_status": "must weigh<=1.8kg; estimated geometry cannot replace realBOM"
+  },
+  "hardware_acceptance": [
+    "full15m cable startup and running drag peak<=6.62N, or retest design",
+    "actual cr from(total contact-normal) test<=0.02; 0.08 does not pass",
+    "two calibrated spring curves meet rate/index bounds, proof and fatigue qualified",
+    "no extra idler/belt, but integrated spring guides and joint supports must be designed",
+    "vehicle<=1.8kg; wheels/joint support rating>=120N; motor thermal and closed-loop test",
+    "fullnative assembly rebuild, interference and assembly-path audit"
+  ],
+  "references": [
+    {
+      "url": "https://www.leespring.com/learn-about-torsion-springs",
+      "use": "coil shrinkage, axial growth and mandrel support"
+    },
+    {
+      "url": "https://www.acxesspring.com/torsion-spring-rate-force-constant.html",
+      "use": "rate per360degrees"
+    },
+    {
+      "url": "https://www.acxesspring.com/spring-diameter-change.html",
+      "use": "supplier ID contraction envelope"
+    },
+    {
+      "url": "https://www.newcombspring.com/resources/torsion-spring-stress",
+      "use": "bending stress correction"
+    },
+    {
+      "url": "https://vn.lapp.com/en/products/2170289",
+      "use": "example Ethernet48g/m; not full bundle"
+    }
+  ]
+}

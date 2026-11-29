@@ -1,0 +1,32 @@
+{
+  "drawings": [
+    {
+      "drawing": "Lock_Plate",
+      "native_validation": "pass",
+      "required_dimensions": 3,
+      "structured_checks_passed": true,
+      "pdf_render_visually_reviewed": true,
+      "visual_result": "readable_no_observed_overlap",
+      "manufacturing_release": false
+    },
+    {
+      "drawing": "Magnet_Cap_Brass",
+      "native_validation": "pass",
+      "required_dimensions": 2,
+      "structured_checks_passed": true,
+      "pdf_render_visually_reviewed": true,
+      "visual_result": "readable_no_observed_overlap",
+      "manufacturing_release": false
+    },
+    {
+      "drawing": "Fit_Coupon",
+      "native_validation": "pass",
+      "required_dimensions": 3,
+      "structured_checks_passed": true,
+      "pdf_render_visually_reviewed": true,
+      "visual_result": "readable_no_observed_overlap",
+      "manufacturing_release": false
+    }
+  ],
+  "status": "review_drawings_checked_manufacturing_detail_pending"
+}

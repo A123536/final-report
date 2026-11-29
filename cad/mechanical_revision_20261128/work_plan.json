@@ -1,0 +1,72 @@
+{
+  "revision": "V4 mechanical candidate",
+  "date": "2026-11-28",
+  "source": "../motor_revision_20261103/native_v3_sensor",
+  "visual_module_scope": "deferred by user",
+  "electronics_placement_requirement": {
+    "constraint": "boards may be internal, externally mounted, or in a separate control box connected by wiring",
+    "source": "user clarification on 2026-11-28",
+    "main_board_size_blocks_frame_and_joint_work": false,
+    "external_location_and_cable_length": "to be selected",
+    "joint_sensing_element": "locate at the hinge aligned to the magnet",
+    "next_mechanical_interfaces": ["connector location", "cable exit direction", "strain relief", "hinge cable slack"],
+    "electrical_review": ["signal integrity for actual cable length", "supply and motor-lead voltage drop", "connector current and pinout"],
+    "model_recalculation": ["vehicle mass and center of gravity", "complete tether mass and measured drag"]
+  },
+  "manufacturing_release": false,
+  "print_test_plan": {
+    "updated_on": "2026-11-29",
+    "user_test_goal": "spring_loaded_low_speed_motorized_walking",
+    "printer_and_process": "not_yet_selected",
+    "proposed_first_prototype_route": "printed locating structures and housings combined with a continuous metal load path at arms, pivots, stops and bearing supports",
+    "planning_assumptions": [
+      "actual component dimensions and supplier data become available promptly",
+      "one main design revision and first-round commissioning",
+      "local readable firmware snapshot remains the starting point unless a newer implementation is supplied",
+      "visual module remains deferred",
+      "board placement remains flexible and the first test uses a validated cable arrangement"
+    ],
+    "work_packages": [
+      {"id": "P1", "work": "Freeze real-part interfaces and procurement BOM", "engineering_hours": [2, 4]},
+      {"id": "P2", "work": "Redesign printed/metal load paths and verify geometry and loading", "engineering_hours": [12, 20]},
+      {"id": "P3", "work": "Complete 130-degree locking/preload fixture, axial stack and sensor retention", "engineering_hours": [6, 10]},
+      {"id": "P4", "work": "Prepare fit coupons, process-specific print files, slicing and inspection instructions", "engineering_hours": [4, 6]},
+      {"id": "P5", "work": "Unify wiring and IOC, implement and bench-test minimum motor/sensor/protection firmware", "engineering_hours": [12, 24]},
+      {"id": "P6", "work": "Inspect parts, assemble, calibrate and commission first spring-loaded low-speed test", "engineering_hours": [8, 16]}
+    ],
+    "engineering_hours_to_main_part_print_preparation": [24, 40],
+    "engineering_hours_to_first_loaded_walking_test": [44, 80],
+    "estimate_type": "planning_estimate_not_measured_duration",
+    "excluded_from_hours": ["printer machine time", "supplier and machining lead time", "shipping and queues", "additional redesign rounds"],
+    "release_gates": [
+      "metal and printed load paths reviewed using the actual spring curve and material/process data",
+      "axle retention, mechanical stops and controlled preload/locking arrangement verified",
+      "fit coupons and representative part meet measured interface and envelope requirements",
+      "mesh scale, geometry and sliced toolpaths checked on the selected machine",
+      "PWM, encoders, current sensing, fault stop and communication-loss stop pass bench tests",
+      "unloaded assembly, controlled preload and sensor calibration pass before powered pipe tests"
+    ],
+    "first_pipe_test_sequence": ["measured ID150 short pipe", "ID160", "ID140 after confirming minimum clearance"],
+    "first_round_scope": "short-distance low-speed functional verification; later tests cover the complete 15 m tether and 10 m travel"
+  },
+  "steps": [
+    {"item": "Central axle retention and locating pocket", "status": "four_pose_geometry_validated_axial_tolerance_release_pending"},
+    {"item": "Mirrored hinge stop slots and shoulder pins", "status": "geometry_validated_material_and_shock_qualification_pending"},
+    {"item": "Raised sensor PCB seat and magnet retaining cap", "status": "four_pose_geometry_validated_process_and_hardware_tests_pending"},
+    {"item": "Native hinge, wheel and gear mates", "status": "95_native_mates_reopened_81_rigid_sweep_samples_passed"},
+    {"item": "Tolerance stack and stop-load screening", "status": "calculated_proposed_acceptance_targets"},
+    {"item": "Key-part drawings and manufacturing review", "status": "three_key_review_drawings_native_dimensions_and_layout_passed_full_manufacturing_release_pending"},
+    {"item": "130 degree insertion/preload locking fixture", "status": "design_pending"},
+    {"item": "Electronics placement and tether interfaces", "status": "external_boards_permitted_mechanical_work_can_proceed_interface_location_and_cable_length_to_be_selected"},
+    {"item": "Supplier spring qualification and physical tests", "status": "physical_measurements_required"}
+  ],
+  "design_assumptions_for_review": {
+    "sensor_seat_raise_mm": 0.25,
+    "stop_pin_shoulder_diameter_mm": 2.5,
+    "stop_slot_width_mm": 2.7,
+    "stop_slot_radius_mm": 7.5,
+    "stop_slot_centerline_angles_deg": [50, 90],
+    "central_axle_retention": "M3 dog point in a blind locating pocket, matched to purchased point",
+    "magnet_cap_attachment": "bonded cap, adhesive and pull-off test pending"
+  }
+}

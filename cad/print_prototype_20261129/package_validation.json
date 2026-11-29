@@ -1,0 +1,32 @@
+{
+  "status": "portable_review_packages_verified",
+  "native_files_reopened": 18,
+  "original_parts_unchanged": true,
+  "fixed_pose_transforms_unchanged": true,
+  "unpacked_native_files_reopened_without_reference_rewriting": 18,
+  "packages": [
+    {
+      "file": "VPipeRobot_V5_Prototype.zip",
+      "entries_excluding_manifest": 387,
+      "size_bytes": 45256718,
+      "sha256": "6268db87b74d302309756fd048f7763e7896a59c8a53722e8a27354a125fc1e9",
+      "crc_and_all_entry_sha256_passed": true
+    },
+    {
+      "file": "VPipeRobot_V5_PrintFit.zip",
+      "entries_excluding_manifest": 17,
+      "size_bytes": 98410,
+      "sha256": "140f43a8cd99b52fae0bb3ae23f3834adfaa34718d9b045d7a8537ed7689bc85",
+      "crc_and_all_entry_sha256_passed": true
+    },
+    {
+      "file": "Final_project5_BenchCandidate.zip",
+      "entries_excluding_manifest": 186,
+      "size_bytes": 1897795,
+      "sha256": "606d238eaf62c0dae8ba783a7882d9746dfa6533823a72ee7834da810890052f",
+      "crc_and_all_entry_sha256_passed": true
+    }
+  ],
+  "manufacturing_release": false,
+  "hardware_tested": false
+}

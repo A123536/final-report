@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\final_project\\cad\\print_prototype_20261129\\parts\\V5_Magnet_RetainingCap_Brass.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    9.1,
+    1.65,
+    9.1
+  ],
+  "scale": "5:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        280,
+        200
+      ]
+    },
+    "top": {
+      "positionMm": [
+        280,
+        140
+      ]
+    },
+    "right": {
+      "positionMm": [
+        140,
+        200
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "CAP_OD",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 9.1,
+      "positionMm": [
+        320,
+        163
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          165,
+          48.9,
+          0
+        ],
+        "radiusMm": 4.55
+      }
+    },
+    {
+      "id": "CAP_OPENING",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 4.8,
+      "positionMm": [
+        320,
+        120
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          165,
+          50.3,
+          0
+        ],
+        "radiusMm": 2.4
+      }
+    }
+  ],
+  "notes": [
+    "V5 试制审查图；制造定稿和实物验收待完成。",
+    "非铁磁黄铜候选。总高 1.65，安装内孔 8.10，顶孔 4.80。",
+    "局部 Y=48.90..50.55；顶唇 0.25，壁厚 0.50。薄壁加工须供应商确认。",
+    "与 OD8 磁铁杯径向胶层名义 0.05；胶种、保持力、气隙及磁场须实测。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}
