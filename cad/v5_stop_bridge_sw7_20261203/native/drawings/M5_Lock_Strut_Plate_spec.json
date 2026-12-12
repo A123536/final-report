@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Lock_Strut_Plate.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    100.504623,
+    14.3,
+    28
+  ],
+  "scale": "1:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        265,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        265,
+        124
+      ]
+    },
+    "right": {
+      "positionMm": [
+        70,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "FIXED_RECESS",
+      "kind": "diameter",
+      "view": "top",
+      "valueMm": 14.15,
+      "positionMm": [
+        210,
+        142
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          -57.3,
+          0
+        ],
+        "radiusMm": 7.075
+      }
+    }
+  ],
+  "notes": [
+    "M5_Lock_Strut_Plate  |  V5 外桥与导入套筒审查图  |  mm",
+    "7075-T6，批次屈服 ≥400 MPa。板厚 6.00±0.05，平面度 ≤0.10。",
+    "左孔 φ10.20+0.05/0。右槽宽 10.20+0.05/0，端心 X64.00 和 72.5046。",
+    "两端眼 φ28。M4×0.7-6H 通孔沿 X，移至 Y-62.10/Z0。",
+    "凸台仍为 X52-56。测 M4 孔位、通止和管口工具可达性。",
+    "固定销孔外端沉孔 φ14.15 深 1.35。销头配合后低于板面 0.05。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

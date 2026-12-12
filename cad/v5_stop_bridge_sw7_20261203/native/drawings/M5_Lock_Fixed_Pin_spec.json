@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Lock_Fixed_Pin.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    14,
+    29.35,
+    14
+  ],
+  "scale": "2:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        265,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        265,
+        124
+      ]
+    },
+    "right": {
+      "positionMm": [
+        70,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_Lock_Fixed_Pin  |  V5 外桥与导入套筒审查图  |  mm",
+    "42CrMo 调质。批次屈服 ≥700 MPa。光杆 φ10 -0.025/0。",
+    "头 φ14 厚 1.30，外面 Y-57.25，底面 Y-55.95，与板沉孔配装。",
+    "φ1.50 +0.05/0 横向耳销孔中心 Y-29.40，轴端 Y-27.90。",
+    "销头装入后检查与板外面高差，并检查横孔开口销装拆。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

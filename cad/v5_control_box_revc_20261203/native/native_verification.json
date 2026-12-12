@@ -1,0 +1,1239 @@
+{
+  "solidworks_revision": "34.0.0",
+  "rebuild_passed": true,
+  "component_count": 27,
+  "references": [
+    "parts/Board1_M3_Standoff_D6_H6.SLDPRT",
+    "parts/Board1_RevC_Envelope.SLDPRT",
+    "parts/C1_D10_H21_Envelope.SLDPRT",
+    "parts/CN1_SPI2_Envelope.SLDPRT",
+    "parts/DRV8874_Heatsink_14x14x6_Envelope.SLDPRT",
+    "parts/DRV8874_Socketed_Envelope.SLDPRT",
+    "parts/J3_RS485_Envelope.SLDPRT",
+    "parts/J4_MOTOR_IN_Envelope.SLDPRT",
+    "parts/J8_M1_OUT_Envelope.SLDPRT",
+    "parts/J9_M2_OUT_Envelope.SLDPRT",
+    "parts/MiniF4_Socketed_Envelope.SLDPRT",
+    "parts/MOD1_Provisional_76x43x32.SLDPRT",
+    "parts/MOD2_Provisional_56x22x19.SLDPRT",
+    "parts/U3_ENC1_Envelope.SLDPRT",
+    "parts/U4_ENC2_Envelope.SLDPRT",
+    "parts/U5_24V_Envelope.SLDPRT",
+    "parts/U6_12V_Envelope.SLDPRT",
+    "parts/U7_5V_Envelope.SLDPRT",
+    "parts/V5_MOD1_Removable_Tray.SLDPRT",
+    "parts/V5_MOD2_Removable_Tray.SLDPRT",
+    "parts/V5_RevC_Box_Base.SLDPRT",
+    "parts/V5_RevC_Vented_Lid.SLDPRT"
+  ],
+  "sketch_readback": {
+    "V5_RevC_Vented_Lid": {
+      "Lid_plate_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 5,
+        "fix_relations": 0,
+        "consumer": [
+          "Lid_plate"
+        ],
+        "feature_code": 0
+      },
+      "Lid_M3_clearance_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Lid_M3_clearance"
+        ],
+        "feature_code": 0
+      },
+      "Dual_DRV8874_exhaust_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Dual_DRV8874_exhaust"
+        ],
+        "feature_code": 0
+      },
+      "MOD1_exhaust_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "MOD1_exhaust"
+        ],
+        "feature_code": 0
+      },
+      "MOD2_exhaust_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "MOD2_exhaust"
+        ],
+        "feature_code": 0
+      }
+    },
+    "MOD1_Provisional_76x43x32": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "MOD2_Provisional_56x22x19": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "V5_MOD1_Removable_Tray": {
+      "Replaceable_module_plate_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Replaceable_module_plate"
+        ],
+        "feature_code": 0
+      },
+      "Clear_lid_mount_posts_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Clear_lid_mount_posts"
+        ],
+        "feature_code": 0
+      },
+      "M3_base_pattern_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "M3_base_pattern"
+        ],
+        "feature_code": 0
+      },
+      "Adjustable_strap_slots_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Adjustable_strap_slots"
+        ],
+        "feature_code": 0
+      }
+    },
+    "V5_RevC_Box_Base": {
+      "Outer_shell_blank_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 5,
+        "fix_relations": 0,
+        "consumer": [
+          "Outer_shell_blank"
+        ],
+        "feature_code": 0
+      },
+      "Main_cavity_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 5,
+        "fix_relations": 0,
+        "consumer": [
+          "Main_cavity"
+        ],
+        "feature_code": 0
+      },
+      "Six_lid_mount_posts_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Six_lid_mount_posts"
+        ],
+        "feature_code": 0
+      },
+      "Lid_M3_insert_pilots_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Lid_M3_insert_pilots"
+        ],
+        "feature_code": 0
+      },
+      "PCB_standoff_floor_mounts_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 3,
+        "fix_relations": 0,
+        "consumer": [
+          "PCB_standoff_floor_mounts"
+        ],
+        "feature_code": 0
+      },
+      "Raised_power_tray_seats_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Raised_power_tray_seats"
+        ],
+        "feature_code": 0
+      },
+      "Power_tray_M3_through_mounts_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Power_tray_M3_through_mounts"
+        ],
+        "feature_code": 0
+      },
+      "Underside_feet_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Underside_feet"
+        ],
+        "feature_code": 0
+      },
+      "USB_C_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "USB_C_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "U3_ENC1_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "U3_ENC1_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "U4_ENC2_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "U4_ENC2_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "U5_24V_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "U5_24V_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "U6_12V_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "U6_12V_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "U7_5V_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "U7_5V_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "J4_MOTOR_IN_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "J4_MOTOR_IN_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "CN1_SPI2_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "CN1_SPI2_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "J3_RS485_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "J3_RS485_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "J8_M1_OUT_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "J8_M1_OUT_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "J9_M2_OUT_cable_opening_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "J9_M2_OUT_cable_opening"
+        ],
+        "feature_code": 0
+      },
+      "Low_air_inlets_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Low_air_inlets"
+        ],
+        "feature_code": 0
+      },
+      "Strain_relief_anchor_necks_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Strain_relief_anchor_necks"
+        ],
+        "feature_code": 0
+      },
+      "Strain_relief_fastener_pilots_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Strain_relief_fastener_pilots"
+        ],
+        "feature_code": 0
+      }
+    },
+    "V5_MOD2_Removable_Tray": {
+      "Replaceable_module_plate_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Replaceable_module_plate"
+        ],
+        "feature_code": 0
+      },
+      "M3_base_pattern_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "M3_base_pattern"
+        ],
+        "feature_code": 0
+      },
+      "Adjustable_strap_slots_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Adjustable_strap_slots"
+        ],
+        "feature_code": 0
+      }
+    },
+    "Board1_RevC_Envelope": {
+      "Board_100x92x1p6_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 2,
+        "fix_relations": 0,
+        "consumer": [
+          "Board_100x92x1p6"
+        ],
+        "feature_code": 0
+      },
+      "Four_D3p2_NPTH_92x84_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 3,
+        "fix_relations": 0,
+        "consumer": [
+          "Four_D3p2_NPTH_92x84"
+        ],
+        "feature_code": 0
+      }
+    },
+    "Board1_M3_Standoff_D6_H6": {
+      "D6_body_H6_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "D6_body_H6"
+        ],
+        "feature_code": 0
+      },
+      "M3_bore_envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "M3_bore_envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "DRV8874_Heatsink_14x14x6_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "MiniF4_Socketed_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "DRV8874_Socketed_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "C1_D10_H21_Envelope": {
+      "D10_x_H21_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "D10_x_H21"
+        ],
+        "feature_code": 0
+      }
+    },
+    "U4_ENC2_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "U5_24V_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "U3_ENC1_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "U6_12V_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "J4_MOTOR_IN_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "U7_5V_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "CN1_SPI2_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "J8_M1_OUT_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "J9_M2_OUT_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    },
+    "J3_RS485_Envelope": {
+      "Envelope_Sketch": {
+        "constraint_status": 2,
+        "dimensions": 0,
+        "fix_relations": 0,
+        "consumer": [
+          "Envelope"
+        ],
+        "feature_code": 0
+      }
+    }
+  },
+  "component_tree_names": {
+    "V5_RevC_Vented_Lid": "V5_RevC_Vented_Lid-1",
+    "MOD1_Provisional_76x43x32": "MOD1_Provisional_76x43x32-1",
+    "MOD2_Provisional_56x22x19": "MOD2_Provisional_56x22x19-1",
+    "V5_MOD1_Removable_Tray": "V5_MOD1_Removable_Tray-1",
+    "V5_RevC_Box_Base": "V5_RevC_Box_Base-1",
+    "V5_MOD2_Removable_Tray": "V5_MOD2_Removable_Tray-1",
+    "Board1_RevC_Envelope": "Board1_RevC_Envelope-1",
+    "M3_standoff_1": "Board1_M3_Standoff_D6_H6-1",
+    "M3_standoff_2": "Board1_M3_Standoff_D6_H6-2",
+    "M3_standoff_3": "Board1_M3_Standoff_D6_H6-3",
+    "MOD3A_heatsink": "DRV8874_Heatsink_14x14x6_Envelope-1",
+    "M3_standoff_4": "Board1_M3_Standoff_D6_H6-4",
+    "MOD3B_heatsink": "DRV8874_Heatsink_14x14x6_Envelope-2",
+    "MiniF4_Socketed_Envelope": "MiniF4_Socketed_Envelope-1",
+    "MOD3A_DRV8874": "DRV8874_Socketed_Envelope-1",
+    "MOD3B_DRV8874": "DRV8874_Socketed_Envelope-2",
+    "C1_D10_H21_Envelope": "C1_D10_H21_Envelope-1",
+    "U4_ENC2_Envelope": "U4_ENC2_Envelope-1",
+    "U5_24V_Envelope": "U5_24V_Envelope-1",
+    "U3_ENC1_Envelope": "U3_ENC1_Envelope-1",
+    "U6_12V_Envelope": "U6_12V_Envelope-1",
+    "J4_MOTOR_IN_Envelope": "J4_MOTOR_IN_Envelope-1",
+    "U7_5V_Envelope": "U7_5V_Envelope-1",
+    "CN1_SPI2_Envelope": "CN1_SPI2_Envelope-1",
+    "J8_M1_OUT_Envelope": "J8_M1_OUT_Envelope-1",
+    "J9_M2_OUT_Envelope": "J9_M2_OUT_Envelope-1",
+    "J3_RS485_Envelope": "J3_RS485_Envelope-1"
+  },
+  "body_bounds_xyzxyz_mm": {
+    "V5_RevC_Vented_Lid": [
+      -108,
+      -24,
+      47.4,
+      125,
+      116,
+      50.4
+    ],
+    "MOD1_Provisional_76x43x32": [
+      -97,
+      -12,
+      0.4,
+      -21,
+      31,
+      32.4
+    ],
+    "MOD2_Provisional_56x22x19": [
+      -88,
+      81,
+      0.4,
+      -32,
+      103.00000000000001,
+      19.400000000000002
+    ],
+    "V5_MOD1_Removable_Tray": [
+      -103.00000000000001,
+      -17,
+      -2.6000000000000005,
+      -14,
+      37,
+      0.39999999999999974
+    ],
+    "V5_RevC_Box_Base": [
+      -108,
+      -24,
+      -16.6,
+      125,
+      116,
+      47.400000000000006
+    ],
+    "V5_MOD2_Removable_Tray": [
+      -98,
+      76,
+      -2.6000000000000005,
+      -20,
+      109,
+      0.39999999999999974
+    ],
+    "Board1_RevC_Envelope": [
+      0,
+      0,
+      -1.6,
+      100,
+      92,
+      0
+    ],
+    "M3_standoff_1": [
+      1,
+      1,
+      -7.6,
+      7,
+      7,
+      -1.5999999999999999
+    ],
+    "M3_standoff_2": [
+      1,
+      84.99999999999999,
+      -7.6,
+      7,
+      91,
+      -1.5999999999999999
+    ],
+    "M3_standoff_3": [
+      93,
+      84.99999999999999,
+      -7.6,
+      99,
+      91,
+      -1.5999999999999999
+    ],
+    "MOD3A_heatsink": [
+      36.00000000000001,
+      20.5,
+      12,
+      50,
+      34.5,
+      18.000000000000004
+    ],
+    "M3_standoff_4": [
+      93,
+      1,
+      -7.6,
+      99,
+      7,
+      -1.5999999999999999
+    ],
+    "MOD3B_heatsink": [
+      56.5,
+      20.5,
+      12,
+      70.5,
+      34.5,
+      18.000000000000004
+    ],
+    "MiniF4_Socketed_Envelope": [
+      9.6,
+      46,
+      0,
+      62.6,
+      67,
+      16
+    ],
+    "MOD3A_DRV8874": [
+      35.38,
+      18.610000000000003,
+      0,
+      50.620000000000005,
+      36.39,
+      12
+    ],
+    "MOD3B_DRV8874": [
+      55.88,
+      18.610000000000003,
+      0,
+      71.12,
+      36.39,
+      12
+    ],
+    "C1_D10_H21_Envelope": [
+      74.7,
+      21,
+      0,
+      84.70000000000002,
+      31.000000000000004,
+      21
+    ],
+    "U4_ENC2_Envelope": [
+      48,
+      83,
+      0,
+      56.00000000000001,
+      88.00000000000001,
+      4.500000000000001
+    ],
+    "U5_24V_Envelope": [
+      89.7,
+      70.9,
+      0,
+      98.3,
+      81.1,
+      10
+    ],
+    "U3_ENC1_Envelope": [
+      24,
+      83,
+      0,
+      32,
+      88.00000000000001,
+      4.500000000000001
+    ],
+    "U6_12V_Envelope": [
+      89.7,
+      56.9,
+      0,
+      98.3,
+      67.1,
+      10
+    ],
+    "J4_MOTOR_IN_Envelope": [
+      89.7,
+      20.900000000000002,
+      0,
+      98.3,
+      31.1,
+      10
+    ],
+    "U7_5V_Envelope": [
+      89.7,
+      42.9,
+      0,
+      98.3,
+      53.1,
+      10
+    ],
+    "CN1_SPI2_Envelope": [
+      8.75,
+      4.500000000000001,
+      0,
+      19.25,
+      9.5,
+      4.500000000000001
+    ],
+    "J8_M1_OUT_Envelope": [
+      44.4,
+      2.2000000000000006,
+      0,
+      54.6,
+      10.8,
+      10
+    ],
+    "J9_M2_OUT_Envelope": [
+      64.4,
+      2.2000000000000006,
+      0,
+      74.6,
+      10.8,
+      10
+    ],
+    "J3_RS485_Envelope": [
+      24.85,
+      4.500000000000001,
+      0,
+      34.15,
+      9.5,
+      4.500000000000001
+    ]
+  },
+  "pcb_holes_x_y_d_mm": [
+    [
+      4,
+      4,
+      3.1999999999999997
+    ],
+    [
+      4,
+      88,
+      3.1999999999999997
+    ],
+    [
+      96,
+      88,
+      3.200000000000008
+    ],
+    [
+      96,
+      4,
+      3.200000000000008
+    ]
+  ],
+  "native_interferences": [],
+  "probes": [
+    {
+      "name": "floor witness",
+      "limits_mm": [
+        8,
+        12,
+        8,
+        12,
+        -11.4,
+        -7.8
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {
+        "V5_RevC_Box_Base": 57.60000000000001
+      },
+      "expected_solid": true
+    },
+    {
+      "name": "solder-tail space excluding coaxial standoffs",
+      "limits_mm": [
+        0.02,
+        99.98,
+        0.02,
+        91.98,
+        -7.58,
+        -1.62
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "ST-LINK straight plug and extraction",
+      "limits_mm": [
+        62.62,
+        86.62,
+        51,
+        61,
+        4,
+        17
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "USB_C straight cable corridor",
+      "limits_mm": [
+        -13,
+        9.58,
+        48.4,
+        64.4,
+        4,
+        20
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "U3_ENC1 straight cable corridor",
+      "limits_mm": [
+        23,
+        33,
+        88.02,
+        118,
+        0.2,
+        9
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "U4_ENC2 straight cable corridor",
+      "limits_mm": [
+        47,
+        57,
+        88.02,
+        118,
+        0.2,
+        9
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "U5_24V straight cable corridor",
+      "limits_mm": [
+        98.32,
+        127,
+        71,
+        81,
+        0.2,
+        12
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "U6_12V straight cable corridor",
+      "limits_mm": [
+        98.32,
+        127,
+        57,
+        67,
+        0.2,
+        12
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "U7_5V straight cable corridor",
+      "limits_mm": [
+        98.32,
+        127,
+        43,
+        53,
+        0.2,
+        12
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "J4_MOTOR_IN straight cable corridor",
+      "limits_mm": [
+        98.32,
+        127,
+        21,
+        31,
+        0.2,
+        12
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "CN1_SPI2 straight cable corridor",
+      "limits_mm": [
+        8.5,
+        19.5,
+        -26,
+        4.48,
+        0.2,
+        9
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "J3_RS485 straight cable corridor",
+      "limits_mm": [
+        24.5,
+        34.5,
+        -26,
+        4.48,
+        0.2,
+        9
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "J8_M1_OUT straight cable corridor",
+      "limits_mm": [
+        43,
+        56,
+        -26,
+        2.18,
+        0.2,
+        12
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "J9_M2_OUT straight cable corridor",
+      "limits_mm": [
+        63,
+        76,
+        -26,
+        2.18,
+        0.2,
+        12
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "heatsink plume x=43",
+      "limits_mm": [
+        36,
+        50,
+        20.5,
+        34.5,
+        18.02,
+        47.379999999999995
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 43,20.9",
+      "limits_mm": [
+        35.1,
+        50.9,
+        19.75,
+        22.049999999999997,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 43,25.3",
+      "limits_mm": [
+        35.1,
+        50.9,
+        24.150000000000002,
+        26.45,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 43,29.7",
+      "limits_mm": [
+        35.1,
+        50.9,
+        28.55,
+        30.849999999999998,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 43,34.1",
+      "limits_mm": [
+        35.1,
+        50.9,
+        32.95,
+        35.25,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "heatsink plume x=63.5",
+      "limits_mm": [
+        56.5,
+        70.5,
+        20.5,
+        34.5,
+        18.02,
+        47.379999999999995
+      ],
+      "kernel_pairs": 1,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 63.5,20.9",
+      "limits_mm": [
+        55.6,
+        71.4,
+        19.75,
+        22.049999999999997,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 63.5,25.3",
+      "limits_mm": [
+        55.6,
+        71.4,
+        24.150000000000002,
+        26.45,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 63.5,29.7",
+      "limits_mm": [
+        55.6,
+        71.4,
+        28.55,
+        30.849999999999998,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "through exhaust 63.5,34.1",
+      "limits_mm": [
+        55.6,
+        71.4,
+        32.95,
+        35.25,
+        47.199999999999996,
+        50.6
+      ],
+      "kernel_pairs": 2,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "coaxial M3 stack 4,4",
+      "limits_mm": [
+        3,
+        5,
+        3,
+        5,
+        -11.799999999999999,
+        0.2
+      ],
+      "kernel_pairs": 3,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "coaxial M3 stack 4,88",
+      "limits_mm": [
+        3,
+        5,
+        87,
+        89,
+        -11.799999999999999,
+        0.2
+      ],
+      "kernel_pairs": 3,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "coaxial M3 stack 96,88",
+      "limits_mm": [
+        95,
+        97,
+        87,
+        89,
+        -11.799999999999999,
+        0.2
+      ],
+      "kernel_pairs": 3,
+      "hits_mm3": {},
+      "expected_solid": false
+    },
+    {
+      "name": "coaxial M3 stack 96,4",
+      "limits_mm": [
+        95,
+        97,
+        3,
+        5,
+        -11.799999999999999,
+        0.2
+      ],
+      "kernel_pairs": 3,
+      "hits_mm3": {},
+      "expected_solid": false
+    }
+  ],
+  "measured_clearances_mm": {
+    "pcb_underside_to_floor": 6,
+    "pcb_top_to_lid": 47.4,
+    "C1_to_lid": 26.4,
+    "DRV8874_gap": 5.259999999999998,
+    "sinks_to_lid": 29.399999999999995,
+    "C1_to_J4": 4.999999999999986,
+    "board_edge_to_right_wall": 22,
+    "board_edge_to_bottom_wall": 21,
+    "board_edge_to_top_wall": 21,
+    "USB_plug_face_to_inner_wall": 17.6
+  }
+}

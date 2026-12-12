@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Wheel_Gear45_Keyed.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    46.965,
+    46.991,
+    7
+  ],
+  "scale": "2:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        270,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        270,
+        135
+      ]
+    },
+    "right": {
+      "positionMm": [
+        94,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "BORE_CAD",
+      "kind": "diameter",
+      "view": "front",
+      "valueMm": 8.12,
+      "positionMm": [
+        285,
+        231
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          0,
+          3.5
+        ],
+        "radiusMm": 4.06
+      }
+    }
+  ],
+  "notes": [
+    "M5_Wheel_Gear45_Keyed  |  V5 制造审查图  |  mm",
+    "45 钢候选，热处理、齿面硬度、耐磨及齿根验收由供应商复核。",
+    "直齿 m1，45T，α20°，x=0。分度圆 φ45，齿顶圆 φ47，有效齿宽 7。",
+    "圆孔 CAD φ8.12，键槽宽 2.05，配 2×2×6。分度基准相对孔同轴检验。",
+    "中心距 45。CMM/量齿、主齿轮滚检、成对测侧隙及齿圈跳动，等级待冻结。",
+    "CAD 齿面为折线渐开线，仅供装配仿真。加工按齿轮参数和供应商刀具生成。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

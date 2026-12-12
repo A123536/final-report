@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Stop_Shoulder_Pin_D4.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    6,
+    10.9,
+    5
+  ],
+  "scale": "5:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        265,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        265,
+        124
+      ]
+    },
+    "right": {
+      "positionMm": [
+        70,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_Stop_Shoulder_Pin_D4  |  V5 外桥与导入套筒审查图  |  mm",
+    "调质钢采购目标屈服 ≥1000 MPa。按证书确认材料和热处理。",
+    "肩 φ4 -0.018/0，Y40.30-48.70。头 φ6，SW5 双扁位。",
+    "Y48.70-48.90 为 φ2.90 退刀段。尾端 M4×0.7-6g，齐桥面 Y50.50。",
+    "一字槽宽 0.70、深 0.55。加工过渡圆角及批次轴向保持力需确认。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

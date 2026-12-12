@@ -1,0 +1,18 @@
+{
+  "models": 35,
+  "mesh_files": 70,
+  "sliced_plates": 15,
+  "independent_solidworks_cases": 5,
+  "case_components": {
+    "Print_Trial_Bench_Hinge.SLDASM": 18,
+    "Print_Trial_ID140.SLDASM": 27,
+    "Print_Trial_ID150.SLDASM": 27,
+    "Print_Trial_ID160.SLDASM": 27,
+    "Print_Trial_Insertion.SLDASM": 33
+  },
+  "volume_interferences": 0,
+  "external_references": 0,
+  "qualification": "full scale passive fit and hand motion; physical print and test pending",
+  "spring_loaded_release": false,
+  "motorized_release": false
+}

@@ -1,0 +1,172 @@
+{
+  "M5_Front_Drive_Wheel_Seat_Trial": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "BEARING_SEAT_CAD",
+      "HINGE_BORE"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Front_Opposite_Wheel_Seat_Trial": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "BEARING_SEAT_CAD",
+      "HINGE_BORE"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Rear_Drive_Wheel_Seat_Trial": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "BEARING_SEAT_CAD",
+      "HINGE_BORE"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Rear_Opposite_Wheel_Seat_Trial": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "BEARING_SEAT_CAD",
+      "HINGE_BORE"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Stop_Shoulder_Pin_D4": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "HEAD",
+      "SHOULDER"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_Fixed_Pin": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "PIN_BODY",
+      "SPLIT_PIN_HOLE"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_Slider_Pin": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "PIN_BODY",
+      "SPLIT_PIN_HOLE"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_Spacer": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "OD",
+      "ID"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_Strut_Plate": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Drive_Shaft_D8_L74_Keyed": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Center_Axle_D8_L97p8": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Wheel_Gear45_Keyed": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Drive_Hub_D18_Keyed": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Passive_Hub_D24_Two_Seats": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "Gear45_Motor_D6D_Centered": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [
+      "D_BORE_ROUND"
+    ],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "V3_SpringGuide_OD21p8": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Brass_Magnet_Cap_Thick_Option": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Spring_Guide_Ring_Relief": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  }
+}

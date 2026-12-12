@@ -1,0 +1,247 @@
+{
+  "baseline": {
+    "v4_sha256_matches": 140,
+    "untracked_python_cache_entries": [
+      "cad/mechanical_revision_20261128/__pycache__/create_review_drawings.cpython-314.pyc",
+      "cad/mechanical_revision_20261128/__pycache__/package_review.cpython-314.pyc",
+      "cad/mechanical_revision_20261128/__pycache__/verify_mechanics.cpython-314.pyc"
+    ],
+    "archive_sha256_matches": 50,
+    "archive_zip_sha256_matches": true,
+    "v5_native_sha256_matches": 97
+  },
+  "print_geometry": [
+    {
+      "part": "V5_Rail_Cover_Print",
+      "quantity": 4,
+      "size_mm": [
+        76.0,
+        19.0,
+        8.8
+      ],
+      "triangles_per_format": 180,
+      "closed_positive_single_solid": true
+    },
+    {
+      "part": "V5_Fit_Coupon_8mm_19mm",
+      "quantity": 1,
+      "size_mm": [
+        124.0,
+        50.0,
+        6.0
+      ],
+      "triangles_per_format": 2016,
+      "closed_positive_single_solid": true
+    },
+    {
+      "part": "V4_Sensor_Front_Clip_RaisedSeat",
+      "quantity": 1,
+      "size_mm": [
+        15.85,
+        13.25,
+        14.8
+      ],
+      "triangles_per_format": 760,
+      "closed_positive_single_solid": true
+    },
+    {
+      "part": "JointSensor_Rear_MagnetClip_Clamped_PA12",
+      "quantity": 1,
+      "size_mm": [
+        24.3363,
+        13.25,
+        6.9
+      ],
+      "triangles_per_format": 698,
+      "closed_positive_single_solid": true
+    },
+    {
+      "part": "V3_Strainsleeve",
+      "quantity": 1,
+      "size_mm": [
+        14.0,
+        13.9763,
+        16.0
+      ],
+      "triangles_per_format": 374,
+      "closed_positive_single_solid": true
+    }
+  ],
+  "center": {
+    "axle_variants": {
+      "as_v5": {
+        "length_mm": 98.25,
+        "negative_end_mm": [
+          -52.185,
+          -51.815
+        ],
+        "positive_end_mm": [
+          46.035,
+          46.465
+        ],
+        "positive_tip_to_cup_min_mm": -0.1649999999999986,
+        "positive_rear_eye_overlap_min_mm": 2.604999999999998,
+        "positive_front_eye_overlap_min_mm": 2.740000000000004,
+        "negative_boss_axle_overhang_min_mm": 1.4850000000000028,
+        "negative_rear_eye_overlap_min_mm": 2.7399999999999998
+      },
+      "short_positive_tip": {
+        "length_mm": 97.8,
+        "negative_end_mm": [
+          -52.185,
+          -51.815
+        ],
+        "positive_end_mm": [
+          45.584999999999994,
+          46.015
+        ],
+        "positive_tip_to_cup_min_mm": 0.2850000000000043,
+        "positive_rear_eye_overlap_min_mm": 2.1549999999999954,
+        "positive_front_eye_overlap_min_mm": 2.740000000000004,
+        "negative_boss_axle_overhang_min_mm": 1.4850000000000028,
+        "negative_rear_eye_overlap_min_mm": 2.7399999999999998
+      }
+    },
+    "positive_tip_to_cup_nominal_mm": 0.10000000000000142,
+    "dog_pocket_free_axial_motion_pm_mm": 0.11499999999999999,
+    "dog_pocket_radial_entry_margin_min_mm": 0.025000000000000043,
+    "dog_point_engagement_target_mm": [
+      0.45,
+      0.6
+    ],
+    "dog_point_to_pocket_bottom_min_mm": 0.6,
+    "ear_axial_gap_min_mm": 0.13999999999999574,
+    "guide_to_front_eye_nominal_mm": 0.8999999999999986,
+    "stack_excludes_elastic_motion": true,
+    "magnetic_gap_target_mm": [
+      0.7500000000000042,
+      1.3500000000000043
+    ],
+    "cap_to_chip_min_current_mm": 0.30000000000000565,
+    "cap_to_chip_min_alternative_mm": 0.15000000000000563,
+    "cap_wall_current_mm": 0.5,
+    "cap_wall_alternative_mm": 0.7000000000000002,
+    "cap_nominal_bond_line_mm": 0.04999999999999982
+  },
+  "drive_and_passive": {
+    "shaft_length_mm": 74,
+    "rim_axial_capture": "actual wheel required",
+    "nominal_inner_component_spacers_mm": [
+      11,
+      4.0,
+      2.5,
+      1.0,
+      4.5
+    ],
+    "shaft_inner_stack_nominal_mm": 74.0,
+    "shaft_inner_stack_before_shim_mm": [
+      73.635,
+      74.125
+    ],
+    "shaft_length_review_pm_mm": 0.03,
+    "target_measured_stack_protrusion_over_shaft_mm": 0.3,
+    "shim_to_measure_and_select_mm": [
+      0.14499999999999602,
+      0.6949999999999932
+    ],
+    "outer_floating_running_clearance_mm": [
+      0.12,
+      0.3
+    ],
+    "outer_floating_nominal_allowance_mm": [
+      0.25,
+      0.43
+    ],
+    "thermal_screen_delta_C": 40,
+    "differential_aluminum_housing_to_steel_shaft_growth_mm": 0.027846000000000003,
+    "locating_ring_axial_endplay_acceptance_mm": [
+      0.02,
+      0.12
+    ],
+    "inner_spacer_finish_and_proof_pending": true,
+    "shortest_nominal_gear_to_rail_gap_mm": 1.0,
+    "gear_flange_to_rail_clearance_floor_mm": 0.15,
+    "passive_inner_tube_length_nominal_mm": 12.0,
+    "passive_outer_shoulder_span_review_pm_mm": 0.06,
+    "passive_center_spacer_length_review_pm_mm": 0.03,
+    "passive_center_spacer_to_bound_mismatch_max_mm": 0.09,
+    "passive_outer_ring_to_bearing_shimless_gap_mm": [
+      0.4,
+      0.5200000000000005
+    ],
+    "passive_outer_ring_shim_to_measure_mm": {
+      "axial_locating_side": [
+        0.28,
+        0.5
+      ],
+      "opposite_end": [
+        0.1,
+        0.4
+      ]
+    },
+    "passive_outer_circlip_total_axial_room_per_side_mm": 2.0,
+    "passive_axle_retaining_shim_nominal_mm": [
+      1.8000000000000007,
+      1.8000000000000007
+    ],
+    "passive_axle_ring_to_guide_nominal_mm": 0.09999999999999964,
+    "passive_ring_to_unrelieved_guide_worst_case_mm": -0.13500000000000037,
+    "passive_spring_guide_end_relief_depth_review_mm": 0.6,
+    "passive_ring_to_relief_bottom_worst_case_mm": 0.46499999999999964,
+    "shaft_end_wall_at_thread_major_mm": 2.0,
+    "shaft_end_minimum_stack_protrusion_target_mm": 0.2,
+    "wheel_hub_OD_and_width_are_review_envelopes": true,
+    "key_screen": {
+      "torque_basis_Nm": 1.176798,
+      "cases": {
+        "hub": {
+          "shear_MPa": 12.2583125,
+          "average_bearing_MPa_at_0p8_engagement": 30.645781249999995
+        },
+        "gear": {
+          "shear_MPa": 24.516625,
+          "average_bearing_MPa_at_0p8_engagement": 61.29156249999999
+        }
+      },
+      "excludes": [
+        "keyway root fatigue",
+        "starting and jam transient",
+        "actual material and fits"
+      ]
+    }
+  },
+  "lock_and_stop": {
+    "old_min_clearance_mm": -0.050000000000000044,
+    "new_min_clearance_mm": 0.45,
+    "nominal_lock_max_span_mm": 72.50462296293199,
+    "adjuster_travel_mm": 8.50462296293199,
+    "nominal_boss_pipe_radial_clearance_lower_bound_mm": 0.7690331725522412,
+    "offset_lock_pin_combined_screen_MPa_with_factor4": 457.0531886087033,
+    "offset_lock_plate_gross_screen_MPa_with_factor4": 342.9086118155046,
+    "split_pin_min_shank_diametral_clearance_mm": 0.10000000000000009,
+    "cross_hole_edge_to_ear_min_mm": 1.2250000000000014,
+    "cross_hole_edge_to_pin_end_min_mm": 0.625,
+    "stop_slot_diametral_clearance_mm": [
+      0.20000000000000018,
+      0.2679999999999998
+    ],
+    "stop_outer_smooth_support_nominal_mm": 0.5499999999999972,
+    "stop_outer_thread_nominal_length_mm": 2.1799999999999997,
+    "stop_outer_smooth_bearing_screen_MPa_two_pins_equal_share_with_factor4": 281.6665669948999,
+    "stop_outer_smooth_bearing_screen_MPa_one_pin_takes_total_with_factor4": 563.3331339897998,
+    "stop_outer_thread_pullout_and_joint_shock": "open"
+  },
+  "unfrozen_hardware_groups": [
+    "driven_omni_wheel",
+    "passive_omni_wheel",
+    "619_8",
+    "JGB37",
+    "ISO_4028_M3x4",
+    "ISO_1234_1p6x16",
+    "springs",
+    "magnet_and_PCB",
+    "external_bundle"
+  ],
+  "manufacturing_release": false,
+  "spring_loaded_release": false
+}

@@ -1,0 +1,1236 @@
+{
+  "solidworks_revision": "34.0.0",
+  "assembly": "R02_Powered_ID150.SLDASM",
+  "assembly_sha256": "bdb34531ca21c5a7f4b053caeb0ca53419eda4227f65da58e7b3bee4726ef938",
+  "gear_sha256": {
+    "R02_45T_Motor_Gear_D6_M3_Retention": "d29cf4e2abb0b82501c93785c398081ef7e491defc2d1e24ffacf6424acdd869",
+    "Gear45_Wheel_D8D_Centered": "4d6b519e50178821c877003407840926902f88cc4a657c4ffde511f5807d3d40"
+  },
+  "open_warning": 32,
+  "mounting": [
+    {
+      "side": "rear",
+      "motor": "R02_45T_Motor_Gear_D6_M3_Retention-1",
+      "wheel": "Gear45_Wheel_D8D_Centered-1",
+      "center_distance_mm": 45.00000000000001,
+      "axial_offset_mm": 0,
+      "parallel_local_frames": true
+    },
+    {
+      "side": "front",
+      "motor": "R02_45T_Motor_Gear_D6_M3_Retention-2",
+      "wheel": "Gear45_Wheel_D8D_Centered-2",
+      "center_distance_mm": 45.00000000000001,
+      "axial_offset_mm": 0,
+      "parallel_local_frames": true
+    }
+  ],
+  "tooth_pitch_deg": 8,
+  "sample_step_deg": 0.25,
+  "positive_overlap_threshold_mm3": 1e-05,
+  "positive_control": {
+    "center_distance_mm": 44,
+    "motor_deg": 0,
+    "wheel_deg": 0,
+    "positive_overlap_mm3": 30.20737393342138,
+    "kernel_code": 0
+  },
+  "negative_control": {
+    "center_distance_mm": 48,
+    "motor_deg": 0,
+    "wheel_deg": 0,
+    "positive_overlap_mm3": 0,
+    "kernel_code": 0
+  },
+  "nominal_geometric_sweep_passed": true,
+  "distance_sensitivity": [
+    {
+      "center_distance_mm": 45,
+      "tested_count": 33,
+      "overlap_count": 0,
+      "maximum_overlap_mm3": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "tested_count": 33,
+      "overlap_count": 0,
+      "maximum_overlap_mm3": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "tested_count": 33,
+      "overlap_count": 0,
+      "maximum_overlap_mm3": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "tested_count": 33,
+      "overlap_count": 0,
+      "maximum_overlap_mm3": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "tested_count": 33,
+      "overlap_count": 0,
+      "maximum_overlap_mm3": 0
+    }
+  ],
+  "samples": [
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 0,
+      "wheel_deg": 0,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 0.25,
+      "wheel_deg": -0.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 0.5,
+      "wheel_deg": -0.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 0.75,
+      "wheel_deg": -0.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 1,
+      "wheel_deg": -1,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 1.25,
+      "wheel_deg": -1.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 1.5,
+      "wheel_deg": -1.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 1.75,
+      "wheel_deg": -1.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 2,
+      "wheel_deg": -2,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 2.25,
+      "wheel_deg": -2.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 2.5,
+      "wheel_deg": -2.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 2.75,
+      "wheel_deg": -2.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 3,
+      "wheel_deg": -3,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 3.25,
+      "wheel_deg": -3.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 3.5,
+      "wheel_deg": -3.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 3.75,
+      "wheel_deg": -3.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 4,
+      "wheel_deg": -4,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 4.25,
+      "wheel_deg": -4.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 4.5,
+      "wheel_deg": -4.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 4.75,
+      "wheel_deg": -4.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 5,
+      "wheel_deg": -5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 5.25,
+      "wheel_deg": -5.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 5.5,
+      "wheel_deg": -5.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 5.75,
+      "wheel_deg": -5.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 6,
+      "wheel_deg": -6,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 6.25,
+      "wheel_deg": -6.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 6.5,
+      "wheel_deg": -6.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 6.75,
+      "wheel_deg": -6.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 7,
+      "wheel_deg": -7,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 7.25,
+      "wheel_deg": -7.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 7.5,
+      "wheel_deg": -7.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 7.75,
+      "wheel_deg": -7.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45,
+      "motor_deg": 8,
+      "wheel_deg": -8,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 0,
+      "wheel_deg": 0,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 0.25,
+      "wheel_deg": -0.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 0.5,
+      "wheel_deg": -0.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 0.75,
+      "wheel_deg": -0.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 1,
+      "wheel_deg": -1,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 1.25,
+      "wheel_deg": -1.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 1.5,
+      "wheel_deg": -1.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 1.75,
+      "wheel_deg": -1.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 2,
+      "wheel_deg": -2,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 2.25,
+      "wheel_deg": -2.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 2.5,
+      "wheel_deg": -2.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 2.75,
+      "wheel_deg": -2.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 3,
+      "wheel_deg": -3,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 3.25,
+      "wheel_deg": -3.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 3.5,
+      "wheel_deg": -3.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 3.75,
+      "wheel_deg": -3.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 4,
+      "wheel_deg": -4,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 4.25,
+      "wheel_deg": -4.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 4.5,
+      "wheel_deg": -4.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 4.75,
+      "wheel_deg": -4.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 5,
+      "wheel_deg": -5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 5.25,
+      "wheel_deg": -5.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 5.5,
+      "wheel_deg": -5.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 5.75,
+      "wheel_deg": -5.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 6,
+      "wheel_deg": -6,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 6.25,
+      "wheel_deg": -6.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 6.5,
+      "wheel_deg": -6.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 6.75,
+      "wheel_deg": -6.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 7,
+      "wheel_deg": -7,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 7.25,
+      "wheel_deg": -7.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 7.5,
+      "wheel_deg": -7.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 7.75,
+      "wheel_deg": -7.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.95,
+      "motor_deg": 8,
+      "wheel_deg": -8,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 0,
+      "wheel_deg": 0,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 0.25,
+      "wheel_deg": -0.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 0.5,
+      "wheel_deg": -0.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 0.75,
+      "wheel_deg": -0.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 1,
+      "wheel_deg": -1,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 1.25,
+      "wheel_deg": -1.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 1.5,
+      "wheel_deg": -1.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 1.75,
+      "wheel_deg": -1.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 2,
+      "wheel_deg": -2,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 2.25,
+      "wheel_deg": -2.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 2.5,
+      "wheel_deg": -2.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 2.75,
+      "wheel_deg": -2.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 3,
+      "wheel_deg": -3,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 3.25,
+      "wheel_deg": -3.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 3.5,
+      "wheel_deg": -3.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 3.75,
+      "wheel_deg": -3.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 4,
+      "wheel_deg": -4,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 4.25,
+      "wheel_deg": -4.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 4.5,
+      "wheel_deg": -4.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 4.75,
+      "wheel_deg": -4.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 5,
+      "wheel_deg": -5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 5.25,
+      "wheel_deg": -5.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 5.5,
+      "wheel_deg": -5.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 5.75,
+      "wheel_deg": -5.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 6,
+      "wheel_deg": -6,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 6.25,
+      "wheel_deg": -6.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 6.5,
+      "wheel_deg": -6.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 6.75,
+      "wheel_deg": -6.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 7,
+      "wheel_deg": -7,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 7.25,
+      "wheel_deg": -7.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 7.5,
+      "wheel_deg": -7.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 7.75,
+      "wheel_deg": -7.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 44.9,
+      "motor_deg": 8,
+      "wheel_deg": -8,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 0,
+      "wheel_deg": 0,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 0.25,
+      "wheel_deg": -0.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 0.5,
+      "wheel_deg": -0.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 0.75,
+      "wheel_deg": -0.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 1,
+      "wheel_deg": -1,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 1.25,
+      "wheel_deg": -1.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 1.5,
+      "wheel_deg": -1.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 1.75,
+      "wheel_deg": -1.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 2,
+      "wheel_deg": -2,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 2.25,
+      "wheel_deg": -2.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 2.5,
+      "wheel_deg": -2.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 2.75,
+      "wheel_deg": -2.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 3,
+      "wheel_deg": -3,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 3.25,
+      "wheel_deg": -3.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 3.5,
+      "wheel_deg": -3.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 3.75,
+      "wheel_deg": -3.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 4,
+      "wheel_deg": -4,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 4.25,
+      "wheel_deg": -4.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 4.5,
+      "wheel_deg": -4.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 4.75,
+      "wheel_deg": -4.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 5,
+      "wheel_deg": -5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 5.25,
+      "wheel_deg": -5.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 5.5,
+      "wheel_deg": -5.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 5.75,
+      "wheel_deg": -5.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 6,
+      "wheel_deg": -6,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 6.25,
+      "wheel_deg": -6.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 6.5,
+      "wheel_deg": -6.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 6.75,
+      "wheel_deg": -6.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 7,
+      "wheel_deg": -7,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 7.25,
+      "wheel_deg": -7.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 7.5,
+      "wheel_deg": -7.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 7.75,
+      "wheel_deg": -7.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.05,
+      "motor_deg": 8,
+      "wheel_deg": -8,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 0,
+      "wheel_deg": 0,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 0.25,
+      "wheel_deg": -0.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 0.5,
+      "wheel_deg": -0.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 0.75,
+      "wheel_deg": -0.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 1,
+      "wheel_deg": -1,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 1.25,
+      "wheel_deg": -1.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 1.5,
+      "wheel_deg": -1.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 1.75,
+      "wheel_deg": -1.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 2,
+      "wheel_deg": -2,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 2.25,
+      "wheel_deg": -2.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 2.5,
+      "wheel_deg": -2.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 2.75,
+      "wheel_deg": -2.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 3,
+      "wheel_deg": -3,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 3.25,
+      "wheel_deg": -3.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 3.5,
+      "wheel_deg": -3.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 3.75,
+      "wheel_deg": -3.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 4,
+      "wheel_deg": -4,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 4.25,
+      "wheel_deg": -4.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 4.5,
+      "wheel_deg": -4.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 4.75,
+      "wheel_deg": -4.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 5,
+      "wheel_deg": -5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 5.25,
+      "wheel_deg": -5.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 5.5,
+      "wheel_deg": -5.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 5.75,
+      "wheel_deg": -5.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 6,
+      "wheel_deg": -6,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 6.25,
+      "wheel_deg": -6.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 6.5,
+      "wheel_deg": -6.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 6.75,
+      "wheel_deg": -6.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 7,
+      "wheel_deg": -7,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 7.25,
+      "wheel_deg": -7.25,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 7.5,
+      "wheel_deg": -7.5,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 7.75,
+      "wheel_deg": -7.75,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    },
+    {
+      "center_distance_mm": 45.1,
+      "motor_deg": 8,
+      "wheel_deg": -8,
+      "positive_overlap_mm3": 0,
+      "kernel_code": 0
+    }
+  ],
+  "scope": "Geometric solid overlap at discrete phases and fixed offsets. No force, wear, tooth contact ratio or measured backlash."
+}

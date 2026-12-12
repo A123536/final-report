@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "verified_plates": 2,
+  "gcode_in_delivery": false,
+  "profile": "220 mm generic PLA, 0.4 nozzle, 0.20 layers",
+  "plates": [
+    {
+      "file": "Front_Drive_Bench_support_01.3mf",
+      "passed": true,
+      "layers": 305,
+      "estimated_time": "5h 25m 42s",
+      "estimated_filament_g": 62.69,
+      "estimated_filament_mm": 21020.13,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "Front_Drive_Bench_support_02.3mf",
+      "passed": true,
+      "layers": 283,
+      "estimated_time": "6h 19m 53s",
+      "estimated_filament_g": 68.65,
+      "estimated_filament_mm": 23016.96,
+      "slicer_diagnostics": []
+    }
+  ]
+}

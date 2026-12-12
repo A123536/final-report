@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Lock_Slider_Pin.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    12,
+    36.7,
+    12
+  ],
+  "scale": "2:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        270,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        270,
+        135
+      ]
+    },
+    "right": {
+      "positionMm": [
+        94,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_Lock_Slider_Pin  |  V5 制造审查图  |  mm",
+    "42CrMo 调质。屈服 ≥700 MPa，验热处理/材质证书。以销轴线 A 和支承肩 B 定位。",
+    "光杆 φ10 -0.025/0。肩面跳动 ≤0.03 A。去毛刺后光杆面 Ra 1.6。",
+    "防脱孔 φ1.50 +0.05/0。沿 X，孔心距出端 1.50 ±0.05。两口去毛刺。",
+    "滑块 12×12，轴向 7.2。侧面距销轴线 ±6，滑动面 Ra 1.6。",
+    "开口销 ISO 1234 1.6×16 为采购候选。按批次图核对腿、环眼及插拔工具包络。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

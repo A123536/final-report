@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Rear_Drive_Wheel_Seat_Trial.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    236,
+    38.2,
+    82.8
+  ],
+  "scale": "1:2",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        270,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        270,
+        135
+      ]
+    },
+    "right": {
+      "positionMm": [
+        94,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_Rear_Drive_Wheel_Seat_Trial  |  V5 制造审查图  |  mm",
+    "7075-T6，屈服 ≥400 MPa，原材状态/批次证书。关键配合面遮蔽处理。",
+    "以轮座轴线 A、端止口 B、臂基准面 C 建系。铰轴至 A 165.00。",
+    "轮承孔 CAD φ19.08。配合待冻结。止口 φ16.70，面跳动 ≤0.03 A。",
+    "锁座 φ20，孔 φ10.20 +0.05/0，中心 X125/Z0，位置度 φ0.10 A|B|C。",
+    "后耳槽 R9.50，宽 4.20 +0.05/0，50°-90°。方向按本件 STEP，CMM 扫描。",
+    "电机孔 6×φ3.25，PCD31。JGB37 止口及拧入深度待实测。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "scope": "PDF format, linework, title block and expected text. Manufacturing sign-off is pending.",
+  "drawings": [
+    {
+      "drawing": "M5_Front_Drive_Stop_Seat",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 7,
+      "missing_notes": [],
+      "linework_paths": 68,
+      "sha256_pdf": "93f07be62e8f2b68f77fd13bdf221b44903f6c4670de8ac85bd23367e3ec7e50",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Front_Opposite_Stop_Seat",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 7,
+      "missing_notes": [],
+      "linework_paths": 40,
+      "sha256_pdf": "c3f56c28686ba66f4beb1aebd183c8ea5e2af9bd24b28dc6c127ecbbeb7ce09a",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_Fixed_Pin",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 28,
+      "sha256_pdf": "5c79ca3437f1a074372967eacf1d71e261ed9ad1fe6a9a754936bf43c8ff9a28",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_Jam_Nut_Keepout",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 3,
+      "missing_notes": [],
+      "linework_paths": 24,
+      "sha256_pdf": "6db7f40d31c5407f1bc2efd1af4f22859c69d2169abce5ee69ffabd239912510",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_M4x20_ISO4762_Core",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 4,
+      "missing_notes": [],
+      "linework_paths": 24,
+      "sha256_pdf": "6f2659ab2bb643990e2e80f9011cb83d486081ead273ee1f49d7551d7ff450e8",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_Strut_Plate",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "FIXED_RECESS"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 6,
+      "missing_notes": [],
+      "linework_paths": 37,
+      "sha256_pdf": "560d576a47fea0a0ba4431b4a81cf4ad08889f8a5b5ebfd78125b204e24060cc",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Stop_Shoulder_Pin_D4",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 19,
+      "sha256_pdf": "f8a0ace3fa7c706090cf9a832d952eb21a739b3955972c2aba704714322c1f91",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_SW7_Through_Socket",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 24,
+      "sha256_pdf": "d0aa1d78f2e38a0487ba9907c76466ea54377e5d1b4b760feb950fef114099b4",
+      "pdf_inspection_passed": true
+    }
+  ]
+}

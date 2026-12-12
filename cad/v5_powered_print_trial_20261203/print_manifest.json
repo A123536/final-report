@@ -1,0 +1,780 @@
+{
+  "bed_mm": [
+    220,
+    220
+  ],
+  "bed_edge_mm": 7,
+  "between_models_mm": 10,
+  "mesh_formats_passed": 36,
+  "parts": [
+    {
+      "part": "R02_6198_Seat_Coupon",
+      "group": "01_Fit_Coupons",
+      "quantity": 1,
+      "supports": false,
+      "orientation": {
+        "up": "+z",
+        "rotation_deg": 0,
+        "size_mm": [
+          74.0,
+          24.0,
+          6.0
+        ],
+        "bed_contact_mm2": 921.9460568750642
+      },
+      "topology": {
+        "vertices": 233,
+        "triangles": 474,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 5531.84324393314
+      },
+      "source_cad_sha256": "a1a410b5010c81c37123b0a4f7d57c50b2a1097271bad76c7e16af4fbfb9c2e2",
+      "file_sha256": {
+        "R02_6198_Seat_Coupon.stl": "f87dbc0ed6c8fce6af0a9205c5e50aea1dd3b64d7b6e3e91d1403ae2d8fc4985",
+        "R02_6198_Seat_Coupon.3mf": "07239a3a874502348b9f84644167bee2f7599ce88dee10cd13b759ded979a0aa"
+      }
+    },
+    {
+      "part": "R02_D_Shaft_Coupon",
+      "group": "01_Fit_Coupons",
+      "quantity": 1,
+      "supports": false,
+      "orientation": {
+        "up": "+z",
+        "rotation_deg": 0,
+        "size_mm": [
+          48.0,
+          20.0,
+          7.0
+        ],
+        "bed_contact_mm2": 802.8696978752049
+      },
+      "topology": {
+        "vertices": 200,
+        "triangles": 408,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 5620.087885126455
+      },
+      "source_cad_sha256": "524db994db23c33458240750cf12de7a7bf09847caf0a605be9fbdc864de725a",
+      "file_sha256": {
+        "R02_D_Shaft_Coupon.stl": "39dc31e624bc9cd3f39e4df3e0cb1f851d4b9128e04ee515af25969a578ed0a5",
+        "R02_D_Shaft_Coupon.3mf": "520e319598902334bed74517db1bf517c3bbd647b77cb921beb757a01853b2c5"
+      }
+    },
+    {
+      "part": "V5_Fit_Coupon_8mm_19mm",
+      "group": "01_Fit_Coupons",
+      "quantity": 1,
+      "supports": false,
+      "orientation": {
+        "up": "+z",
+        "rotation_deg": 0,
+        "size_mm": [
+          124.0,
+          50.0,
+          6.0
+        ],
+        "bed_contact_mm2": 4496.195443043443
+      },
+      "topology": {
+        "vertices": 990,
+        "triangles": 2016,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 26977.505611002125
+      },
+      "source_cad_sha256": "1eb859bb89046fea012ed0084a81cedb78bd3a8279bcacd72015a4fc6a7567f7",
+      "file_sha256": {
+        "V5_Fit_Coupon_8mm_19mm.stl": "71f3032d274dd103eb7b25c482c0ebf1963c776f32427d71188f261c7dbe581e",
+        "V5_Fit_Coupon_8mm_19mm.3mf": "ec545a29cb4f53d77e451b8e2b0364c1fcce9aaa3aa78897c2bb892239167e6f"
+      }
+    },
+    {
+      "part": "R02_Front_Drive_Arm",
+      "group": "02_Powered_Arms",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "+y",
+        "rotation_deg": 31,
+        "size_mm": [
+          177.36192597158183,
+          177.56919966658302,
+          42.5
+        ],
+        "bed_contact_mm2": 957.6997622081187
+      },
+      "topology": {
+        "vertices": 1811,
+        "triangles": 3670,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 31081.833614248375
+      },
+      "source_cad_sha256": "67284e85647498eefb06d3b0e5712b5bde9209bd2ea13d90674d5a4103af00a4",
+      "file_sha256": {
+        "R02_Front_Drive_Arm.stl": "663108ce3ef1c66c3407eac90156d3a06f4910201c118da369fee84fa4e618f7",
+        "R02_Front_Drive_Arm.3mf": "eed617deb7d609c6ef549beda4112b1a6aaeaf17983c954803389f4e3e4d5579"
+      }
+    },
+    {
+      "part": "R02_Front_Opposite_Arm",
+      "group": "02_Powered_Arms",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          190.48873710632324,
+          30.995699882507324,
+          36.25
+        ],
+        "bed_contact_mm2": 179.19464185486567
+      },
+      "topology": {
+        "vertices": 1150,
+        "triangles": 2320,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 24444.526895460796
+      },
+      "source_cad_sha256": "9e518baee77692e9eda7c50299efa614a7e1b4ade640937f55bf2f60f39daf32",
+      "file_sha256": {
+        "R02_Front_Opposite_Arm.stl": "65448aa92a390b9b51283bfb1ba660559b550c48ed16d60c952696d09788f77c",
+        "R02_Front_Opposite_Arm.3mf": "31ad98906a4232f16846c02a6bcf96e18e1fea559df18aa9697c9309ab935495"
+      }
+    },
+    {
+      "part": "R02_Rear_Drive_Arm",
+      "group": "02_Powered_Arms",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "+y",
+        "rotation_deg": 31,
+        "size_mm": [
+          177.36192597158183,
+          177.56919966658302,
+          38.20000076293945
+        ],
+        "bed_contact_mm2": 957.6997622081187
+      },
+      "topology": {
+        "vertices": 1965,
+        "triangles": 3978,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 28291.596728304947
+      },
+      "source_cad_sha256": "f60e3820471b373bcaa36dcd9fb74d2ebb3addba1fba011d6e9422dd7cb855a3",
+      "file_sha256": {
+        "R02_Rear_Drive_Arm.stl": "be16c2f500558066336501fcb37acff56b69d9621530ac4479adac2e9b6d3b56",
+        "R02_Rear_Drive_Arm.3mf": "40b53fa451398c7198ae00b43d465f3cec6dfb19af375f72a726d7a40a437240"
+      }
+    },
+    {
+      "part": "R02_Rear_Opposite_Arm",
+      "group": "02_Powered_Arms",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "+y",
+        "rotation_deg": 0,
+        "size_mm": [
+          190.48873710632324,
+          25.99139976501465,
+          31.200000762939453
+        ],
+        "bed_contact_mm2": 270.50824193452115
+      },
+      "topology": {
+        "vertices": 1473,
+        "triangles": 2970,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 21883.347381352483
+      },
+      "source_cad_sha256": "72a72acb1d4890305a0beb4bb52fb7f4c6d828902a420776d651d47d04148c69",
+      "file_sha256": {
+        "R02_Rear_Opposite_Arm.stl": "c978f966b9da3f255a92199e0879e80e45c81f52d7202900d019182c0a7ea3d4",
+        "R02_Rear_Opposite_Arm.3mf": "d11de36a2c4cf52b489ad88f7057cfa7275b12e7e5dc4a787ac46afa5ab54123"
+      }
+    },
+    {
+      "part": "R02_D60_Powered_D_Bore_Wheel",
+      "group": "03_Wheels_and_Sleeves",
+      "quantity": 2,
+      "supports": true,
+      "orientation": {
+        "up": "+z",
+        "rotation_deg": 0,
+        "size_mm": [
+          60.0,
+          59.978736877441406,
+          32.0
+        ],
+        "bed_contact_mm2": 200.87783056388022
+      },
+      "topology": {
+        "vertices": 611,
+        "triangles": 1238,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 44680.85159738474
+      },
+      "source_cad_sha256": "d6286d9dd7ae880f8e2c5282ce091e38dccc934de111a9ba70bb427f301889d4",
+      "file_sha256": {
+        "R02_D60_Powered_D_Bore_Wheel.stl": "493c0744362dc93a3263f2956b067817dbcc793c2e2e5b639c52ba5d29a967eb",
+        "R02_D60_Powered_D_Bore_Wheel.3mf": "f92647f1e7ce252bb1b61e93fe0127c823f7cb92e12c56214743ec962b69f05f"
+      }
+    },
+    {
+      "part": "R02_D60_Passive_Bearing_Wheel",
+      "group": "03_Wheels_and_Sleeves",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "+z",
+        "rotation_deg": 0,
+        "size_mm": [
+          60.0,
+          59.978736877441406,
+          28.0
+        ],
+        "bed_contact_mm2": 1216.149880038256
+      },
+      "topology": {
+        "vertices": 922,
+        "triangles": 1860,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 38061.63538333462
+      },
+      "source_cad_sha256": "c7ca91df9a0c0ae09a4d1659665dfd71c954973f6647f52e36cd631c737bf08e",
+      "file_sha256": {
+        "R02_D60_Passive_Bearing_Wheel.stl": "bfbd580f50112d67cde1bcacdbd34154c890ea129d8e05f42fd7645845699575",
+        "R02_D60_Passive_Bearing_Wheel.3mf": "984982f6874879e0a58d9d2bd4beb878031f2dadffa351d873df77a8bdd20db1"
+      }
+    },
+    {
+      "part": "V3_SpringGuide_OD21p8",
+      "group": "03_Wheels_and_Sleeves",
+      "quantity": 2,
+      "supports": false,
+      "orientation": {
+        "up": "+z",
+        "rotation_deg": 0,
+        "size_mm": [
+          21.80000114440918,
+          21.763118743896484,
+          25.0
+        ],
+        "bed_contact_mm2": 321.12329898247276
+      },
+      "topology": {
+        "vertices": 183,
+        "triangles": 366,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 8028.1242348120595
+      },
+      "source_cad_sha256": "1c959ab40737b1051500129814c3932ec5d8ab8fb1c81437d3de1c6678234d7f",
+      "file_sha256": {
+        "V3_SpringGuide_OD21p8.stl": "e19e460449154459880ba8c332a055e01924edf22b6b670df961dba8d128f377",
+        "V3_SpringGuide_OD21p8.3mf": "11bc753648d83455297bff328412ea85a60e8b31a4e8d31b3eb1ccafe1014b5f"
+      }
+    },
+    {
+      "part": "R02_Rigid_Link_ID150",
+      "group": "04_Rigid_Link_ID150",
+      "quantity": 1,
+      "supports": false,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          90.78146934509277,
+          22.96034049987793,
+          6.000003814697266
+        ],
+        "bed_contact_mm2": 1309.563113569182
+      },
+      "topology": {
+        "vertices": 420,
+        "triangles": 844,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 7650.483082204703
+      },
+      "source_cad_sha256": "736ea38fb942f9298573d04cc9cb7763e8eeceab9b016c2acc956abb39b4b449",
+      "file_sha256": {
+        "R02_Rigid_Link_ID150.stl": "f5e098503c407a40a59f2ebaa6d482e149f6bc700b5e62b4787415aae238512d",
+        "R02_Rigid_Link_ID150.3mf": "db4ff7db8053a79a10f93058a78ff2c10b9bb9422085f521fab78bdcfe53bb59"
+      }
+    },
+    {
+      "part": "V5_Rail_Cover_Print",
+      "group": "05_Sensor_and_Harness",
+      "quantity": 4,
+      "supports": false,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          76.0,
+          19.0,
+          8.800000190734863
+        ],
+        "bed_contact_mm2": 1434.9643710682265
+      },
+      "topology": {
+        "vertices": 90,
+        "triangles": 180,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 3108.197418096541
+      },
+      "source_cad_sha256": "d3a4906a73201debd6ed79ff95334003b98d3d954125e446946c366b25ce0786",
+      "file_sha256": {
+        "V5_Rail_Cover_Print.stl": "23f01e99a8fa7ad33e9332171346574979fbd21b0068f9dd0737c6a8e0b0fd40",
+        "V5_Rail_Cover_Print.3mf": "3f721679d63b981b003172bc540c06e8d87f519cb2b7a26857ab4d34c875570b"
+      }
+    },
+    {
+      "part": "V4_Sensor_Front_Clip_RaisedSeat",
+      "group": "05_Sensor_and_Harness",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          15.850006103515625,
+          13.25,
+          14.800003051757812
+        ],
+        "bed_contact_mm2": 70.31739092545558
+      },
+      "topology": {
+        "vertices": 376,
+        "triangles": 760,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 401.4171295985335
+      },
+      "source_cad_sha256": "4d0cba318e06f089d1ff3cfb67d2183c19a5d7593bd4c9d153f07987f9d833f6",
+      "file_sha256": {
+        "V4_Sensor_Front_Clip_RaisedSeat.stl": "54c0260668ccedc34b359f799a83ce614716e179558a5414df739255b324ce93",
+        "V4_Sensor_Front_Clip_RaisedSeat.3mf": "20e4a12672e16471c29df93b4c4715095ec9f92ed8fae442e8faae56e609e522"
+      }
+    },
+    {
+      "part": "JointSensor_Rear_MagnetClip_Clamped_PA12",
+      "group": "05_Sensor_and_Harness",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          24.336334228515625,
+          13.25,
+          6.900001525878906
+        ],
+        "bed_contact_mm2": 21.142740338809517
+      },
+      "topology": {
+        "vertices": 349,
+        "triangles": 698,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 235.12040739851687
+      },
+      "source_cad_sha256": "ea5353105a11a1c59706b843aa5ff9750af085c7c3bfff0a0bf1e27f4fd66789",
+      "file_sha256": {
+        "JointSensor_Rear_MagnetClip_Clamped_PA12.stl": "4e4ba22a2006d639358f0755001548c06153dcb4e93b3434394e05bbf583257e",
+        "JointSensor_Rear_MagnetClip_Clamped_PA12.3mf": "0a4a7347b5fd73ddc0f5ee2960c487edefed48451ac6c5bddc57c5453a7f51a3"
+      }
+    },
+    {
+      "part": "M5_External_Cable_Saddle_Test_Envelope",
+      "group": "05_Sensor_and_Harness",
+      "quantity": 1,
+      "supports": true,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          24.0,
+          16.0,
+          7.699999988079071
+        ],
+        "bed_contact_mm2": 252.92573259428565
+      },
+      "topology": {
+        "vertices": 238,
+        "triangles": 480,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 1700.9013574989467
+      },
+      "source_cad_sha256": "06782c0a3522e99a17a8d0c9449ba15f4d8b7728fd897a3972912b9bd039a4f8",
+      "file_sha256": {
+        "M5_External_Cable_Saddle_Test_Envelope.stl": "1de4353767a9acb127dd149dc08470070c53e83ecb9d0ed6831e29f126dcca2a",
+        "M5_External_Cable_Saddle_Test_Envelope.3mf": "aa1a736d684d398d5983b0dc3fc20fc350160059140d4995b49363f8e690060d"
+      }
+    },
+    {
+      "part": "M5_SPI_Soft_Line_Clip_Test_Envelope",
+      "group": "05_Sensor_and_Harness",
+      "quantity": 2,
+      "supports": false,
+      "orientation": {
+        "up": "+y",
+        "rotation_deg": 0,
+        "size_mm": [
+          14.0,
+          8.0,
+          3.0
+        ],
+        "bed_contact_mm2": 102.96348809466674
+      },
+      "topology": {
+        "vertices": 123,
+        "triangles": 246,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 296.3821582432905
+      },
+      "source_cad_sha256": "3d180734aaced66c33576e0c5bdd10f685bba739a2942dca37bea8b16f8f7581",
+      "file_sha256": {
+        "M5_SPI_Soft_Line_Clip_Test_Envelope.stl": "b4e34a11e577f4f2cc4da59197776d3fdb888692360af334b3cec28250550d4f",
+        "M5_SPI_Soft_Line_Clip_Test_Envelope.3mf": "3722464a32479232f1497ee05c31cf623f4755d7a164bf9b44be7a7269e0f0ec"
+      }
+    },
+    {
+      "part": "R02_Rigid_Link_ID140",
+      "group": "06_Optional_ID140_Link",
+      "quantity": 1,
+      "supports": false,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          93.6262035369873,
+          22.96034049987793,
+          6.000003814697266
+        ],
+        "bed_contact_mm2": 1349.3894617765309
+      },
+      "topology": {
+        "vertices": 420,
+        "triangles": 844,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 7889.441251189729
+      },
+      "source_cad_sha256": "7dc30c71e49adcef662490ae525dad52ab5c9e792247d8bff7d01ebf0967206f",
+      "file_sha256": {
+        "R02_Rigid_Link_ID140.stl": "a474227fa165c68a10432698e8b1c9ed396055bd7f654041494a848f849982f7",
+        "R02_Rigid_Link_ID140.3mf": "5e4fb8992d37bc98e6ca0a1069c6175144e426e400d33edeca8ea6608fe56970"
+      }
+    },
+    {
+      "part": "R02_Rigid_Link_ID160",
+      "group": "07_Optional_ID160_Link",
+      "quantity": 1,
+      "supports": false,
+      "orientation": {
+        "up": "-y",
+        "rotation_deg": 0,
+        "size_mm": [
+          87.44351768493652,
+          22.96034049987793,
+          6.000003814697266
+        ],
+        "bed_contact_mm2": 1262.8318283473131
+      },
+      "topology": {
+        "vertices": 420,
+        "triangles": 844,
+        "connected_components": 1,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "signed_volume_mm3": 7370.0951498658715
+      },
+      "source_cad_sha256": "42043b63794c2173caec7f3726de5729f8714516ef1cc167ec08d6bb97346753",
+      "file_sha256": {
+        "R02_Rigid_Link_ID160.stl": "87c85239e9dd12c8a32204532d797bc065283621ca817db37e9be47e2479a8e0",
+        "R02_Rigid_Link_ID160.3mf": "64ddfb19e8884044886eb67ea444c7f8e19fc47417d8d5c56c421abf79121498"
+      }
+    }
+  ],
+  "plates": [
+    {
+      "file": "01_Fit_Coupons_plain_01.3mf",
+      "supports": false,
+      "sha256": "2fdc4d63bbca290917dceaa7c684c7acab00b464d67323bdb909336b7b81b59f",
+      "placements": [
+        {
+          "part": "V5_Fit_Coupon_8mm_19mm",
+          "x": 7,
+          "y": 7,
+          "width": 124.0,
+          "depth": 50.0
+        },
+        {
+          "part": "R02_6198_Seat_Coupon",
+          "x": 7,
+          "y": 67.0,
+          "width": 74.0,
+          "depth": 24.0
+        },
+        {
+          "part": "R02_D_Shaft_Coupon",
+          "x": 141.0,
+          "y": 7,
+          "width": 48.0,
+          "depth": 20.0
+        }
+      ]
+    },
+    {
+      "file": "02_Powered_Arms_support_01.3mf",
+      "supports": true,
+      "sha256": "a3400882fb1cc0ff308566bfea67223ba0a138ac2585a3bb1f695584373df211",
+      "placements": [
+        {
+          "part": "R02_Front_Drive_Arm",
+          "x": 7,
+          "y": 7,
+          "width": 177.36192597158183,
+          "depth": 177.56919966658302
+        }
+      ]
+    },
+    {
+      "file": "02_Powered_Arms_support_02.3mf",
+      "supports": true,
+      "sha256": "e58af9ccd6ae3631b8abf8df3d139580e1680bdebebef5aa4213057327daa631",
+      "placements": [
+        {
+          "part": "R02_Rear_Drive_Arm",
+          "x": 7,
+          "y": 7,
+          "width": 177.36192597158183,
+          "depth": 177.56919966658302
+        }
+      ]
+    },
+    {
+      "file": "02_Powered_Arms_support_03.3mf",
+      "supports": true,
+      "sha256": "81881085f60188330597b424e29414576ef8a428d06f83c32df470ed3f63121d",
+      "placements": [
+        {
+          "part": "R02_Front_Opposite_Arm",
+          "x": 7,
+          "y": 7,
+          "width": 190.48873710632324,
+          "depth": 30.995699882507324
+        },
+        {
+          "part": "R02_Rear_Opposite_Arm",
+          "x": 7,
+          "y": 47.995699882507324,
+          "width": 190.48873710632324,
+          "depth": 25.99139976501465
+        }
+      ]
+    },
+    {
+      "file": "03_Wheels_and_Sleeves_plain_01.3mf",
+      "supports": false,
+      "sha256": "52ae9e7c10bf87510d2c1bb40db01a9934488f6ca4469f3f7e6409817861c3dd",
+      "placements": [
+        {
+          "part": "V3_SpringGuide_OD21p8",
+          "x": 7,
+          "y": 7,
+          "width": 21.80000114440918,
+          "depth": 21.763118743896484
+        },
+        {
+          "part": "V3_SpringGuide_OD21p8",
+          "x": 38.80000114440918,
+          "y": 7,
+          "width": 21.80000114440918,
+          "depth": 21.763118743896484
+        }
+      ]
+    },
+    {
+      "file": "03_Wheels_and_Sleeves_support_01.3mf",
+      "supports": true,
+      "sha256": "1efaab334967f4741f9efc3785b5580c4822ebec8fb1ba0f115591cd60b8ca30",
+      "placements": [
+        {
+          "part": "R02_D60_Passive_Bearing_Wheel",
+          "x": 7,
+          "y": 7,
+          "width": 60.0,
+          "depth": 59.978736877441406
+        },
+        {
+          "part": "R02_D60_Powered_D_Bore_Wheel",
+          "x": 77.0,
+          "y": 7,
+          "width": 60.0,
+          "depth": 59.978736877441406
+        },
+        {
+          "part": "R02_D60_Powered_D_Bore_Wheel",
+          "x": 147.0,
+          "y": 7,
+          "width": 60.0,
+          "depth": 59.978736877441406
+        }
+      ]
+    },
+    {
+      "file": "04_Rigid_Link_ID150_plain_01.3mf",
+      "supports": false,
+      "sha256": "cb5fd7534c63ef219231cd4fa6056b0a0e10f683f50fc08592694940d5fbad57",
+      "placements": [
+        {
+          "part": "R02_Rigid_Link_ID150",
+          "x": 7,
+          "y": 7,
+          "width": 90.78146934509277,
+          "depth": 22.96034049987793
+        }
+      ]
+    },
+    {
+      "file": "05_Sensor_and_Harness_plain_01.3mf",
+      "supports": false,
+      "sha256": "577d1e1b788c08597d46c2b75e5f7e69480e4d113f107c2f97fd67ab2aa7e109",
+      "placements": [
+        {
+          "part": "V5_Rail_Cover_Print",
+          "x": 7,
+          "y": 7,
+          "width": 76.0,
+          "depth": 19.0
+        },
+        {
+          "part": "V5_Rail_Cover_Print",
+          "x": 93.0,
+          "y": 7,
+          "width": 76.0,
+          "depth": 19.0
+        },
+        {
+          "part": "V5_Rail_Cover_Print",
+          "x": 7,
+          "y": 36.0,
+          "width": 76.0,
+          "depth": 19.0
+        },
+        {
+          "part": "V5_Rail_Cover_Print",
+          "x": 93.0,
+          "y": 36.0,
+          "width": 76.0,
+          "depth": 19.0
+        },
+        {
+          "part": "M5_SPI_Soft_Line_Clip_Test_Envelope",
+          "x": 179.0,
+          "y": 7,
+          "width": 14.0,
+          "depth": 8.0
+        },
+        {
+          "part": "M5_SPI_Soft_Line_Clip_Test_Envelope",
+          "x": 179.0,
+          "y": 36.0,
+          "width": 14.0,
+          "depth": 8.0
+        }
+      ]
+    },
+    {
+      "file": "05_Sensor_and_Harness_support_01.3mf",
+      "supports": true,
+      "sha256": "5669ae28676dd4463ad9a4ed6fe6e6866496f5157943d8cb1b45bfffe421365a",
+      "placements": [
+        {
+          "part": "M5_External_Cable_Saddle_Test_Envelope",
+          "x": 7,
+          "y": 7,
+          "width": 24.0,
+          "depth": 16.0
+        },
+        {
+          "part": "JointSensor_Rear_MagnetClip_Clamped_PA12",
+          "x": 41.0,
+          "y": 7,
+          "width": 24.336334228515625,
+          "depth": 13.25
+        },
+        {
+          "part": "V4_Sensor_Front_Clip_RaisedSeat",
+          "x": 75.33633422851562,
+          "y": 7,
+          "width": 15.850006103515625,
+          "depth": 13.25
+        }
+      ]
+    },
+    {
+      "file": "06_Optional_ID140_Link_plain_01.3mf",
+      "supports": false,
+      "sha256": "f4ec67993265554042330f15dde282cab43d9c902f3ef8792b406338e479ad02",
+      "placements": [
+        {
+          "part": "R02_Rigid_Link_ID140",
+          "x": 7,
+          "y": 7,
+          "width": 93.6262035369873,
+          "depth": 22.96034049987793
+        }
+      ]
+    },
+    {
+      "file": "07_Optional_ID160_Link_plain_01.3mf",
+      "supports": false,
+      "sha256": "7f73ee05c48a59757e22c8c6c9c0c876bd4b005d03e3c18381201267238fa2fc",
+      "placements": [
+        {
+          "part": "R02_Rigid_Link_ID160",
+          "x": 7,
+          "y": 7,
+          "width": 87.44351768493652,
+          "depth": 22.96034049987793
+        }
+      ]
+    }
+  ]
+}

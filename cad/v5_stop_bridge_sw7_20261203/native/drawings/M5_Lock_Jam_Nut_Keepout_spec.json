@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Lock_Jam_Nut_Keepout.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    2,
+    7,
+    8.083
+  ],
+  "scale": "5:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        265,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        265,
+        124
+      ]
+    },
+    "right": {
+      "positionMm": [
+        70,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_Lock_Jam_Nut_Keepout  |  V5 外桥与导入套筒审查图  |  mm",
+    "M4×0.7-6H 薄型锁母。候选 SW7.00，厚 2.00。",
+    "批次件测对边、对角、厚度及啮合。用套筒比对实际空行程。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

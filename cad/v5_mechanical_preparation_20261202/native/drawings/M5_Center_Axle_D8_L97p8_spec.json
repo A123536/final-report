@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Center_Axle_D8_L97p8.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    8,
+    8,
+    97.8
+  ],
+  "scale": "1:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        270,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        270,
+        135
+      ]
+    },
+    "right": {
+      "positionMm": [
+        94,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "AXLE_D",
+      "kind": "diameter",
+      "view": "front",
+      "valueMm": 8,
+      "positionMm": [
+        304,
+        224
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          0,
+          52
+        ],
+        "radiusMm": 4.0
+      }
+    },
+    {
+      "id": "AXLE_L",
+      "kind": "overall",
+      "view": "right",
+      "valueMm": 97.8,
+      "positionMm": [
+        94,
+        177
+      ],
+      "axis": "horizontal",
+      "targets": [
+        {
+          "kind": "circle",
+          "centerMm": [
+            0,
+            0,
+            -45.8
+          ],
+          "radiusMm": 4
+        },
+        {
+          "kind": "circle",
+          "centerMm": [
+            0,
+            0,
+            52
+          ],
+          "radiusMm": 4
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "M5_Center_Axle_D8_L97p8  |  V5 制造审查图  |  mm",
+    "调质钢候选，材料、磁场影响和环槽后强度待确认。φ8 按实测轴承冻结。",
+    "定位凹孔 φ2.10 +0.03/0，深 1.25 ±0.05，局部 Z48.20 沿负 X 侧。",
+    "凹孔距装配负 Y 端 3.80 ±0.03，配 ISO 4028 M3×4 的实测圆柱端。",
+    "装配正 Y 端短 0.45。标定端向，检验与磁杯最小间隙及铰耳支承长度。",
+    "两内圈挡圈槽中心局部 Z=±14.13，CAD 槽径 7.20/宽 0.66 待选型。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "verified_plates": 15,
+  "gcode_in_delivery": false,
+  "profile": "220 mm generic PLA, 0.4 nozzle, 0.20 layers",
+  "plates": [
+    {
+      "file": "01_Coupons_plain_01.3mf",
+      "passed": true,
+      "layers": 30,
+      "estimated_time": "3h 13m 20s",
+      "estimated_filament_g": 27.27,
+      "estimated_filament_mm": 9144.57,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "02_Hinge_support_01.3mf",
+      "passed": true,
+      "layers": 314,
+      "estimated_time": "4h 23m 28s",
+      "estimated_filament_g": 41.65,
+      "estimated_filament_mm": 13964.95,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "03_Lock_plain_01.3mf",
+      "passed": true,
+      "layers": 140,
+      "estimated_time": "2h 33m 32s",
+      "estimated_filament_g": 21.61,
+      "estimated_filament_mm": 7244.19,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "03_Lock_support_01.3mf",
+      "passed": true,
+      "layers": 338,
+      "estimated_time": "2h 1m 15s",
+      "estimated_filament_g": 14.73,
+      "estimated_filament_mm": 4940.07,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "04_Full_Arms_support_01.3mf",
+      "passed": true,
+      "layers": 305,
+      "estimated_time": "5h 27m 40s",
+      "estimated_filament_g": 62.89,
+      "estimated_filament_mm": 21087.31,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "04_Full_Arms_support_02.3mf",
+      "passed": true,
+      "layers": 263,
+      "estimated_time": "4h 55m 9s",
+      "estimated_filament_g": 58.35,
+      "estimated_filament_mm": 19563.09,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "04_Full_Arms_support_03.3mf",
+      "passed": true,
+      "layers": 317,
+      "estimated_time": "5h 42m 56s",
+      "estimated_filament_g": 62.83,
+      "estimated_filament_mm": 21066.1,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "05_Wheels_plain_01.3mf",
+      "passed": true,
+      "layers": 140,
+      "estimated_time": "3h 36m 23s",
+      "estimated_filament_g": 36.09,
+      "estimated_filament_mm": 12101.56,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "05_Wheels_support_01.3mf",
+      "passed": true,
+      "layers": 179,
+      "estimated_time": "6h 38m 55s",
+      "estimated_filament_g": 72.09,
+      "estimated_filament_mm": 24172.13,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "06_Gauge_ID150_plain_01.3mf",
+      "passed": true,
+      "layers": 40,
+      "estimated_time": "1h 52m 47s",
+      "estimated_filament_g": 19.73,
+      "estimated_filament_mm": 6615.99,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "07_Gauge_ID140_plain_01.3mf",
+      "passed": true,
+      "layers": 40,
+      "estimated_time": "1h 46m 2s",
+      "estimated_filament_g": 18.43,
+      "estimated_filament_mm": 6178.93,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "08_Gauge_ID160_plain_01.3mf",
+      "passed": true,
+      "layers": 40,
+      "estimated_time": "2h 0m 20s",
+      "estimated_filament_g": 21.01,
+      "estimated_filament_mm": 7043.64,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "09_Gear_Bench_plain_01.3mf",
+      "passed": true,
+      "layers": 40,
+      "estimated_time": "2h 12m 29s",
+      "estimated_filament_g": 19.77,
+      "estimated_filament_mm": 6627.54,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "10_Accessories_plain_01.3mf",
+      "passed": true,
+      "layers": 80,
+      "estimated_time": "2h 28m 32s",
+      "estimated_filament_g": 18.4,
+      "estimated_filament_mm": 6167.58,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "10_Accessories_support_01.3mf",
+      "passed": true,
+      "layers": 111,
+      "estimated_time": "33m 14s",
+      "estimated_filament_g": 4.42,
+      "estimated_filament_mm": 1483.59,
+      "slicer_diagnostics": []
+    }
+  ]
+}

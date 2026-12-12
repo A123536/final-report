@@ -1,0 +1,44 @@
+{
+  "source": "R02",
+  "bed_mm": [
+    220,
+    220
+  ],
+  "plates": [
+    {
+      "file": "Front_Drive_Bench_support_01.3mf",
+      "supports": true,
+      "sha256": "4b529de066a2918981cb92a58192e0eead825dc242933237efcd767e6fa61eff",
+      "placements": [
+        {
+          "part": "R02_Front_Drive_Arm",
+          "x": 7,
+          "y": 7,
+          "width": 177.36192597158183,
+          "depth": 177.56919966658302
+        }
+      ]
+    },
+    {
+      "file": "Front_Drive_Bench_support_02.3mf",
+      "supports": true,
+      "sha256": "1f574de08f953bacfe69f22807d107c4d332ae0fc0cea3c016e0cef97872941f",
+      "placements": [
+        {
+          "part": "R02_D60_Powered_D_Bore_Wheel",
+          "x": 7,
+          "y": 7,
+          "width": 60.0,
+          "depth": 59.978736877441406
+        },
+        {
+          "part": "R02_Front_Opposite_Arm",
+          "x": 7,
+          "y": 76.9787368774414,
+          "width": 190.48873710632324,
+          "depth": 30.995699882507324
+        }
+      ]
+    }
+  ]
+}

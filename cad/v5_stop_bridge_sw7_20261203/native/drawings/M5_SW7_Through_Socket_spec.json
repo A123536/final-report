@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_SW7_Through_Socket.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    320,
+    9,
+    9
+  ],
+  "scale": "1:2",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {},
+    "top": {},
+    "right": {}
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_SW7_Through_Socket  |  V5 外桥与导入套筒审查图  |  mm",
+    "薄壁贯通套筒，外圆 φ9.00±0.03，总长 320，通孔 φ7.10±0.03。",
+    "工作端 SW7.14±0.03 六角孔深 2.20。管外端 SW8 双扁位长 12。",
+    "热处理钢候选。测薄壁、跳动与扭矩。先按 1 N·m 工装载荷试验。",
+    "从管口同轴导入。3 mm 内六角通过套筒中心向缩头螺钉施力。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

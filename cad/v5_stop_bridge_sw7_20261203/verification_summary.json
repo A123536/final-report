@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "independently_reopened_native_assemblies": 15,
+  "independently_reopened_native_drawings": 8,
+  "fixed_poses": 4,
+  "standalone_lock_samples": 5,
+  "installed_lock_samples": 5,
+  "rigid_motion_samples": 81,
+  "mates": 83,
+  "maximum_hinge_alignment_error_mm": 9.081614569294321e-13,
+  "tool_access_conditions": 6,
+  "tool_profiles_per_condition": 7,
+  "insertion_axial_gap_from_drive_flats_to_pipe_mouth_mm": 49.30231148146598,
+  "verified_native_drawing_pdfs": 8,
+  "manufacturing_release": false,
+  "spring_loaded_release": false
+}

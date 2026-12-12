@@ -75,7 +75,8 @@ namespace VPipeRobotSolidWorks
                         local_box_m=localBoxes[refpath],
                         box_m=c.GetBox(false,false),fixed_component=c.IsFixed() });
                 }
-                if(pipe==null)throw new InvalidOperationException("Test pipe missing");
+                if(pipe==null && Array.IndexOf(args,"--no-pipe")<0)
+                    throw new InvalidOperationException("Test pipe missing");
                 manager=assembly.InterferenceDetectionManager;
                 manager.TreatCoincidenceAsInterference=false;
                 manager.IgnoreHiddenBodies=false;
@@ -99,9 +100,9 @@ namespace VPipeRobotSolidWorks
                 File.WriteAllText(prefix+"_audit.json",json.Serialize(new {assembly=Path.GetFileName(path),
                     open_warning=w,rebuild_passed=true,component_count=components.Count,components=components,interferences=hits}));
                 Console.WriteLine("COMPONENTS="+components.Count+" INTERFERENCES="+hits.Count);
-                if(args.Length>1 && args[1]=="--views")
+                if(Array.IndexOf(args,"--views")>=0)
                 {
-                    pipe.Visible=0;
+                    if(pipe!=null)pipe.Visible=0;
                     model.ClearSelection2(true);
                     foreach (int view in new[]{7,1,5,4})
                     {

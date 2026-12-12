@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "native_poses": [
+    {
+      "assembly": "R02_Powered_ID140.SLDASM",
+      "rebuild_passed": true,
+      "components": 107,
+      "coil_spring_count": 0,
+      "native_interferences": 0,
+      "gear_centres_mm": [
+        45.00000000000001,
+        45.00000000000001
+      ],
+      "joint_angle_deg": 124.22906905120628,
+      "anchor_span_mm": 70.71074431203078
+    },
+    {
+      "assembly": "R02_Powered_ID150.SLDASM",
+      "rebuild_passed": true,
+      "components": 107,
+      "coil_spring_count": 0,
+      "native_interferences": 0,
+      "gear_centres_mm": [
+        45.00000000000001,
+        45.00000000000001
+      ],
+      "joint_angle_deg": 116.05992170450224,
+      "anchor_span_mm": 67.8660066564164
+    },
+    {
+      "assembly": "R02_Powered_ID160.SLDASM",
+      "rebuild_passed": true,
+      "components": 107,
+      "coil_spring_count": 0,
+      "native_interferences": 0,
+      "gear_centres_mm": [
+        45.0,
+        45.0
+      ],
+      "joint_angle_deg": 107.53026122370662,
+      "anchor_span_mm": 64.52805828826811
+    },
+    {
+      "assembly": "R02_Powered_Insertion.SLDASM",
+      "rebuild_passed": true,
+      "components": 109,
+      "coil_spring_count": 0,
+      "native_interferences": 0,
+      "gear_centres_mm": [
+        45.0,
+        45.0
+      ],
+      "joint_angle_deg": 130.0,
+      "anchor_span_mm": 72.50462296293199
+    }
+  ],
+  "independently_reopened": 4,
+  "native_file_count": 65,
+  "mesh_files_verified": 36,
+  "sliced_plates": 11,
+  "physical_powered_test_performed": false
+}

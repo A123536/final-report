@@ -15,6 +15,11 @@ namespace VPipeRobotSolidWorks
         private static readonly List<object> mates = new List<object>();
 
         private static string FileOf(Component2 c) { return Path.GetFileName(c.GetPathName()); }
+        private static bool RailIs(Component2 c, string side)
+        {
+            string name=FileOf(c);
+            return new[]{"V4_","V5_","M5_"}.Any(prefix=>name.StartsWith(prefix+side+"_"));
+        }
         private static void Float(Component2 c)
         {
             model.ClearSelection2(true);
@@ -100,8 +105,8 @@ namespace VPipeRobotSolidWorks
                         if(c.GetSuppression()!=0)throw new InvalidOperationException("Suppression "+c.Name2);
                     }
                 var active=all.Where(c=>c.GetSuppression()!=0).ToArray();
-                var front=active.Single(c=>FileOf(c).StartsWith("V4_Front_Opposite_Rail") || FileOf(c).StartsWith("V5_Front_Opposite_Rail"));
-                var rear=active.Single(c=>FileOf(c).StartsWith("V4_Rear_Drive_Rail") || FileOf(c).StartsWith("V5_Rear_Drive_Rail"));
+                var front=active.Single(c=>RailIs(c,"Front_Opposite"));
+                var rear=active.Single(c=>RailIs(c,"Rear_Drive"));
                 Func<string,Component2[]> byFile=p=>active.Where(c=>FileOf(c).StartsWith(p)).ToArray();
                 var wheels=byFile("V3_DrivenWheel");
                 var motorGears=byFile("Motor_Output");
@@ -120,7 +125,7 @@ namespace VPipeRobotSolidWorks
                 foreach(Component2 gear in motorGears)
                 {
                     double side=((double[])gear.Transform2.ArrayData)[9];
-                    Component2 rail=side>0?active.Single(c=>FileOf(c).StartsWith("V4_Front_Drive") || FileOf(c).StartsWith("V5_Front_Drive")):rear;
+                    Component2 rail=side>0?active.Single(c=>RailIs(c,"Front_Drive")):rear;
                     Cylinders(gear,3,rail,6.125,1,"Motor_axis_"+side);
                     Planes(Plane(gear,"Front Plane","前视基准面"),Plane(rail,"Top Plane","上视基准面"),5,"Motor_axial_"+side,.008);
                 }

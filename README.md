@@ -4,6 +4,10 @@
 
 2026-11-29 的最新试制工作见 [V5 样机交付说明](cad/print_prototype_20261129/README.md)：可调装管锁定机构、首批 STL/3MF、验证记录、剩余工作和 [STM32F411 固件](firmware/Final_project5/README.md)。视觉模块暂缓，控制板可外置。历史选定模型作为下述归档基线保留。
 
+Board1 Rev C 的四边出线、散热和电源托板见 [V5 外置控制盒](cad/v5_control_box_revc_20261203/README.md)。
+
+双电机、无扭簧的初版试制件和低速测试步骤见 [V5 带动力 R02](cad/v5_powered_print_trial_20261203/README.md)。
+
 ## 当前采用版本
 
 2026-11-03 按用户指定，将 **2026-10-13 的三维模型交付包**设为当前最新版。这里的“最新版”指当前选定基线，不按文件日期排序。

@@ -1,0 +1,283 @@
+{
+  "passed": true,
+  "scope": "PDF format, linework, title block and expected text. Manufacturing sign-off is pending.",
+  "drawings": [
+    {
+      "drawing": "Gear45_Motor_D6D_Centered",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 19,
+      "sha256_pdf": "831a45f94c246b56abe4608c8f3eeb4e6b653fc7b95e2884ed20e4165c025899",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Brass_Magnet_Cap_Thick_Option",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "OD",
+        "LIP_OPENING"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 36,
+      "sha256_pdf": "c84fa3c2d88e2a7bff5be82c40cd2bd544f077c75df12f4e67267aaa9c7ccb65",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Center_Axle_D8_L97p8",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "AXLE_D",
+        "AXLE_L"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 6,
+      "missing_notes": [],
+      "linework_paths": 38,
+      "sha256_pdf": "342deca267e0849d7206e896dc737a0b390835431cf117ce895a6f3fdbabc8e4",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Drive_Hub_D18_Keyed",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "BORE_CAD"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 4,
+      "missing_notes": [],
+      "linework_paths": 27,
+      "sha256_pdf": "af71e7036797269dcb2c5e188fe91d2e1f23532b821cf81f53ac9dde04b089a7",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Drive_Shaft_D8_L74_Keyed",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "JOURNAL_NOMINAL",
+        "SHAFT_LENGTH"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 6,
+      "missing_notes": [],
+      "linework_paths": 34,
+      "sha256_pdf": "2acba8594b7b8e7eea25a9e65f5495d9fa1d3def023ecf937c53f431da93023f",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Front_Drive_Wheel_Seat_Trial",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 7,
+      "missing_notes": [],
+      "linework_paths": 68,
+      "sha256_pdf": "34489e26cc25e87d5ff01e61a2ec21b131d846be5dda59eedfd8ad9c8bd11f98",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Front_Opposite_Wheel_Seat_Trial",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 7,
+      "missing_notes": [],
+      "linework_paths": 40,
+      "sha256_pdf": "cce6b2c9b1d77fe08041fd52a087c0f8c69cdf6cc8a6c69ceac45f74c01227a1",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_Fixed_Pin",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 6,
+      "missing_notes": [],
+      "linework_paths": 28,
+      "sha256_pdf": "830e458f4792fe3968628c774e843b4702d94d77dcf3d7cf4d65818ea5edea75",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_Slider_Pin",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 6,
+      "missing_notes": [],
+      "linework_paths": 24,
+      "sha256_pdf": "5688f75e9832a0f899b776ccbe792e291e56bd68953579f1d53877bcd64fd263",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_Spacer",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 4,
+      "missing_notes": [],
+      "linework_paths": 24,
+      "sha256_pdf": "c8bdb4aa65dd9c061f2030f6e9a45b8618b3663cf699cf43e897be4df2da375f",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Lock_Strut_Plate",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "FIXED_HOLE"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 37,
+      "sha256_pdf": "9026bc817c91c9ed3997c7af5fc92f8ccc1e0648ce3b5234127223b483e20b3d",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Passive_Hub_D24_Two_Seats",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "BEARING_SEAT_CAD"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 31,
+      "sha256_pdf": "889d0f48608fddb653c6dea593046fc3d252f45625b42e698d1615d66f9f9992",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Rear_Drive_Wheel_Seat_Trial",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 7,
+      "missing_notes": [],
+      "linework_paths": 64,
+      "sha256_pdf": "733fe8fb2ea3fe6cce656d51b41ba29d062bf3957d0ecbbd3c0b38a3b7863dce",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Rear_Opposite_Wheel_Seat_Trial",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 7,
+      "missing_notes": [],
+      "linework_paths": 40,
+      "sha256_pdf": "40adb2a81e0664112b8d071bbec2c088c2872bbf882d5ed1476f40ec33cc1902",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Spring_Guide_Ring_Relief",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "OD",
+        "RING_RELIEF",
+        "LENGTH"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 4,
+      "missing_notes": [],
+      "linework_paths": 38,
+      "sha256_pdf": "37f1a672f6f7539e13aa9f22448ac6f6ade5d0434cd5d15e89e86c5450464c35",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Stop_Shoulder_Pin_D4",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 7,
+      "missing_notes": [],
+      "linework_paths": 19,
+      "sha256_pdf": "36389be2ddbf62b0f57b315bd1dfaf7199c9c259b12d333eed622e0240670797",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "M5_Wheel_Gear45_Keyed",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "BORE_CAD"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 6,
+      "missing_notes": [],
+      "linework_paths": 27,
+      "sha256_pdf": "777fbd3e292ee59a56dfbb06f8a66b6dcc6d94ae9fe2f4e1f875f63198281f51",
+      "pdf_inspection_passed": true
+    },
+    {
+      "drawing": "V3_SpringGuide_OD21p8",
+      "native_exists": true,
+      "pdf_exists": true,
+      "associative_dimension_ids_in_spec": [
+        "OD",
+        "ID",
+        "LENGTH"
+      ],
+      "page_count": 1,
+      "paper_a3": true,
+      "title_block_text_present": true,
+      "note_count": 5,
+      "missing_notes": [],
+      "linework_paths": 38,
+      "sha256_pdf": "c0af91055d6f5bd93a090e5b8190a38a0454bb7cda18471089459bb461437fea",
+      "pdf_inspection_passed": true
+    }
+  ]
+}

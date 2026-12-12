@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/Gear45_Motor_D6D_Centered.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    46.965,
+    46.991,
+    7
+  ],
+  "scale": "2:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        270,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        270,
+        135
+      ]
+    },
+    "right": {
+      "positionMm": [
+        94,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "Gear45_Motor_D6D_Centered  |  V5 制造审查图  |  mm",
+    "7075-T6 候选，屈服 ≥400 MPa。对钢齿轮的磨耗须成对台架验收。",
+    "直齿 m1，45T，α20°，x=0，齿宽 7。分度圆 φ45、齿顶圆 φ47。",
+    "D 孔 CAD φ6.08，平面至轴心 2.54。孔型、实际轴伸及防脱待电机测绘。",
+    "成对运行检查侧隙、齿圈跳动和齿面接触。CAD 折线齿形用于几何审查。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

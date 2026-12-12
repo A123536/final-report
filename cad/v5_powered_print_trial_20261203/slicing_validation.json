@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "verified_plates": 11,
+  "gcode_in_delivery": false,
+  "profile": "220 mm generic PLA, 0.4 nozzle, 0.20 layers",
+  "plates": [
+    {
+      "file": "01_Fit_Coupons_plain_01.3mf",
+      "passed": true,
+      "layers": 35,
+      "estimated_time": "3h 13m 41s",
+      "estimated_filament_g": 28.76,
+      "estimated_filament_mm": 9644.41,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "02_Powered_Arms_support_01.3mf",
+      "passed": true,
+      "layers": 305,
+      "estimated_time": "5h 25m 42s",
+      "estimated_filament_g": 62.69,
+      "estimated_filament_mm": 21020.13,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "02_Powered_Arms_support_02.3mf",
+      "passed": true,
+      "layers": 259,
+      "estimated_time": "4h 53m 16s",
+      "estimated_filament_g": 58.11,
+      "estimated_filament_mm": 19482.74,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "02_Powered_Arms_support_03.3mf",
+      "passed": true,
+      "layers": 328,
+      "estimated_time": "5h 41m 17s",
+      "estimated_filament_g": 63.76,
+      "estimated_filament_mm": 21376.37,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "03_Wheels_and_Sleeves_plain_01.3mf",
+      "passed": true,
+      "layers": 125,
+      "estimated_time": "1h 17m 1s",
+      "estimated_filament_g": 11.18,
+      "estimated_filament_mm": 3746.95,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "03_Wheels_and_Sleeves_support_01.3mf",
+      "passed": true,
+      "layers": 247,
+      "estimated_time": "9h 39m 0s",
+      "estimated_filament_g": 105.35,
+      "estimated_filament_mm": 35321.38,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "04_Rigid_Link_ID150_plain_01.3mf",
+      "passed": true,
+      "layers": 30,
+      "estimated_time": "40m 10s",
+      "estimated_filament_g": 5.8,
+      "estimated_filament_mm": 1946.11,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "05_Sensor_and_Harness_plain_01.3mf",
+      "passed": true,
+      "layers": 44,
+      "estimated_time": "2h 6m 31s",
+      "estimated_filament_g": 16.04,
+      "estimated_filament_mm": 5378.87,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "05_Sensor_and_Harness_support_01.3mf",
+      "passed": true,
+      "layers": 111,
+      "estimated_time": "33m 14s",
+      "estimated_filament_g": 4.42,
+      "estimated_filament_mm": 1483.59,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "06_Optional_ID140_Link_plain_01.3mf",
+      "passed": true,
+      "layers": 30,
+      "estimated_time": "41m 3s",
+      "estimated_filament_g": 5.96,
+      "estimated_filament_mm": 1996.64,
+      "slicer_diagnostics": []
+    },
+    {
+      "file": "07_Optional_ID160_Link_plain_01.3mf",
+      "passed": true,
+      "layers": 30,
+      "estimated_time": "39m 0s",
+      "estimated_filament_g": 5.63,
+      "estimated_filament_mm": 1886.35,
+      "slicer_diagnostics": []
+    }
+  ]
+}

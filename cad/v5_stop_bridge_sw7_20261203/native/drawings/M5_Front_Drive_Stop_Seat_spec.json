@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Front_Drive_Stop_Seat.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    236,
+    42.5,
+    87.8
+  ],
+  "scale": "1:2",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        265,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        265,
+        124
+      ]
+    },
+    "right": {
+      "positionMm": [
+        70,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_Front_Drive_Stop_Seat  |  V5 外桥与导入套筒审查图  |  mm",
+    "7075-T6，批次屈服 ≥400 MPa。与轮座和臂基准统一找正。",
+    "外桥 Y46.70-50.50。负 Z 根部 X147.30 起，孔台 X151.25 起。",
+    "外桥负 Z 最外 -14.25，孔台正 Z 至 +4.70，按原生阶梯边界检验。",
+    "回折臂增宽至 8.70。加宽底座分两级，弹簧侧后级 Y39.35 起。",
+    "外桥孔轴 X155.50/Z0。φ4.10 +0.03/0 深 2.08，续 M4×0.7-6H。",
+    "塞规量孔并核实有效牙长。根部过渡与刀具圆角须检查及测量。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

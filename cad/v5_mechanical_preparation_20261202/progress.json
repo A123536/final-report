@@ -1,0 +1,39 @@
+{
+  "source_commit": "c3ce9de",
+  "branch": "A123536/cad-modeling",
+  "release": "design_review_only",
+  "solidworks_com_revision": "34.0.0",
+  "python": "3.14.6",
+  "phase_results": {
+    "native_assemblies_zero_interference": 17,
+    "fixed_pose_zero_interference": 4,
+    "independent_wheel_fixtures_zero_interference": 2,
+    "standalone_lock_positions_zero_interference": 5,
+    "installed_lock_positions_zero_interference": 5,
+    "native_mates": 83,
+    "rigid_sweep_samples_zero_interference": 81,
+    "maximum_numerical_hinge_axis_alignment_error_mm": 9.081614569294321e-13,
+    "native_drawing_documents_rebuilt": 18,
+    "complete_pdf_pages": 18,
+    "mesh_formats_passed": 10,
+    "lock_access_probes_with_interference": {
+      "12 mm wrench jaw at locknut (local radial envelope)": 6
+    },
+    "independent_reopen": {
+      "passed": true,
+      "assemblies": 17,
+      "drawings": 18,
+      "external_or_unresolved_references": 0
+    },
+    "drawings_with_model_associative_dimensions": 9
+  },
+  "manufacturing_release": false,
+  "spring_loaded_release": false,
+  "remaining": [
+    "Freeze purchased wheel, bearing, motor, spring, sensor, fastener, tool and cable interfaces",
+    "Qualify single-pin stop cases or strengthen the outer register",
+    "Select and prove a slim SW7 nut tool",
+    "Install wheel, guide, cap and harness candidates into the final robot and rerun native checks",
+    "Finalize supplier drawings and qualify print, load, wear and assembly process"
+  ]
+}

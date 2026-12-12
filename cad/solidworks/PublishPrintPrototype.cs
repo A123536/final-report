@@ -30,8 +30,12 @@ namespace VPipeRobotSolidWorks
             {
                 var app=(SldWorks)Activator.CreateInstance(Type.GetTypeFromProgID("SldWorks.Application.34"));
                 string root=Path.GetFullPath(args[0]),parts=Path.Combine(root,"parts");
+                bool meshesOnly=args.Length==3 && args[1]=="--mesh-list";
+                if(args.Length!=1 && !meshesOnly)
+                    throw new ArgumentException("Usage: PublishPrintPrototype <root> [--mesh-list <part stems>]");
                 string steps=Path.Combine(root,"part_step"),meshes=Path.Combine(root,"print_mesh_raw");
-                Directory.CreateDirectory(steps);Directory.CreateDirectory(meshes);
+                if(!meshesOnly)Directory.CreateDirectory(steps);
+                Directory.CreateDirectory(meshes);
                 string[] printable={"V5_Rail_Cover_Print","V5_Fit_Coupon_8mm_19mm","V4_Sensor_Front_Clip_RaisedSeat",
                     "JointSensor_Rear_MagnetClip_Clamped_PA12","V3_Strainsleeve"};
                 var targets=Directory.GetFiles(parts,"V5*.SLDPRT").ToList();
@@ -40,6 +44,13 @@ namespace VPipeRobotSolidWorks
                 {
                     string path=Path.Combine(parts,key+".SLDPRT");
                     if(File.Exists(path) && !targets.Contains(path))targets.Add(path);
+                }
+                if(meshesOnly)
+                {
+                    printable=File.ReadAllLines(args[2]).Select(line=>line.Trim()).Where(line=>line.Length>0).Distinct().ToArray();
+                    if(printable.Length==0 || printable.Any(key=>key!=Path.GetFileName(key)))
+                        throw new ArgumentException("Mesh list must contain plain part stems");
+                    targets=printable.Select(key=>Path.Combine(parts,key+".SLDPRT")).ToList();
                 }
                 var integers=new Dictionary<int,int>();
                 foreach(int key in new[]{(int)swUserPreferenceIntegerValue_e.swExportStlUnits,(int)swUserPreferenceIntegerValue_e.swSTLQuality})
@@ -74,7 +85,7 @@ namespace VPipeRobotSolidWorks
                             if(bodies==null || bodies.Length!=1)throw new InvalidOperationException("Single solid required "+path);
                             var body=(Body2)bodies[0];
                             string key=Path.GetFileNameWithoutExtension(path);
-                            Export(app,model,Path.Combine(steps,key+".step"));
+                            if(!meshesOnly)Export(app,model,Path.Combine(steps,key+".step"));
                             bool print=printable.Contains(key);
                             if(print)Export(app,model,Path.Combine(meshes,key+".stl"));
                             string sourceHash;
@@ -82,20 +93,23 @@ namespace VPipeRobotSolidWorks
                                 sourceHash=BitConverter.ToString(sha.ComputeHash(File.ReadAllBytes(path))).Replace("-","").ToLowerInvariant();
                             rows.Add(new{part=key,body_count=bodies.Length,box_m=body.GetBodyBox(),
                                 volume_mm3=((double[])body.GetMassProperties(1))[3]*1e9,print_mesh=print,source_sha256=sourceHash});
-                            Console.WriteLine("PART_EXPORT "+key+(print?" STL+STEP":" STEP"));
+                            Console.WriteLine("PART_EXPORT "+key+(meshesOnly?" STL":print?" STL+STEP":" STEP"));
                         }
                         finally {app.CloseDoc(model.GetTitle());}
                     }
-                    int e=0,w=0;
-                    ModelDoc2 assembly=app.OpenDoc6(Path.Combine(root,"V5_Robot_ID150.SLDASM"),2,3,"",ref e,ref w);
-                    if(assembly==null || e!=0)throw new InvalidOperationException("Prototype assembly open");
-                    try
+                    if(!meshesOnly)
                     {
-                        foreach(Component2 c in (object[])((AssemblyDoc)assembly).GetComponents(false))
-                            if(Path.GetFileName(c.GetPathName()).StartsWith("TestPipe"))c.SetSuppression2(0);
-                        Export(app,assembly,Path.Combine(root,"V5_Robot_ID150.step"));
+                        int e=0,w=0;
+                        ModelDoc2 assembly=app.OpenDoc6(Path.Combine(root,"V5_Robot_ID150.SLDASM"),2,3,"",ref e,ref w);
+                        if(assembly==null || e!=0)throw new InvalidOperationException("Prototype assembly open");
+                        try
+                        {
+                            foreach(Component2 c in (object[])((AssemblyDoc)assembly).GetComponents(false))
+                                if(Path.GetFileName(c.GetPathName()).StartsWith("TestPipe"))c.SetSuppression2(0);
+                            Export(app,assembly,Path.Combine(root,"V5_Robot_ID150.step"));
+                        }
+                        finally {app.CloseDoc(assembly.GetTitle());}
                     }
-                    finally {app.CloseDoc(assembly.GetTitle());}
                 }
                 finally
                 {

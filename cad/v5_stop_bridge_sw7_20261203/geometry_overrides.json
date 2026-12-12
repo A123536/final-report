@@ -1,0 +1,26 @@
+{
+  "stop_pin": {
+    "outer_support_start": 46.70,
+    "outer_support_relief_depth": 2.08,
+    "shoulder_end_y": 48.70,
+    "thread_relief_end_y": 48.90
+  },
+  "lock": {
+    "adjuster_head_od_max": 6.60
+  },
+  "bridge_sw7": {
+    "adjuster_axis_y": -62.10,
+    "fixed_pin_seat_y": -55.95,
+    "fixed_pin_head_face_y": -57.25,
+    "fixed_pin_seat_diameter": 14.15,
+    "socket_outer_diameter": 9.0,
+    "socket_swept_diameter": 9.2,
+    "socket_through_bore": 7.1,
+    "socket_flats": 7.14,
+    "socket_hex_depth": 2.2,
+    "socket_end_x": 51.95,
+    "socket_length": 320,
+    "hex_driver_length": 380,
+    "socket_withdrawal": 100
+  }
+}

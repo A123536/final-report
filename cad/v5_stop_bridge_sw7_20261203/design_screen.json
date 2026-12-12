@@ -1,0 +1,82 @@
+{
+  "stop_bridge": {
+    "method": "worst single pin, simply supported beam and projected bearing, existing 2x load and 2x local multipliers",
+    "single_pin_load_N": 743.5997368665319,
+    "worst_outer_reaction_N_before_factors": 583.3411728866758,
+    "support_axial_position_budget_mm": [
+      41.7,
+      41.9,
+      47.5,
+      47.900000000000006
+    ],
+    "outer_register_contact_nominal_mm": 2.0,
+    "outer_register_minimum_effective_contact_mm": 1.85,
+    "rear_ear_to_pad_minimum_axial_gap_mm": 0.35,
+    "thread_full_length_estimated_minimum_mm": 1.3000000000000014,
+    "thread_retention_axial_screen_N": 389.05996362824015,
+    "thread_has_no_credit_for_transverse_load": true,
+    "stress_cases": {
+      "outer_register_projected_bearing_MPa": {
+        "MPa": 316.7449049841453,
+        "limit_MPa": 400,
+        "ratio": 1.262845885461116
+      },
+      "outer_register_edge_shear_MPa": {
+        "MPa": 126.09033484892075,
+        "limit_MPa": 230.94010767585033,
+        "ratio": 1.8315448836943669
+      },
+      "bridge_root_combined_MPa": {
+        "MPa": 354.1286719045183,
+        "limit_MPa": 400,
+        "ratio": 1.1295329402411385
+      },
+      "clevis_base_biaxial_MPa": {
+        "MPa": 329.286247183479,
+        "limit_MPa": 400,
+        "ratio": 1.2147485764175239
+      },
+      "return_leg_bending_MPa": {
+        "MPa": 248.74283866668338,
+        "limit_MPa": 400,
+        "ratio": 1.6080864966569026
+      },
+      "rear_slot_projected_bearing_MPa": {
+        "MPa": 276.6522450533072,
+        "limit_MPa": 400,
+        "ratio": 1.4458584998033375
+      },
+      "pin_combined_MPa": {
+        "MPa": 811.4693780714192,
+        "limit_MPa": 1000,
+        "ratio": 1.2323323923530578
+      }
+    },
+    "passed_analytical_screen": true,
+    "pending": [
+      "measured material proof stress",
+      "tap depth and axial proof load",
+      "bridge transition fillets and stress concentration",
+      "pin contact and impact endurance"
+    ]
+  },
+  "sw7": {
+    "minimum_tool_to_plate_mm_including_swept_diameter_and_additional_face_axis_error": 0.12000000000000462,
+    "minimum_reduced_head_through_bore_diametral_mm": 0.4399999999999997,
+    "minimum_socket_wall_at_corners_mm": 0.3453985699103832,
+    "fixed_pin_head_recess_below_plate_face_mm": 0.04999999999999716,
+    "fixed_pin_counterbore_depth_mm": 1.3499999999999943,
+    "minimum_fixed_pin_bearing_wall_beyond_recess_mm": 4.550000000000006,
+    "fixed_pin_bearing_MPa_with_4x": 37.46450261323138,
+    "socket_torsion_MPa_at_1_Nm_with_corner_factor_2": 51.45990027804354,
+    "minimum_material_below_M4_major_radius_mm": 1.3999999999999928,
+    "lock_plate_gross_MPa_with_4x": 365.5802555719018,
+    "tool_axis_length_mm": 320,
+    "pending": [
+      "actual jam-nut and tool material",
+      "handle input torque and loosening under load"
+    ]
+  },
+  "manufacturing_release": false,
+  "spring_loaded_release": false
+}

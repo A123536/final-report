@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/V3_SpringGuide_OD21p8.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    21.8,
+    21.8,
+    25
+  ],
+  "scale": "2:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        270,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        270,
+        135
+      ]
+    },
+    "right": {
+      "positionMm": [
+        94,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [
+    {
+      "id": "OD",
+      "kind": "diameter",
+      "view": "front",
+      "valueMm": 21.8,
+      "positionMm": [
+        309,
+        235
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          0,
+          12.5
+        ],
+        "radiusMm": 10.9
+      }
+    },
+    {
+      "id": "ID",
+      "kind": "diameter",
+      "view": "front",
+      "valueMm": 8.1,
+      "positionMm": [
+        235,
+        225
+      ],
+      "target": {
+        "kind": "circle",
+        "centerMm": [
+          0,
+          0,
+          12.5
+        ],
+        "radiusMm": 4.05
+      }
+    },
+    {
+      "id": "LENGTH",
+      "kind": "overall",
+      "view": "right",
+      "valueMm": 25,
+      "positionMm": [
+        94,
+        179
+      ],
+      "axis": "horizontal",
+      "targets": [
+        {
+          "kind": "circle",
+          "centerMm": [
+            0,
+            0,
+            -12.5
+          ],
+          "radiusMm": 10.9
+        },
+        {
+          "kind": "circle",
+          "centerMm": [
+            0,
+            0,
+            12.5
+          ],
+          "radiusMm": 10.9
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "V3_SpringGuide_OD21p8  |  V5 制造审查图  |  mm",
+    "6061-T6 候选，供材状态以证书确认。φ21.80 ±0.05，L25 ±0.05。",
+    "内孔 φ8.10 +0.05/0，端面跳动 ≤0.05 A（A 为孔轴）。表面 Ra 3.2。",
+    "去毛刺，进簧端光滑。用塞规、千分尺、端跳量表和实物扭簧验收。",
+    "与实测加载簧内径、体长、簧腿扫掠及环槽拆装间隙共同复核。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

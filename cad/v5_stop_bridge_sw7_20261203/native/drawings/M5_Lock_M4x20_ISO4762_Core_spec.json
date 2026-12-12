@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "sourceModel": "parts/M5_Lock_M4x20_ISO4762_Core.SLDPRT",
+  "documentType": "part",
+  "standard": "GB_T",
+  "projection": "first_angle",
+  "paperSize": "A3",
+  "modelSizeMm": [
+    23.98,
+    6.6,
+    6.6
+  ],
+  "scale": "2:1",
+  "templateCandidates": [
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/Chinese-Simplified/sheetformat/a3 - gb.slddrt",
+    "C:/ProgramData/SOLIDWORKS/SOLIDWORKS 2026/lang/english/sheetformat/a3 - gb.slddrt"
+  ],
+  "views": {
+    "front": {
+      "positionMm": [
+        265,
+        209
+      ]
+    },
+    "top": {
+      "positionMm": [
+        265,
+        124
+      ]
+    },
+    "right": {
+      "positionMm": [
+        70,
+        209
+      ]
+    }
+  },
+  "insertModelDimensions": false,
+  "requiredDimensions": [],
+  "notes": [
+    "M5_Lock_M4x20_ISO4762_Core  |  V5 外桥与导入套筒审查图  |  mm",
+    "定制缩头 M4×20。CAD 参考件文件名沿用。采购以实际头部规格为准。",
+    "全牙 M4×0.7-6g，内六角 3，深 2.20，头部 φ6.60 高 4.00。",
+    "头部须可通过套筒孔。全行程验螺纹与滑销接触、卸载接触面。"
+  ],
+  "outputs": {
+    "slddrw": true,
+    "pdf": true,
+    "bmp": true,
+    "report": true
+  }
+}

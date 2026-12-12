@@ -1,0 +1,66 @@
+{
+  "M5_Front_Drive_Stop_Seat": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Front_Opposite_Stop_Seat": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Stop_Shoulder_Pin_D4": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_Strut_Plate": {
+    "status": "review_required",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_Fixed_Pin": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_M4x20_ISO4762_Core": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_Lock_Jam_Nut_Keepout": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  },
+  "M5_SW7_Through_Socket": {
+    "status": "pass",
+    "native_validation": "pass",
+    "omitted_associative_dimensions": [],
+    "findings": [],
+    "error": null,
+    "issues": []
+  }
+}
